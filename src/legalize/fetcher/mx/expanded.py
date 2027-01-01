@@ -18,13 +18,17 @@ from legalize.fetcher.mx.snapshots import clean, record, request
 PAGES = {
     "cjf": ("https://sise.cjf.gob.mx/consultasvp/default.aspx",),
     "tepjf": ("https://www.te.gob.mx/buscador/", "https://www.te.gob.mx/JusticiaElectoralDigital/"),
-    "sre": ("https://cja.sre.gob.mx/tratadosmexico/buscador",),
+    "sre": (
+        "https://cja.sre.gob.mx/tratadosmexico/buscador",
+        "https://cja.sre.gob.mx/tratadosmexico/index.php",
+    ),
     "platiica": ("https://platiica.economia.gob.mx/normalizacion/normas-oficiales-mexicanas/",),
     "agrarios": ("https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",),
-    "tfca": ("https://www.tfca.gob.mx/",),
+    "tfca": ("https://tfca.gob.mx/", "https://www.tfca.gob.mx/"),
     "prodecon": ("https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",),
     "banxico": ("https://www.banxico.org.mx/marco-normativo/normativa-agrupada-por-tema-a.html",),
     "cnbv": (
+        "https://www.cnbv.gob.mx/Paginas/Normatividad.aspx?op=2",
         "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
         "https://www.gob.mx/cnbv/acciones-y-programas/normatividad-103922",
     ),
@@ -59,6 +63,27 @@ PAGES = {
 
 # Official independently indexed documents; these are bounded seeds, not catalogues.
 SEEDS = {
+    "cjf": (
+        (
+            "https://sise.cjf.gob.mx/SVP/word1.aspx?arch=0422000027251926027.pdf&sec=Rosa_Margarita_Alcocer_D%C3%ADaz&svp=1",
+            "Juicio de amparo 1048/2021-III-A",
+            "public judgment",
+        ),
+    ),
+    "gaceta_diputados": (
+        (
+            "https://gaceta.diputados.gob.mx/PDF/65/2024/abr/20240408-A.pdf",
+            "Gaceta Parlamentaria 8 abril 2024",
+            "gazette issue",
+        ),
+    ),
+    "tfca": (
+        (
+            "https://tfca.gob.mx/work/models/TFCA/laudos19/9070-19.pdf",
+            "Laudo 9070/19",
+            "public judgment",
+        ),
+    ),
     "sre": (
         (
             "https://cja.sre.gob.mx/tratadosmexico/ver/archivo/eyJpdiI6IlBYSGxESzc1T0FibjdLdnFiOEF0Znc9PSIsInZhbHVlIjoiT0FPUmxLbEtJWEpxS2lpVCtvc1lnQT09IiwibWFjIjoiMjI1NzUxMDM0OTFiYWMzOGZiNGE1ODRhNGQyYjAyZmYyYzFjZGI0NmFkYTY1OGY5MDJhOGU0NGVkYTU4ZjA3ZiJ9",
@@ -103,7 +128,7 @@ SEEDS = {
 
 # Rules based on the actual document path or link title (not arbitrary attachments).
 RULES = {
-    "cjf": r"sentencia|version.publica",
+    "cjf": r"sentencia|version.publica|/svp/word1\.aspx",
     "tepjf": r"sentenciasn|jurisprudencia|tesis",
     "sre": r"/tratadosmexico/ver/archivo/",
     "platiica": r"/nom[-_/]|norma.oficial|/dof/",
@@ -113,7 +138,7 @@ RULES = {
     "banxico": r"/marco-normativo/",
     "cnbv": r"normatividad|disposiciones|circulares",
     "senado": r"gaceta|iniciativa|dictamen",
-    "gaceta_diputados": r"/gaceta/|iniciativa|dictamen",
+    "gaceta_diputados": r"/gaceta/|/pdf/\d{2}/|iniciativa|dictamen",
     "yuc_tja": r"/download/.*acuerdo|sentencia|boletin",
     "yuc_teey": r"/img/pdf/sentencias/",
     "yuc_iepac": r"reglamento|lineamiento|/acuerdos/|normatividad|/leyes/|codigo-de-etica",
@@ -141,8 +166,12 @@ def document_links(response, source):
         if not re.search(RULES[source], unquote(url) + " " + title, re.I):
             continue
         suffix = Path(urlsplit(url).path).suffix.lower()
-        if suffix not in (".pdf", ".doc", ".docx") and not (
-            source == "sre" and "/ver/archivo/" in url
+        if (
+            suffix not in (".pdf", ".doc", ".docx")
+            and not (source == "sre" and "/ver/archivo/" in url)
+            and not (
+                source == "cjf" and "/svp/word1.aspx" in url.lower() and "arch=" in url.lower()
+            )
         ):
             continue
         if not title or title.casefold() in ("pdf", "ver pdf", "descargar"):
@@ -171,6 +200,10 @@ def navigation(response, source):
         elif source == "merida_cabildo" and (
             re.search(r"/cabildo/historial/sesiones-\d{4}\.php$", path)
             or ("/cabildo/actas-sesiones/" in path and path.endswith(".php"))
+        ):
+            yield url
+        elif source == "gaceta_diputados" and re.fullmatch(
+            r"/(?:Gaceta/\d{2}/\d{4}/[a-z]+/[^/]+\.html?|gp_[a-z_]+\.html)", path, re.I
         ):
             yield url
         elif source == "sre" and "/tratadosmexico/ver/" in path and "/archivo/" not in path:

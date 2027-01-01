@@ -16,14 +16,16 @@ from types import SimpleNamespace
 
 import click
 
-from legalize.fetcher.mx import courts, expanded, publications, scjn_export, snapshots
+from legalize.fetcher.mx import courts, expanded, platiica, publications, scjn_export, snapshots
 
 SOURCE_IDS = (*snapshots.SOURCE_IDS, "scjn_sentencias", "sjf_gaceta", *expanded.PAGES)
 PUBLICATIONS = {"ojn_federal", "merida_ojn", "merida_registro", "scjn_sentencias", "sjf_gaceta"}
 
 
 def discover(source, args, emit):
-    if source in expanded.PAGES:
+    if source == "platiica":
+        yield from platiica.discover(emit, args.pages)
+    elif source in expanded.PAGES:
         yield from expanded.discover(source, emit, args.pages)
     elif source in PUBLICATIONS:
         yield from publications.discover(source, lambda err: emit("catalogue", err))

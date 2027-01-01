@@ -71,11 +71,37 @@ def request(url, **kwargs):
         **kwargs,
     )
     r.raise_for_status()
-    if not r.content.startswith(b"%PDF-") and any(
-        m in r.content[:30000].lower() for m in CHALLENGE
-    ):
+    if is_access_challenge(r):
         raise ValueError("Access challenge returned instead of source content")
     return r
+
+
+def is_access_challenge(response):
+    data = response.content
+    if data.startswith(b"%PDF-"):
+        return False
+    markers = [marker for marker in CHALLENGE if marker in data[:30000].lower()]
+    if not markers:
+        return False
+    # The genuine Congress catalogue also loads an Incapsula resource.
+    # Accept only a real, source-specific table with document links, never
+    # an interstitial or challenge response.
+    path = urlsplit(response.url)
+    section = path.path.rstrip("/").rsplit("/", 1)[-1]
+    if (
+        markers == [b"_incapsula_resource"]
+        and path.hostname in ("www.congresoyucatan.gob.mx", "congresoyucatan.gob.mx")
+        and path.path == "/legislacion/" + section
+        and section in ("leyes", "codigos", "reglamentos")
+    ):
+        doc = tree(response)
+        prefix = "/storage/legislacion/" + section + "/"
+        if any(
+            prefix in a.get("href", "") and a.get("href", "").lower().endswith(".pdf")
+            for a in doc.xpath("//tr[td]//a[@href]")
+        ):
+            return False
+    return True
 
 
 def tree(r):

@@ -18,3 +18,19 @@ def test_inventory_deduplicates_and_requires_text(tmp_path):
     row = next(r for r in result["sources"] if r["source"] == "diputados")
     assert row["downloaded"] == row["extracted"] == 2
     assert row["coverage"] == "unverified"
+
+
+def test_legacy_archive_counts_explicit_source(tmp_path):
+    full = tmp_path / "full"
+    full.mkdir()
+    data = {
+        "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/codigos/a.pdf",
+        "catalog": "https://www.congresoyucatan.gob.mx/legislacion/codigos",
+        "status": "extracted",
+        "pdf_bytes": 30,
+    }
+    with ZipFile(full / "yucatan.zip", "w") as archive:
+        archive.writestr("a.json", json.dumps(data))
+        archive.writestr("a.md", "text")
+    row = next(r for r in inventory(tmp_path)["sources"] if r["source"] == "yuc_codigos")
+    assert row["extracted"] == row["downloaded"] == 1

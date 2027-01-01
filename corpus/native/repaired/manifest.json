@@ -1,0 +1,37 @@
+{
+  "yuc_codigos": {
+    "extracted": 7,
+    "archive": "yuc_codigos.zip",
+    "sha256": "770c60d42233cfef965890880b1484c994265e67e275e44378810e5b4cc19869",
+    "bytes": 1012434,
+    "scope": "Live verified extraction snapshots; not complete, originals larger than 2 MB excluded from this text archive."
+  },
+  "yuc_reglamentos": {
+    "extracted": 4,
+    "archive": "yuc_reglamentos.zip",
+    "sha256": "e39792d11737a3bc3085345af8ad366eb674c2da45b7029575098e8bde0fe822",
+    "bytes": 126683,
+    "scope": "Live verified extraction snapshots; not complete, originals larger than 2 MB excluded from this text archive."
+  },
+  "platiica": {
+    "extracted": 16,
+    "archive": "platiica.zip",
+    "sha256": "44160e6823ef0f995ad1ef6e4e9892ff7ba7c5cefe382e04f242f0ac8636ca84",
+    "bytes": 1047302,
+    "scope": "Live verified extraction snapshots; not complete, originals larger than 2 MB excluded from this text archive."
+  },
+  "gaceta_diputados": {
+    "extracted": 1,
+    "archive": "gaceta_diputados.zip",
+    "sha256": "5e6604b69fb5c9410dce4f4e60a486eab93a14b60270de49dbde6185400ac120",
+    "bytes": 511763,
+    "scope": "Live verified extraction snapshots; not complete, originals larger than 2 MB excluded from this text archive."
+  },
+  "cjf": {
+    "extracted": 1,
+    "archive": "cjf.zip",
+    "sha256": "92dc600871c5763cc337de3ca3a941d7a31250027509129318c9164c3cbcedd3",
+    "bytes": 27109,
+    "scope": "Live verified extraction snapshots; not complete, originals larger than 2 MB excluded from this text archive."
+  }
+}

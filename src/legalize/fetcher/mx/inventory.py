@@ -24,40 +24,63 @@ def inventory(root):
     records = defaultdict(dict)
     errors = []
 
-    def add(path, value, has_text):
+    def add(path, value, has_text, legacy=False):
+        if not isinstance(value, dict):
+            return
         source = source_for(path)
-        if source is None or not isinstance(value, dict):
+        if source is None and legacy:
+            catalogue = value.get("catalog", "")
+            if catalogue == "https://www.diputados.gob.mx/LeyesBiblio/index.htm":
+                source = "diputados"
+            elif catalogue.startswith("https://www.congresoyucatan.gob.mx/legislacion"):
+                section = catalogue.rstrip("/").rsplit("/", 1)[-1]
+                source = {
+                    "leyes": "yuc_leyes",
+                    "codigos": "yuc_codigos",
+                    "reglamentos": "yuc_reglamentos",
+                    "legislacion": "yuc_constitucion",
+                }.get(section)
+        if source is None:
             return
         url = value.get("url") or value.get("source")
         status = value.get("status")
         if not isinstance(url, str) or not url.startswith(("http://", "https://")):
             return
-        if status not in ("extracted", "downloaded_only", "failed"):
+        if status not in ("extracted", "downloaded_only", "failed", "pdf_only"):
             return
         key = url.split("#", 1)[0]
-        rank = 2 if status == "extracted" and has_text else 1 if value.get("downloaded") else 0
+        rank = (
+            2
+            if status == "extracted" and has_text
+            else 1
+            if value.get("downloaded") or (legacy and value.get("pdf_bytes"))
+            else 0
+        )
         records[source][key] = max(rank, records[source].get(key, 0))
 
     for path in root.rglob("*.json"):
-        if source_for(path) is None or path.name.endswith(".source.json"):
+        legacy = "full" in path.relative_to(root).parts
+        if (source_for(path) is None and not legacy) or path.name.endswith(".source.json"):
             continue
         try:
-            add(path, json.loads(path.read_text()), path.with_suffix(".md").is_file())
+            add(path, json.loads(path.read_text()), path.with_suffix(".md").is_file(), legacy)
         except (ValueError, OSError) as exc:
             errors.append(f"{path}: {exc}")
     for path in root.rglob("*.zip"):
         try:
             with ZipFile(path) as archive:
                 names = set(archive.namelist())
+                legacy = "full" in path.relative_to(root).parts
                 for name in names:
                     member = PurePosixPath(name)
-                    if member.suffix != ".json" or source_for(member) is None:
+                    if member.suffix != ".json" or (source_for(member) is None and not legacy):
                         continue
                     try:
                         add(
                             member,
                             json.loads(archive.read(name)),
                             str(member.with_suffix(".md")) in names,
+                            legacy,
                         )
                     except (ValueError, OSError) as exc:
                         errors.append(f"{path}:{name}: {exc}")
@@ -65,7 +88,7 @@ def inventory(root):
             errors.append(f"{path}: {exc}")
     return {
         "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. "
-        "Legacy catalogues without source URL metadata are excluded. No historical completeness claim.",
+        "Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. No historical completeness claim.",
         "sources": [
             {
                 "source": source,
