@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-19",
+  "title": "LEY de Amnistía",
+  "publication": "22/01/1994",
+  "modified": "22/01/1994",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/19.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 190594,
+  "sha256": "0aeca4ad89610cce814bff87e60d5cc1552f1cab232b798cf3b4da00d243d195",
+  "status": "extracted",
+  "pages": 2,
+  "empty_pages": [],
+  "markdown_bytes": 4608
+}

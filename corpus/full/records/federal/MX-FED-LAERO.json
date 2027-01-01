@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LAERO",
+  "title": "LEY de Aeropuertos",
+  "publication": "22/12/1995",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAero.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 630834,
+  "sha256": "c78882a0177403ee04cd38dd09fa1657dc221b7f6827ddacf251c699ede867e4",
+  "status": "extracted",
+  "pages": 49,
+  "empty_pages": [],
+  "markdown_bytes": 147939
+}

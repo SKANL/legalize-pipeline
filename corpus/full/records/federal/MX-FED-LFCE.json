@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFCE",
+  "title": "LEY Federal de Competencia Económica",
+  "publication": "23/05/2014",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 894149,
+  "sha256": "d0021bbef2e0c3251d6efdea2c1efd9959ff3f02df4bcd1fc37c1ee7826a72ba",
+  "status": "extracted",
+  "pages": 86,
+  "empty_pages": [],
+  "markdown_bytes": 275225
+}

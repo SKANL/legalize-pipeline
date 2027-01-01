@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGSM",
+  "title": "LEY General de Sociedades Mercantiles",
+  "publication": "04/08/1934",
+  "modified": "26/12/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 835947,
+  "sha256": "72b051296792cad896ac90e814ff8949e4ac140bf5ca5cc08f2f03e5e95aeac3",
+  "status": "extracted",
+  "pages": 63,
+  "empty_pages": [],
+  "markdown_bytes": 186481
+}

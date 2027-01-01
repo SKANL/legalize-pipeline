@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LADUA",
+  "title": "LEY Aduanera",
+  "publication": "15/12/1995",
+  "modified": "23/10/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 2090388,
+  "sha256": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9",
+  "status": "extracted",
+  "pages": 222,
+  "empty_pages": [],
+  "markdown_bytes": 716305
+}

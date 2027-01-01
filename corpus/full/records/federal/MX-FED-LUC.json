@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LUC",
+  "title": "LEY de Uniones de Crédito",
+  "publication": "20/08/2008",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LUC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 787320,
+  "sha256": "3db723c0e32c0f31b97d4ff15387fc7e76e29fe6b48ce84da2624a536144f938",
+  "status": "extracted",
+  "pages": 69,
+  "empty_pages": [],
+  "markdown_bytes": 238063
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFCPO_190521",
+  "title": "LEY Federal de Consulta Popular",
+  "publication": "14/03/2014",
+  "modified": "19/05/2021",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCPo_190521.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 362563,
+  "sha256": "f4b823e5581b0e3e9737fe4d96171be41941bd7cc512ca0cfaf186047c0a05c2",
+  "status": "extracted",
+  "pages": 20,
+  "empty_pages": [],
+  "markdown_bytes": 59316
+}

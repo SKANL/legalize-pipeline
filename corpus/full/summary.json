@@ -1,0 +1,16 @@
+{
+  "discovered": 702,
+  "processed": 701,
+  "by_group": {
+    "federal": {
+      "extracted": 321
+    },
+    "yucatan": {
+      "extracted": 371,
+      "pdf_only": 5
+    },
+    "merida": {
+      "extracted": 4
+    }
+  }
+}

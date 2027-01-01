@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LVIV",
+  "title": "LEY de Vivienda",
+  "publication": "27/06/2006",
+  "modified": "29/04/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LViv.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 553533,
+  "sha256": "f6af373e0f5b95596b4e54f4ccd2e0270fcc85bd4f05fb43da775de2f53c9ff7",
+  "status": "extracted",
+  "pages": 48,
+  "empty_pages": [],
+  "markdown_bytes": 133425
+}

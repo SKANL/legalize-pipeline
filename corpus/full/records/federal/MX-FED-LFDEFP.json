@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFDEFP",
+  "title": "LEY Federal de Defensoría Pública",
+  "publication": "28/05/1998",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDefP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 704006,
+  "sha256": "603475aa11e46fa2fcf3b7e1c1ec111d4202070c309d1b355b834f011c226262",
+  "status": "extracted",
+  "pages": 39,
+  "empty_pages": [],
+  "markdown_bytes": 111945
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSNIEG",
+  "title": "LEY del Sistema Nacional de Información Estadística y Geográfica",
+  "publication": "16/04/2008",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSNIEG.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 826923,
+  "sha256": "bf18e4d51b4f44e741ab550e298f712a350ab08eec94061489aba7745c1aaeab",
+  "status": "extracted",
+  "pages": 67,
+  "empty_pages": [],
+  "markdown_bytes": 220718
+}

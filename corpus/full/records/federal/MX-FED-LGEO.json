@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGEO",
+  "title": "LEY de Geotermia",
+  "publication": "18/03/2025",
+  "modified": "18/03/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGeo.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 443402,
+  "sha256": "67309bf186af42de0f9e98010d38c89598676faea7f2b558ac9c9e6736d64d35",
+  "status": "extracted",
+  "pages": 22,
+  "empty_pages": [],
+  "markdown_bytes": 70214
+}

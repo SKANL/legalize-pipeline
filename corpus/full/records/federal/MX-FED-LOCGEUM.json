@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOCGEUM",
+  "title": "LEY Orgánica del Congreso General de los Estados Unidos Mexicanos",
+  "publication": "03/09/1999",
+  "modified": "07/07/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOCGEUM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1059317,
+  "sha256": "30e92e19100dc26408ce0b130151f8c44fe25aeb113eff14f3515553330ba230",
+  "status": "extracted",
+  "pages": 115,
+  "empty_pages": [],
+  "markdown_bytes": 275016
+}

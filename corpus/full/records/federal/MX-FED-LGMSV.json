@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGMSV",
+  "title": "LEY General de Movilidad y Seguridad Vial",
+  "publication": "17/05/2022",
+  "modified": "29/12/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMSV.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 639876,
+  "sha256": "79f2b255a142d1756d7e8c13244af6dc8c4f2f474acaf0d669f2b156b022fc03",
+  "status": "extracted",
+  "pages": 50,
+  "empty_pages": [],
+  "markdown_bytes": 162018
+}

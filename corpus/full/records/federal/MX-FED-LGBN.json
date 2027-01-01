@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGBN",
+  "title": "LEY General de Bienes Nacionales",
+  "publication": "20/05/2004",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGBN.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 868289,
+  "sha256": "ea96e97cbea2fd1919af78b94cd3466ee20a77e05989be2d482d2eb8061618c5",
+  "status": "extracted",
+  "pages": 81,
+  "empty_pages": [],
+  "markdown_bytes": 266439
+}

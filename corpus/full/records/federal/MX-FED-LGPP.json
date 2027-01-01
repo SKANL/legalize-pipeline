@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGPP",
+  "title": "LEY General de Partidos Políticos",
+  "publication": "23/05/2014",
+  "modified": "24/11/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1178847,
+  "sha256": "9163f0826f44c965b6d478e69c2bf0deb8795108104c3d7dddf6d11e511199b3",
+  "status": "extracted",
+  "pages": 85,
+  "empty_pages": [],
+  "markdown_bytes": 287186
+}

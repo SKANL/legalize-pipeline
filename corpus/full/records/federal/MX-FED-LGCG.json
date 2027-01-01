@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGCG",
+  "title": "LEY General de Contabilidad Gubernamental",
+  "publication": "31/12/2008",
+  "modified": "14/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGCG.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 636591,
+  "sha256": "cf7f5220f083bdcd8eed4104bbdf40299221f32cd5c51e17b1f03b033e677815",
+  "status": "extracted",
+  "pages": 57,
+  "empty_pages": [],
+  "markdown_bytes": 180900
+}

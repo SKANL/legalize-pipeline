@@ -1,0 +1,18 @@
+{
+  "id": "MX-YUC-517-b9708db610",
+  "title": "CÓDIGO DE PROCEDIMIENTOS FAMILIARES DEL ESTADO DE YUCATÁN",
+  "publication": "2012-04-30",
+  "modified": "2016-12-28",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/codigos/b8c6ac10ec1cb280aa42263fb0b5fdf0.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/codigos",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 39228085,
+  "sha256": "2c40db11aa28a45a737a9523a86b6ebd1664054fb942030e3afec796a2b7bcf7",
+  "status": "pdf_only",
+  "error": "ValueError: PDF contains no extractable text"
+}

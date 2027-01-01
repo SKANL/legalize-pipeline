@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGA",
+  "title": "LEY General de Archivos",
+  "publication": "15/06/2018",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 591615,
+  "sha256": "2f931111ab2745aa5a3b2ef0a99dc5beaf73d78f7674f2d90b4462319c1fc688",
+  "status": "extracted",
+  "pages": 43,
+  "empty_pages": [],
+  "markdown_bytes": 129270
+}

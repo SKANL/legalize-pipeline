@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LIMJ",
+  "title": "LEY del Instituto Mexicano de la Juventud",
+  "publication": "06/01/1999",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIMJ.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 399140,
+  "sha256": "326dc072878ee5db7b8e588c3abf36a993d286beadaf90c19c6bf88732d95db5",
+  "status": "extracted",
+  "pages": 19,
+  "empty_pages": [],
+  "markdown_bytes": 45666
+}

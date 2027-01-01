@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LMIGRA",
+  "title": "LEY de Migración",
+  "publication": "25/05/2011",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMigra.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 781391,
+  "sha256": "a823b87d27bee29da481750b9893f00024bd80aed8b0713bf8b1ac1e55b9b8de",
+  "status": "extracted",
+  "pages": 72,
+  "empty_pages": [],
+  "markdown_bytes": 213329
+}

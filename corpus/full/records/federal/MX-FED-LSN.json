@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSN",
+  "title": "LEY de Seguridad Nacional",
+  "publication": "31/01/2005",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSN.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 666346,
+  "sha256": "7b3cf7a0ff59f76503a97a535457c4a7dd3b1305e7a36f4fca82bd661eab1168",
+  "status": "extracted",
+  "pages": 32,
+  "empty_pages": [],
+  "markdown_bytes": 91366
+}

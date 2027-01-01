@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LPEAM",
+  "title": "LEY de Protección del Espacio Aéreo Mexicano",
+  "publication": "01/03/2023",
+  "modified": "01/03/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPEAM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 250690,
+  "sha256": "91c9521ab87e22ff0a199a3a017e0d22449cdf59dfc788f6e550a1833717f2df",
+  "status": "extracted",
+  "pages": 10,
+  "empty_pages": [],
+  "markdown_bytes": 27465
+}

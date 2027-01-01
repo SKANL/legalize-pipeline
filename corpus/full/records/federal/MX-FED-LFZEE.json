@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFZEE",
+  "title": "LEY Federal de Zonas Económicas Especiales",
+  "publication": "01/06/2016",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFZEE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 504123,
+  "sha256": "a4e37974114bed9b3882be9b609e1a2b3fffcad3834b03c9729ad6528ad06a5e",
+  "status": "extracted",
+  "pages": 30,
+  "empty_pages": [],
+  "markdown_bytes": 97618
+}

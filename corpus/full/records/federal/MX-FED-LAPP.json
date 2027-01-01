@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LAPP",
+  "title": "LEY de Asociaciones Público Privadas",
+  "publication": "16/01/2012",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAPP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 838399,
+  "sha256": "a4505a7bd41bc835f1def6fb030c42d8e74a2cc050d9c8fa08f91c9519e382bf",
+  "status": "extracted",
+  "pages": 61,
+  "empty_pages": [],
+  "markdown_bytes": 203348
+}

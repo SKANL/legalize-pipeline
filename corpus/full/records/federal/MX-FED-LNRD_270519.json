@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LNRD_270519",
+  "title": "LEY Nacional del Registro de Detenciones",
+  "publication": "27/05/2019",
+  "modified": "27/05/2019",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNRD_270519.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 248110,
+  "sha256": "0a9852297132d8972d0c2f77e1b67d614bd296632109065e703bd09254187aea",
+  "status": "extracted",
+  "pages": 9,
+  "empty_pages": [],
+  "markdown_bytes": 29199
+}

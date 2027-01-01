@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LHHEUM",
+  "title": "LEY de los Husos Horarios en los Estados Unidos Mexicanos",
+  "publication": "28/10/2022",
+  "modified": "29/11/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LHHEUM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 264727,
+  "sha256": "ee7dcf952a44974e79227e9b8b8752899672827c1adfcabedc0739ceca51e49e",
+  "status": "extracted",
+  "pages": 5,
+  "empty_pages": [],
+  "markdown_bytes": 12241
+}

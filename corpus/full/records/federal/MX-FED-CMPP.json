@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-CMPP",
+  "title": "CÓDIGO Militar de Procedimientos Penales",
+  "publication": "16/05/2016",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CMPP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1583823,
+  "sha256": "351c69a7bc3f61976933d76e45cf185a721a331a145778dd3f315df5216a5e32",
+  "status": "extracted",
+  "pages": 140,
+  "empty_pages": [],
+  "markdown_bytes": 462784
+}

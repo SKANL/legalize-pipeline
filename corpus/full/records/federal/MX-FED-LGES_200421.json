@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGES_200421",
+  "title": "LEY General de Educación Superior",
+  "publication": "20/04/2021",
+  "modified": "20/04/2021",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGES_200421.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 445712,
+  "sha256": "eaf7300918a6f5dc58fbd5f36373f914841ad3b728a6ac60d6c9ff2f28ec8e12",
+  "status": "extracted",
+  "pages": 48,
+  "empty_pages": [],
+  "markdown_bytes": 163845
+}

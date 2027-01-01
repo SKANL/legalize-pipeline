@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFRSP",
+  "title": "LEY Federal de Responsabilidades de los Servidores Públicos",
+  "publication": "31/12/1982",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRSP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 545975,
+  "sha256": "b377014351dbf3e21a9a031fa24fb97658db1d78f6d44d7b20efa1840d49d599",
+  "status": "extracted",
+  "pages": 39,
+  "empty_pages": [],
+  "markdown_bytes": 101185
+}

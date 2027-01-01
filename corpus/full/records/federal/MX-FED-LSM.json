@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSM",
+  "title": "LEY del Servicio Militar",
+  "publication": "11/09/1940",
+  "modified": "18/05/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 480896,
+  "sha256": "09cfa3f2c0feead6685bda1dd439f07db0a0d105acc1ef0e6669cf0df82ce3f0",
+  "status": "extracted",
+  "pages": 18,
+  "empty_pages": [],
+  "markdown_bytes": 46464
+}

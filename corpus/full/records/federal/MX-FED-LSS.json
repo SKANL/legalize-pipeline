@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSS",
+  "title": "LEY del Seguro Social",
+  "publication": "21/12/1995",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 2161638,
+  "sha256": "8a28a16e1dce1f8e666f4cce5ed19745bc912b2ab1ca49787d5d4bef229398ed",
+  "status": "extracted",
+  "pages": 181,
+  "empty_pages": [],
+  "markdown_bytes": 555278
+}

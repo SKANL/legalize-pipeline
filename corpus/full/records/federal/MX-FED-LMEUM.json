@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LMEUM",
+  "title": "LEY Monetaria de los Estados Unidos Mexicanos",
+  "publication": "27/07/1931",
+  "modified": "19/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMEUM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 648894,
+  "sha256": "0ba3f805964135cf2eac4cd05888a7c63c4c116657f25039d3d93af9102264be",
+  "status": "extracted",
+  "pages": 40,
+  "empty_pages": [],
+  "markdown_bytes": 103903
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGTAIP",
+  "title": "LEY General de Transparencia y Acceso a la Información Pública",
+  "publication": "20/03/2025",
+  "modified": "20/03/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTAIP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 749599,
+  "sha256": "e81e23876bd08da81cb8392af7054f6187ad043ca8f965777b455f9d12554e8b",
+  "status": "extracted",
+  "pages": 64,
+  "empty_pages": [],
+  "markdown_bytes": 257696
+}

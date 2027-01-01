@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFPRH",
+  "title": "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
+  "publication": "30/03/2006",
+  "modified": "09/04/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPRH.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1411811,
+  "sha256": "ce45c7c0c4e9099691e6e24bd2456d0b6f71f91ab27eedd5c4f2190b66d47741",
+  "status": "extracted",
+  "pages": 125,
+  "empty_pages": [],
+  "markdown_bytes": 410330
+}

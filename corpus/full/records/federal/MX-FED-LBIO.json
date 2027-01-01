@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LBIO",
+  "title": "LEY de Biocombustibles",
+  "publication": "18/03/2025",
+  "modified": "18/03/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LBio.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 441184,
+  "sha256": "c1870db657a6564bbeb692a1778472db811a920626822de553ff5ca5194f95b4",
+  "status": "extracted",
+  "pages": 23,
+  "empty_pages": [],
+  "markdown_bytes": 71994
+}

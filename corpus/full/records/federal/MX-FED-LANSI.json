@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LANSI",
+  "title": "LEY de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+  "publication": "11/08/2014",
+  "modified": "11/05/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LANSI.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 463396,
+  "sha256": "0e34f329befed4474eb7bc1bc195ba13bbe188edfbbabc914a44723e62eb9e44",
+  "status": "extracted",
+  "pages": 25,
+  "empty_pages": [],
+  "markdown_bytes": 80366
+}

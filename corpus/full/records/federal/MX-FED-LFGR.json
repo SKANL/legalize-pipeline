@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFGR",
+  "title": "LEY de la Fiscalía General de la República",
+  "publication": "20/05/2021",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFGR.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1115528,
+  "sha256": "cbd3307808b89748077396e108c02651da8099a5bc491657c17fa676618d85f1",
+  "status": "extracted",
+  "pages": 66,
+  "empty_pages": [],
+  "markdown_bytes": 212367
+}

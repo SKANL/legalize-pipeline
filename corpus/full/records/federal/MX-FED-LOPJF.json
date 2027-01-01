@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOPJF",
+  "title": "LEY Orgánica del Poder Judicial de la Federación",
+  "publication": "20/12/2024",
+  "modified": "28/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOPJF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 885319,
+  "sha256": "6569965cdfc64e4c223fc12d5a8ac885b7fad6cb432a0370d70f4dd7b8343fd1",
+  "status": "extracted",
+  "pages": 84,
+  "empty_pages": [],
+  "markdown_bytes": 323331
+}

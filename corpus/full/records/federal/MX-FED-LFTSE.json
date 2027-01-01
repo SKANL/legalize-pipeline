@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFTSE",
+  "title": "LEY Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional",
+  "publication": "28/12/1963",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFTSE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 802859,
+  "sha256": "2055ea67ac6fb6642ef90d1970e8ebf9870a0cb40c71930aa99d12dd446870fe",
+  "status": "extracted",
+  "pages": 60,
+  "empty_pages": [],
+  "markdown_bytes": 174881
+}

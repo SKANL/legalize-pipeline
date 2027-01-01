@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFAR",
+  "title": "LEY Federal de Austeridad Republicana",
+  "publication": "19/11/2019",
+  "modified": "16/04/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFAR.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 572761,
+  "sha256": "b01d875d525d1efbe4edf9f022f58c9afb56fb777581fc9eae1038c212e6b43c",
+  "status": "extracted",
+  "pages": 18,
+  "empty_pages": [],
+  "markdown_bytes": 54634
+}

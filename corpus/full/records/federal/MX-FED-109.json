@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-109",
+  "title": "LEY Federal de Juegos y Sorteos",
+  "publication": "31/12/1947",
+  "modified": "31/12/1947",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/109.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 258418,
+  "sha256": "5ae2f5245fba7e584da7b7912f7a25342b8af171b291f52befe753a9139ac277",
+  "status": "extracted",
+  "pages": 3,
+  "empty_pages": [],
+  "markdown_bytes": 10684
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFRCF",
+  "title": "LEY de Fiscalización y Rendición de Cuentas de la Federación",
+  "publication": "18/07/2016",
+  "modified": "15/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRCF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 657518,
+  "sha256": "cc687a4d8d9de93d2d3ec9b40b26d0273e108bb002a6f611806dc36ebce5ba2c",
+  "status": "extracted",
+  "pages": 49,
+  "empty_pages": [],
+  "markdown_bytes": 172207
+}

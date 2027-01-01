@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFPA",
+  "title": "LEY Federal de Procedimiento Administrativo",
+  "publication": "04/08/1994",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 525559,
+  "sha256": "a8b8019ba04a815ff0b146856625b2342e4366067e763ae5140dee7245212861",
+  "status": "extracted",
+  "pages": 34,
+  "empty_pages": [],
+  "markdown_bytes": 95112
+}

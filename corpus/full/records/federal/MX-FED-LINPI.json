@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LINPI",
+  "title": "LEY del Instituto Nacional de los Pueblos Indígenas",
+  "publication": "04/12/2018",
+  "modified": "29/12/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LINPI.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 423906,
+  "sha256": "f9c395f4ea69c08016d20173667f4c2dd5de0b2898bb119d806e8274dca6dd98",
+  "status": "extracted",
+  "pages": 20,
+  "empty_pages": [],
+  "markdown_bytes": 58343
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-REG_DIPUTADOS",
+  "title": "REGLAMENTO de la Cámara de Diputados",
+  "publication": "24/12/2010",
+  "modified": "07/05/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/Reg_Diputados.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1237560,
+  "sha256": "6fa1d25c31c4d8c2cc8074208b10a2f3ff35fecce26c1cc03ba18117cfec80d1",
+  "status": "extracted",
+  "pages": 146,
+  "empty_pages": [],
+  "markdown_bytes": 349398
+}

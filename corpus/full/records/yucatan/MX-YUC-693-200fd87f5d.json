@@ -1,0 +1,20 @@
+{
+  "id": "MX-YUC-693-200fd87f5d",
+  "title": "LEY DE IMPRENTA",
+  "publication": "1917-04-30",
+  "modified": "1917-04-30",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_78.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 263236,
+  "sha256": "1cdf0f90f8902277631d1bcac184ea845b4961c1e888bfd193ad8cec93e550bb",
+  "status": "extracted",
+  "pages": 16,
+  "empty_pages": [],
+  "markdown_bytes": 30086
+}

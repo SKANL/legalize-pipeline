@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFRPE",
+  "title": "LEY Federal de Responsabilidad Patrimonial del Estado",
+  "publication": "31/12/2004",
+  "modified": "29/12/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRPE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 391126,
+  "sha256": "05390b6c1389b13c8004675b51e5da49bbdbba01c352e844ec1ccaf9b5abf1da",
+  "status": "extracted",
+  "pages": 15,
+  "empty_pages": [],
+  "markdown_bytes": 46695
+}

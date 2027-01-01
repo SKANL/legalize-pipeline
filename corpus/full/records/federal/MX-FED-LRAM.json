@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LRAM",
+  "title": "LEY de Recompensas de la Armada de México",
+  "publication": "14/01/1985",
+  "modified": "22/11/2021",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRAM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 481327,
+  "sha256": "d0b2beb3d2e66847880d4c4270b4af4df1db63b22d6e5ac93883eca832652d6c",
+  "status": "extracted",
+  "pages": 16,
+  "empty_pages": [],
+  "markdown_bytes": 54103
+}

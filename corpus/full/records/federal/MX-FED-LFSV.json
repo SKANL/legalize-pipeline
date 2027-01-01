@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFSV",
+  "title": "LEY Federal de Sanidad Vegetal",
+  "publication": "05/01/1994",
+  "modified": "11/05/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSV.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 635629,
+  "sha256": "ca472228c60fb0c4f46b3f473ad478b2fbe2909d7b21da7bf9ba483aa2a5edd6",
+  "status": "extracted",
+  "pages": 39,
+  "empty_pages": [],
+  "markdown_bytes": 119905
+}

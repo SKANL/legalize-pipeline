@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LPO",
+  "title": "LEY de Productos Orgánicos",
+  "publication": "07/02/2006",
+  "modified": "07/02/2006",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPO.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 213923,
+  "sha256": "2c0605e891e16c74283ed14d0adf749dba4cab1ad67909a2a5934f8e38b641a6",
+  "status": "extracted",
+  "pages": 12,
+  "empty_pages": [],
+  "markdown_bytes": 38264
+}

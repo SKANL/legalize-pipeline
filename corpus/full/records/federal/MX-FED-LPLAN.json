@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LPLAN",
+  "title": "LEY de Planeación",
+  "publication": "05/01/1983",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LPlan.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 496203,
+  "sha256": "5a909996d6ef791fa377611c040a212dcf838cbf54ba16a7d7d0baaa57ac9962",
+  "status": "extracted",
+  "pages": 32,
+  "empty_pages": [],
+  "markdown_bytes": 87853
+}

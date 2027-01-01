@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LIVA",
+  "title": "LEY del Impuesto al Valor Agregado",
+  "publication": "29/12/1978",
+  "modified": "12/11/2021",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIVA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1249332,
+  "sha256": "f2b5b1770441a6a4e48f3ade408f9ff7a3e9c81bd5d529e52484f49e4a8e91a6",
+  "status": "extracted",
+  "pages": 128,
+  "empty_pages": [],
+  "markdown_bytes": 377584
+}

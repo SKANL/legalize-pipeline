@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSP",
+  "title": "LEY de Sistemas de Pagos",
+  "publication": "12/12/2002",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 451761,
+  "sha256": "43eeef86db897e9d52872f6d4cf2d1b8168936e0b0ce8486e24aa9f9b8b87508",
+  "status": "extracted",
+  "pages": 14,
+  "empty_pages": [],
+  "markdown_bytes": 46476
+}

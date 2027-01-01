@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFVV",
+  "title": "LEY Federal de Variedades Vegetales",
+  "publication": "25/10/1996",
+  "modified": "11/05/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFVV.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 397205,
+  "sha256": "9ed842aa48bd26aee06dc45bbdbd65efcb32343c78040a5a5d091275bec38343",
+  "status": "extracted",
+  "pages": 16,
+  "empty_pages": [],
+  "markdown_bytes": 45555
+}

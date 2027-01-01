@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFCA",
+  "title": "LEY Federal de Cine y el Audiovisual",
+  "publication": "22/05/2026",
+  "modified": "22/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFCA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 413971,
+  "sha256": "29f509ea5cd695b026dca622c5cee399dc723086316b2038d061d59a4e438de2",
+  "status": "extracted",
+  "pages": 19,
+  "empty_pages": [],
+  "markdown_bytes": 74939
+}

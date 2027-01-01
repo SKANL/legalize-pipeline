@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LNSIJPA",
+  "title": "LEY Nacional del Sistema Integral de Justicia Penal para Adolescentes",
+  "publication": "16/06/2016",
+  "modified": "20/12/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNSIJPA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 847185,
+  "sha256": "8ab4065da6e313be48a524d93dfc9042fed41c2e5e0cf86c74894f58a18e218f",
+  "status": "extracted",
+  "pages": 84,
+  "empty_pages": [],
+  "markdown_bytes": 266737
+}

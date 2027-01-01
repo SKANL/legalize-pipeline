@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFPCA",
+  "title": "LEY Federal de Procedimiento Contencioso Administrativo",
+  "publication": "01/12/2005",
+  "modified": "09/06/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 867009,
+  "sha256": "d2a25adcb45f622bbbf2a4e58f1139fb5236961fe86de3dd9ad9de2dfa21d54e",
+  "status": "extracted",
+  "pages": 80,
+  "empty_pages": [],
+  "markdown_bytes": 260098
+}

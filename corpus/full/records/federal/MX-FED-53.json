@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-53",
+  "title": "LEY de Nacionalidad",
+  "publication": "23/01/1998",
+  "modified": "23/04/2012",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/53.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 434236,
+  "sha256": "0d1600be2162e00dfec7505d7ce4c23ec2e29f43e298bc94e7301146eead38f7",
+  "status": "extracted",
+  "pages": 11,
+  "empty_pages": [],
+  "markdown_bytes": 26802
+}

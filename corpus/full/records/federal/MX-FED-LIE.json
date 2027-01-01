@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LIE",
+  "title": "LEY de Inversión Extranjera",
+  "publication": "27/12/1993",
+  "modified": "19/11/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 757693,
+  "sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977",
+  "status": "extracted",
+  "pages": 61,
+  "empty_pages": [],
+  "markdown_bytes": 190829
+}

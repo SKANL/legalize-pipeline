@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGVS",
+  "title": "LEY General de Vida Silvestre",
+  "publication": "03/07/2000",
+  "modified": "16/07/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGVS.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 772548,
+  "sha256": "b82b6148e235121951a94cb388fe59dbebe4212c8a6c85f26704873150827911",
+  "status": "extracted",
+  "pages": 79,
+  "empty_pages": [],
+  "markdown_bytes": 224127
+}

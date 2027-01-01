@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-105",
+  "title": "LEY Federal de Correduría Pública",
+  "publication": "29/12/1992",
+  "modified": "09/04/2012",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/105.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 388122,
+  "sha256": "471480d2f55997cdb7b7d372e4f1e1c9a7c72c34cbb1e4186299dc35ad6e2535",
+  "status": "extracted",
+  "pages": 13,
+  "empty_pages": [],
+  "markdown_bytes": 35746
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFSP",
+  "title": "LEY Federal de Seguridad Privada",
+  "publication": "06/07/2006",
+  "modified": "17/10/2011",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 365989,
+  "sha256": "08a1e07c7b82309ac734f7905b7457f059141336731e7b9047042f5bd84aac69",
+  "status": "extracted",
+  "pages": 25,
+  "empty_pages": [],
+  "markdown_bytes": 73159
+}

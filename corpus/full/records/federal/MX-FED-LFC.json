@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFC",
+  "title": "LEY Federal de Cinematografía",
+  "publication": "29/12/1992",
+  "modified": "22/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 860679,
+  "sha256": "0eede83f8f84e6d12074963f84dd94d8e3ab5a2b38ce11e789e6afd54b77606e",
+  "status": "extracted",
+  "pages": 31,
+  "empty_pages": [],
+  "markdown_bytes": 90205
+}

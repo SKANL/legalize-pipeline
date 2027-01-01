@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGP",
+  "title": "LEY General de Población",
+  "publication": "07/01/1974",
+  "modified": "16/07/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 518000,
+  "sha256": "15e8cb5ca11592f331fca6a94784cce3dd58837397857f2d764476768d0ca780",
+  "status": "extracted",
+  "pages": 32,
+  "empty_pages": [],
+  "markdown_bytes": 74925
+}

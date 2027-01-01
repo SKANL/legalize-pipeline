@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOEFAM",
+  "title": "LEY Orgánica del Ejército y Fuerza Aérea Mexicanos",
+  "publication": "26/12/1986",
+  "modified": "16/07/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOEFAM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 991498,
+  "sha256": "6edcf3cbe4e1e01dd12e691d672534d0d2e22028f7bf81c46ecf9e6f4c9148c7",
+  "status": "extracted",
+  "pages": 75,
+  "empty_pages": [],
+  "markdown_bytes": 198903
+}

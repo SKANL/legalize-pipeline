@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-CFPC",
+  "title": "CÓDIGO Federal de Procedimientos Civiles",
+  "publication": "24/02/1943",
+  "modified": "17/06/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CFPC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1549659,
+  "sha256": "db545f3918f1c1907dac23d6431d5076c8de91af1fbf97dcf5b5b2a68b165299",
+  "status": "extracted",
+  "pages": 129,
+  "empty_pages": [],
+  "markdown_bytes": 405721
+}

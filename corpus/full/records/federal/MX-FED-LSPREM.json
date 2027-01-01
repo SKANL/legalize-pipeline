@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LSPREM",
+  "title": "LEY del Sistema Público de Radiodifusión del Estado Mexicano",
+  "publication": "14/07/2014",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSPREM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 646502,
+  "sha256": "bcc21844355854fe331c842c21436d721d6c2856b5c5986715fe39f4a845b317",
+  "status": "extracted",
+  "pages": 35,
+  "empty_pages": [],
+  "markdown_bytes": 115394
+}

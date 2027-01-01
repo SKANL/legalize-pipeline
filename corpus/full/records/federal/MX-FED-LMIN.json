@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LMIN",
+  "title": "LEY de Minería",
+  "publication": "26/06/1992",
+  "modified": "08/05/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMin.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 647752,
+  "sha256": "22262b49007ce5a26efe0c942142721b710b0de7675459bf05bf8e99b60b7746",
+  "status": "extracted",
+  "pages": 47,
+  "empty_pages": [],
+  "markdown_bytes": 148370
+}

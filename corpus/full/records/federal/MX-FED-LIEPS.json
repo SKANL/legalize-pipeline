@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LIEPS",
+  "title": "LEY del Impuesto Especial sobre Producción y Servicios",
+  "publication": "30/12/1980",
+  "modified": "22/12/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIEPS.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1775862,
+  "sha256": "32639ede8448f91e6ddde556d4b8bceaf349b904bc21631f06e1c8a7a3d416f4",
+  "status": "extracted",
+  "pages": 165,
+  "empty_pages": [],
+  "markdown_bytes": 454528
+}

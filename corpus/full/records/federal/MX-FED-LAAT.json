@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LAAT",
+  "title": "LEY de Ayuda Alimentaria para los Trabajadores",
+  "publication": "17/01/2011",
+  "modified": "17/01/2011",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAAT.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 305931,
+  "sha256": "2e6462a9ddd472efe129d2285c1602316c91640646847da74dbf13363c5238fb",
+  "status": "extracted",
+  "pages": 6,
+  "empty_pages": [],
+  "markdown_bytes": 16700
+}

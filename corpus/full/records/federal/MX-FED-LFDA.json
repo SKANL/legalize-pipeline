@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFDA",
+  "title": "LEY Federal del Derecho de Autor",
+  "publication": "24/12/1996",
+  "modified": "18/12/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 980780,
+  "sha256": "a31face7d4c71bd459e67aaad6fd907a0569a5ad7af9089ac98d90e3029359ac",
+  "status": "extracted",
+  "pages": 89,
+  "empty_pages": [],
+  "markdown_bytes": 270068
+}

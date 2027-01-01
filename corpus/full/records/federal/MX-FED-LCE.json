@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LCE",
+  "title": "LEY de Comercio Exterior",
+  "publication": "27/07/1993",
+  "modified": "01/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LCE.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 573351,
+  "sha256": "3f114f47007c21b4691bad502b786b45aa5e45c1571bd56dd8ca4f5af991b459",
+  "status": "extracted",
+  "pages": 40,
+  "empty_pages": [],
+  "markdown_bytes": 123295
+}

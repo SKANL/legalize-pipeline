@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-CPF",
+  "title": "CÓDIGO Penal Federal",
+  "publication": "14/08/1931",
+  "modified": "13/11/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 2816341,
+  "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
+  "status": "extracted",
+  "pages": 356,
+  "empty_pages": [],
+  "markdown_bytes": 887996
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFISAN",
+  "title": "LEY Federal del Impuesto sobre Automóviles Nuevos",
+  "publication": "30/12/1996",
+  "modified": "28/12/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFISAN.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 580378,
+  "sha256": "ef658aa6a3b15e99a4d19edaa6713598a37523f4179ae69a4462bcb8ca870eb1",
+  "status": "extracted",
+  "pages": 44,
+  "empty_pages": [],
+  "markdown_bytes": 82186
+}

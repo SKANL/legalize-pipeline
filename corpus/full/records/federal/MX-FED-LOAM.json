@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOAM",
+  "title": "LEY Orgánica de la Armada de México",
+  "publication": "07/11/2025",
+  "modified": "07/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 348645,
+  "sha256": "476c757523ccdbe6825029df4b37990c8def13ecf98e1bb66e4ace738d33946a",
+  "status": "extracted",
+  "pages": 21,
+  "empty_pages": [],
+  "markdown_bytes": 75040
+}

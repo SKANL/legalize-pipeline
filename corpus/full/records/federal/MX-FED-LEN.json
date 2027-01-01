@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LEN",
+  "title": "LEY de Educación Naval",
+  "publication": "12/03/2019",
+  "modified": "24/03/2023",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEN.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 332667,
+  "sha256": "1cbe263920b6492766c004f8a08e5d20b06c1463a730f0c82f6bbd38406ff91a",
+  "status": "extracted",
+  "pages": 7,
+  "empty_pages": [],
+  "markdown_bytes": 16517
+}

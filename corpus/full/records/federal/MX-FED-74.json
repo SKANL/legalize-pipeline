@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-74",
+  "title": "LEY del Banco de México",
+  "publication": "23/12/1993",
+  "modified": "10/01/2014",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 498554,
+  "sha256": "14b84c537ed334d20f50824a46a9ce7fbbe826058b139daf112ab4087f566f71",
+  "status": "extracted",
+  "pages": 36,
+  "empty_pages": [],
+  "markdown_bytes": 118472
+}

@@ -1,0 +1,18 @@
+{
+  "id": "MX-YUC-93-07ca033382",
+  "title": "LEY DE PROFESIONES DEL ESTADO DE YUCATAN.",
+  "publication": "1989-02-23",
+  "modified": "2016-12-28",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/4f2530126748fb5f9f2634d38059f630.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 3792481,
+  "sha256": "c66886cb0bc1af82e550f315cbd247d1a3083b7094bd550c1e80ba6c3d58fdd6",
+  "status": "pdf_only",
+  "error": "ValueError: PDF contains no extractable text"
+}

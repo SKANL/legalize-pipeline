@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFRA",
+  "title": "LEY Federal de Responsabilidad Ambiental",
+  "publication": "07/06/2013",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 450385,
+  "sha256": "7211b1c71876d2ea4776c11dc1e045ebbb34b7e98b130f16c7864f75f5e90744",
+  "status": "extracted",
+  "pages": 23,
+  "empty_pages": [],
+  "markdown_bytes": 72677
+}

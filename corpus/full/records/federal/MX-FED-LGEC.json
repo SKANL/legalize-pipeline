@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGEC",
+  "title": "LEY General de Economía Circular",
+  "publication": "19/01/2026",
+  "modified": "19/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGEC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 421913,
+  "sha256": "89220c0c86445a873067e0095b4591c11847dfd11595ca3e11bbfcf09cef6754",
+  "status": "extracted",
+  "pages": 20,
+  "empty_pages": [],
+  "markdown_bytes": 75975
+}

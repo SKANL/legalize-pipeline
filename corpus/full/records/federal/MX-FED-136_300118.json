@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-136_300118",
+  "title": "LEY Federal de Deuda Pública",
+  "publication": "31/12/1976",
+  "modified": "30/01/2018",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/136_300118.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 480190,
+  "sha256": "be4e1666f8a8b3dfdcbbc047aed6542b4982972d1297e2e04dee839e30cc0ce1",
+  "status": "extracted",
+  "pages": 22,
+  "empty_pages": [],
+  "markdown_bytes": 66148
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGAG",
+  "title": "LEY General de Aguas",
+  "publication": "11/12/2025",
+  "modified": "11/12/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGAg.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 310018,
+  "sha256": "025de5f30e5b2b422e8654f9470ddefda03486c72a732489146cfe09065d5409",
+  "status": "extracted",
+  "pages": 15,
+  "empty_pages": [],
+  "markdown_bytes": 45557
+}

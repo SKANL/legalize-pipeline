@@ -1,0 +1,20 @@
+{
+  "id": "MX-MERIDA-G932-CONSTRUCCIONES",
+  "title": "Reglamento de Construcciones del Municipio de Mérida",
+  "publication": "2018-01-05",
+  "modified": "2018-01-05",
+  "url": "https://www.merida.gob.mx/municipio/portal/norma/contenido/pdfs/archivos2015-2018/reg_construcciones.pdf",
+  "catalog": "https://www.merida.gob.mx/municipio/portal/norma/contenido/pdfs/archivos2015-2018/reg_construcciones.pdf",
+  "jurisdiction": "mx-yuc-merida",
+  "department": "Ayuntamiento de Mérida",
+  "rank": "reglamento",
+  "state": "as_enacted",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "merida",
+  "pdf_bytes": 26700938,
+  "sha256": "e670f0523f9a5d18805fd22d5177c557c8940c0440c5503c5706dabaf3e887bf",
+  "status": "extracted",
+  "pages": 274,
+  "empty_pages": [],
+  "markdown_bytes": 537736
+}

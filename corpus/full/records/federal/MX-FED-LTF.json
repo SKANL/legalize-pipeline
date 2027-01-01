@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LTF",
+  "title": "LEY de Tesorería de la Federación",
+  "publication": "30/12/2015",
+  "modified": "30/12/2015",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LTF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 410131,
+  "sha256": "ef712663724737ddfd8542c8104eeb983303f651b7cf8a76bba9d30539a7e6fa",
+  "status": "extracted",
+  "pages": 20,
+  "empty_pages": [],
+  "markdown_bytes": 68750
+}

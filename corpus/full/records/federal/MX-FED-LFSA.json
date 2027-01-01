@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFSA",
+  "title": "LEY Federal de Sanidad Animal",
+  "publication": "25/07/2007",
+  "modified": "21/05/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 802286,
+  "sha256": "199baa54ad422398c57a8c173ef25c3a75ed0d6532128d244fcd46246e6f4e08",
+  "status": "extracted",
+  "pages": 65,
+  "empty_pages": [],
+  "markdown_bytes": 205510
+}

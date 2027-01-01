@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LISR",
+  "title": "LEY del Impuesto sobre la Renta",
+  "publication": "11/12/2013",
+  "modified": "13/11/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 3352912,
+  "sha256": "dc210b58a6d6b1f326a66127f16d5e64b68e3f9ab4ea91ca3161165a0e5a1944",
+  "status": "extracted",
+  "pages": 343,
+  "empty_pages": [],
+  "markdown_bytes": 1280180
+}

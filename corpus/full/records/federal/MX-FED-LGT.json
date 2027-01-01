@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGT",
+  "title": "LEY General de Turismo",
+  "publication": "17/06/2009",
+  "modified": "13/11/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 701393,
+  "sha256": "f6f3548d24a81d3a216427bb6b273153e6324977813549bba9cde68f19aa0a68",
+  "status": "extracted",
+  "pages": 48,
+  "empty_pages": [],
+  "markdown_bytes": 128821
+}

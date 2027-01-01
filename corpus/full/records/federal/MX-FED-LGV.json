@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGV",
+  "title": "LEY General de Víctimas",
+  "publication": "09/01/2013",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGV.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1008048,
+  "sha256": "a80f78c0af4f819fec217034a53d1a9d432227f801456803a042d41dd4cbe1c8",
+  "status": "extracted",
+  "pages": 97,
+  "empty_pages": [],
+  "markdown_bytes": 316658
+}

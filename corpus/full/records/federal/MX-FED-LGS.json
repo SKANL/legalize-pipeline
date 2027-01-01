@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGS",
+  "title": "LEY General de Salud",
+  "publication": "07/02/1984",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGS.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 3286114,
+  "sha256": "a2d3f947b369e4383f2f27a4e9bd819a3dba768ab9bae527e6388e30c1f9e06c",
+  "status": "extracted",
+  "pages": 376,
+  "empty_pages": [],
+  "markdown_bytes": 1002268
+}

@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOSHF",
+  "title": "LEY Orgánica de Sociedad Hipotecaria Federal",
+  "publication": "11/10/2001",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOSHF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 449114,
+  "sha256": "00a876c2b691175df0253958b3f337e05d3610e11b79336ad1570539013d2865",
+  "status": "extracted",
+  "pages": 25,
+  "empty_pages": [],
+  "markdown_bytes": 77682
+}

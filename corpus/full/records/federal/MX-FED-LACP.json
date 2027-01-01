@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LACP",
+  "title": "LEY de Ahorro y Crédito Popular",
+  "publication": "04/06/2001",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LACP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1359185,
+  "sha256": "d7c97f38c1dfe7dbf0ac5eba162d5fedb51dd132975912cf6e84aee9a614f348",
+  "status": "extracted",
+  "pages": 150,
+  "empty_pages": [],
+  "markdown_bytes": 520159
+}

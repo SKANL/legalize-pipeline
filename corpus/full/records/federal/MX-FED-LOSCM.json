@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOSCM",
+  "title": "LEY Orgánica del Seminario de Cultura Mexicana",
+  "publication": "31/12/1949",
+  "modified": "11/05/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOSCM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 392101,
+  "sha256": "3a8abeaf33ba188a87c9429e18d0bebad276455c857ab3febea81702d5e3a56c",
+  "status": "extracted",
+  "pages": 5,
+  "empty_pages": [],
+  "markdown_bytes": 12290
+}

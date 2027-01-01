@@ -1,0 +1,18 @@
+{
+  "id": "MX-YUC-373-6ceebc163c",
+  "title": "CÓDIGO DE PROCEDIMIENTOS CIVILES DE YUCATÁN",
+  "publication": "1941-12-24",
+  "modified": "2016-12-28",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/codigos/8a2fc7c5d692fbd7edc40459d8809ad3.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/codigos",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 30414781,
+  "sha256": "49059a9e0dee68a429c574a56223f1cbec8203ade66e46f562f520acc5c1c243",
+  "status": "pdf_only",
+  "error": "ValueError: PDF contains no extractable text"
+}

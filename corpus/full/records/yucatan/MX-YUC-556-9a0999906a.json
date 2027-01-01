@@ -1,0 +1,20 @@
+{
+  "id": "MX-YUC-556-9a0999906a",
+  "title": "LEY DE BIENES DEL ESTADO DE YUCATÁN",
+  "publication": "2012-09-08",
+  "modified": "2012-09-08",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_441.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 600511,
+  "sha256": "a449c15f2bf4449db3334026b79957c009810ced2c50237565a2c05958c1062f",
+  "status": "extracted",
+  "pages": 57,
+  "empty_pages": [],
+  "markdown_bytes": 94749
+}

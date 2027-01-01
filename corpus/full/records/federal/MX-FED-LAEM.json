@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LAEM",
+  "title": "LEY que crea la Agencia Espacial Mexicana",
+  "publication": "30/07/2010",
+  "modified": "30/07/2010",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAEM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 241824,
+  "sha256": "b007340fd742c125439e4f037c7aae09f2fe9e55f88a9f194079e0daebfc1dca",
+  "status": "extracted",
+  "pages": 9,
+  "empty_pages": [],
+  "markdown_bytes": 24858
+}

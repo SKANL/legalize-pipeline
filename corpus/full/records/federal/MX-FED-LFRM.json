@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFRM",
+  "title": "LEY Federal de Revocación de Mandato",
+  "publication": "14/09/2021",
+  "modified": "26/09/2022",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFRM.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 608253,
+  "sha256": "eddfcf458c46cacee55392a138412b0d014bcc306c455d92ed94250efce4904c",
+  "status": "extracted",
+  "pages": 21,
+  "empty_pages": [],
+  "markdown_bytes": 61421
+}

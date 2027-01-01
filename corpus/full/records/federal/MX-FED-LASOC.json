@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LASOC",
+  "title": "LEY de Asistencia Social",
+  "publication": "02/09/2004",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LASoc.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 429571,
+  "sha256": "d8e73214cb24d2de425b58971ee1f4ff50a7ae1b7eeeff05c929649818601228",
+  "status": "extracted",
+  "pages": 31,
+  "empty_pages": [],
+  "markdown_bytes": 77854
+}

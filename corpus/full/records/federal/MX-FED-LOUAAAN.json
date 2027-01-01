@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOUAAAN",
+  "title": "LEY Orgánica de la Universidad Autónoma Agraria Antonio Narro",
+  "publication": "26/04/2006",
+  "modified": "26/04/2006",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOUAAAN.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 183251,
+  "sha256": "0684841d80e27cadbc489695f617c672fe74cb5510970a0b2d0c762cf648ed27",
+  "status": "extracted",
+  "pages": 8,
+  "empty_pages": [],
+  "markdown_bytes": 21749
+}

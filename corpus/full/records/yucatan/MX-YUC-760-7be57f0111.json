@@ -1,0 +1,18 @@
+{
+  "id": "MX-YUC-760-7be57f0111",
+  "title": "LEY DE OBRA PÚBLICA Y SERVICIOS CONEXOS DEL ESTADO DE YUCATÁN",
+  "publication": "2007-04-25",
+  "modified": "2016-12-28",
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/003804f4d92494702e4cd6498821913f.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 11362019,
+  "sha256": "89505850f5f3effe42a6372540ae05ad08346d1d33bfabf033e649e8df8cdacf",
+  "status": "pdf_only",
+  "error": "ValueError: PDF contains no extractable text"
+}

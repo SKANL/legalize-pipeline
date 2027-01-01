@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-124",
+  "title": "LEY Federal del Mar",
+  "publication": "08/01/1986",
+  "modified": "08/01/1986",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/124.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 317132,
+  "sha256": "8d9eac4d6509cf79f1755895a3e93d6268d423ab101ab08c6fd734f55a5a7818",
+  "status": "extracted",
+  "pages": 11,
+  "empty_pages": [],
+  "markdown_bytes": 32922
+}

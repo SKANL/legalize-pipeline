@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LNEP",
+  "title": "LEY Nacional de Ejecución Penal",
+  "publication": "16/06/2016",
+  "modified": "01/04/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LNEP.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 934359,
+  "sha256": "91abecabe50a5e414e0835daa9086ce3b307fffb9ebe626dab3bb9d1eae51680",
+  "status": "extracted",
+  "pages": 78,
+  "empty_pages": [],
+  "markdown_bytes": 244431
+}

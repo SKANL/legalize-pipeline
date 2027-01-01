@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-CCF",
+  "title": "CÓDIGO Civil Federal",
+  "publication": "26/05/1928",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "codigo",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 3415624,
+  "sha256": "4d4090f60137ce0d82bf321c24c962f698c407910fc94ebeb34b49d0a4236a76",
+  "status": "extracted",
+  "pages": 370,
+  "empty_pages": [],
+  "markdown_bytes": 1063997
+}

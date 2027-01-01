@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFDC",
+  "title": "LEY Federal de los Derechos del Contribuyente",
+  "publication": "23/06/2005",
+  "modified": "23/06/2005",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 246811,
+  "sha256": "70f871ee9f8791063f9da9df9eab93b68efc1f2878f8024299bb5cd93b238658",
+  "status": "extracted",
+  "pages": 7,
+  "empty_pages": [],
+  "markdown_bytes": 24087
+}

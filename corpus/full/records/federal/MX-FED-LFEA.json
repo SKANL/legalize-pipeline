@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFEA",
+  "title": "LEY de Firma Electrónica Avanzada",
+  "publication": "11/01/2012",
+  "modified": "14/11/2025",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFEA.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 409700,
+  "sha256": "102031c59185ac31397dbd722281bc02046fd4f5db4af7fb9348ffeddcbb2842",
+  "status": "extracted",
+  "pages": 18,
+  "empty_pages": [],
+  "markdown_bytes": 53993
+}

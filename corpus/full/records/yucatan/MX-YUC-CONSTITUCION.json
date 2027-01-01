@@ -1,0 +1,20 @@
+{
+  "id": "MX-YUC-CONSTITUCION",
+  "title": "Constitución Política del Estado de Yucatán",
+  "publication": "1918-01-14",
+  "modified": "2026-09-04",
+  "url": "https://www.congresoyucatan.gob.mx/storage/documentos/constitucion.pdf",
+  "catalog": "https://www.congresoyucatan.gob.mx/legislacion",
+  "jurisdiction": "mx-yuc",
+  "department": "Congreso del Estado de Yucatán",
+  "rank": "constitucion",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "yucatan",
+  "pdf_bytes": 2679153,
+  "sha256": "b25481c6bc7867c9c252f3e040c6efceebeef1be52818e0c426cbcdb1fca8227",
+  "status": "extracted",
+  "pages": 352,
+  "empty_pages": [],
+  "markdown_bytes": 741239
+}

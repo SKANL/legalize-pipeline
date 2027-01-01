@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LOAPF",
+  "title": "LEY Orgánica de la Administración Pública Federal",
+  "publication": "29/12/1976",
+  "modified": "07/05/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LOAPF.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 2038522,
+  "sha256": "3edf486e601217f5f595f94f56832d8845cbd9193b6494af52473237252bcc5f",
+  "status": "extracted",
+  "pages": 206,
+  "empty_pages": [],
+  "markdown_bytes": 614211
+}

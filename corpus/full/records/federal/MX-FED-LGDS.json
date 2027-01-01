@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGDS",
+  "title": "LEY General de Desarrollo Social",
+  "publication": "20/01/2004",
+  "modified": "15/01/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDS.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 483882,
+  "sha256": "32822f50bb2de81185408f9450d61a49d678429c52c5379822a507c7027a5275",
+  "status": "extracted",
+  "pages": 40,
+  "empty_pages": [],
+  "markdown_bytes": 96495
+}

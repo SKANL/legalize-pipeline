@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LFD",
+  "title": "LEY Federal de Derechos",
+  "publication": "31/12/1981",
+  "modified": "13/11/2026",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 5184473,
+  "sha256": "62ca5a1ad36c23db33d855a1c99cc012fb33c726c37531100441e7681373a2ea",
+  "status": "extracted",
+  "pages": 566,
+  "empty_pages": [],
+  "markdown_bytes": 1841140
+}

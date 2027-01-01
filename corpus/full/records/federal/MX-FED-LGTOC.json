@@ -1,0 +1,20 @@
+{
+  "id": "MX-FED-LGTOC",
+  "title": "LEY General de Títulos y Operaciones de Crédito",
+  "publication": "27/08/1932",
+  "modified": "26/03/2024",
+  "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGTOC.pdf",
+  "catalog": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+  "jurisdiction": "",
+  "department": "Cámara de Diputados",
+  "rank": "ley",
+  "state": "current",
+  "status_basis": "catalogue listing; validity not independently verified",
+  "group": "federal",
+  "pdf_bytes": 1205962,
+  "sha256": "cf8a5d05500ddbe21885db4a8f1128cf95b3aaab95b7982a47aa33baea652361",
+  "status": "extracted",
+  "pages": 118,
+  "empty_pages": [],
+  "markdown_bytes": 407907
+}
