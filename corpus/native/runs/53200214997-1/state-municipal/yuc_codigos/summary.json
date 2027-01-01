@@ -1,0 +1,16 @@
+{
+  "source": "yuc_codigos",
+  "discovered": 9,
+  "attempted": 9,
+  "downloaded": 9,
+  "extracted": 9,
+  "statuses": {
+    "extracted": 9
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "source": "yuc_constitucion",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_leyes",
+    "discovered": 1215,
+    "attempted": 1215,
+    "downloaded": 1214,
+    "extracted": 1214,
+    "statuses": {
+      "extracted": 1214,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_codigos",
+    "discovered": 9,
+    "attempted": 9,
+    "downloaded": 9,
+    "extracted": 9,
+    "statuses": {
+      "extracted": 9
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_reglamentos",
+    "discovered": 4,
+    "attempted": 4,
+    "downloaded": 4,
+    "extracted": 4,
+    "statuses": {
+      "extracted": 4
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_diario",
+    "discovered": 6,
+    "attempted": 6,
+    "downloaded": 6,
+    "extracted": 6,
+    "statuses": {
+      "extracted": 6
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_registro",
+    "discovered": 1067,
+    "attempted": 1067,
+    "downloaded": 1067,
+    "extracted": 1067,
+    "statuses": {
+      "extracted": 1067
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_tsj",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_consejo",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "merida_registro",
+    "discovered": 5,
+    "attempted": 5,
+    "downloaded": 5,
+    "extracted": 5,
+    "statuses": {
+      "extracted": 5
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "merida_gaceta",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "merida_ojn",
+    "discovered": 5,
+    "attempted": 5,
+    "downloaded": 5,
+    "extracted": 5,
+    "statuses": {
+      "extracted": 5
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  }
+]

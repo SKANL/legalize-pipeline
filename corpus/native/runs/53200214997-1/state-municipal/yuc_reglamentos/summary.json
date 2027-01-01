@@ -1,0 +1,16 @@
+{
+  "source": "yuc_reglamentos",
+  "discovered": 4,
+  "attempted": 4,
+  "downloaded": 4,
+  "extracted": 4,
+  "statuses": {
+    "extracted": 4
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}
