@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC17.pdf",
+  "title": "DECRETO Promulgatorio del Protocolo por el que se Sustituye el Tratado de Libre Comercio de Am�rica del Norte por el Tratado entre los Estados Unidos Mexicanos, los Estados Unidos de Am�rica y Canad�, hecho en Buenos Aires, el treinta de noviembre de dos mil dieciocho; del Protocolo Modificatorio al Tratado entre los Estados Unidos Mexicanos, los Estados Unidos de Am�rica y Canad�, hecho en la Ciudad de M�xico el diez de diciembre de dos mil diecinueve",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "11bb6f3b5786b4f24443839b",
+  "text_state": "unverified_snapshot",
+  "checksum": "ca0cd4902a49b156f4f29c3448f5c01ad3647bc31c71dd99bad7bc931ab1b3ef",
+  "bytes": 11484356,
+  "downloaded": true,
+  "pages": 1101,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC4.pdf",
+  "title": "Tratado de Arbitraje entre los Estados Unidos Mexicanos y la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "d6f0b50a7e91341f0a8a60b7",
+  "text_state": "unverified_snapshot",
+  "checksum": "8d761a439768fe69d484d85c9d45a4a390e1a9326912a66274abdb87b810e476",
+  "bytes": 20263,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

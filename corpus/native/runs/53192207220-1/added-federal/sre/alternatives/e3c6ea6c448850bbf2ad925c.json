@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC13.pdf",
+  "title": "Decisiones 42 y 43 de la Comisi�n Administradora del Tratado de Libre Comercio entre los Estados Unidos Mexicanos y la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "e3c6ea6c448850bbf2ad925c",
+  "text_state": "unverified_snapshot",
+  "checksum": "85cc7d6bb261e96d575a11f3fe55b3d5c049c3624c8672cbcc43fc6b4b681838",
+  "bytes": 273218,
+  "downloaded": true,
+  "pages": 51,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
