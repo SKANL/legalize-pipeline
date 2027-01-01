@@ -10,5 +10,8 @@
   },
   "errors": [],
   "coverage": "unverified",
-  "limit": 0
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
 }

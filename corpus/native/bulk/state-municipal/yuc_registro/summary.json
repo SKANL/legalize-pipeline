@@ -2,13 +2,15 @@
   "source": "yuc_registro",
   "discovered": 1067,
   "attempted": 1067,
-  "downloaded": 1062,
-  "extracted": 1062,
+  "downloaded": 1067,
+  "extracted": 1067,
   "statuses": {
-    "extracted": 1062,
-    "failed": 5
+    "extracted": 1067
   },
   "errors": [],
   "coverage": "unverified",
-  "limit": 0
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
 }
