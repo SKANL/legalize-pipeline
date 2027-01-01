@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60003/0",
+  "title": "Versión pública de sentencia 60003",
+  "kind": "pdf",
+  "source_id": "60003",
+  "publication_date": "25/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "7bdc50b1a60383e47566eeac",
+  "text_state": "unverified_snapshot",
+  "checksum": "baceb9aed5cb1008e9cff834342dc1de4dd11e0857bb9511c83b8c491085a0bc",
+  "bytes": 685221,
+  "downloaded": true,
+  "pages": 31,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

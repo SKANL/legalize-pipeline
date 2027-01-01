@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58454/0",
+  "title": "Versión pública de sentencia 58454",
+  "kind": "pdf",
+  "source_id": "58454",
+  "publication_date": "20/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4cf2cd0b1b2174873649d268",
+  "text_state": "unverified_snapshot",
+  "checksum": "84014122b1f3f27101065742e102193a6b58d460690172e23b261640c67bcc80",
+  "bytes": 245110,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58410/0",
+  "title": "Versión pública de sentencia 58410",
+  "kind": "pdf",
+  "source_id": "58410",
+  "publication_date": "22/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "cc8ad7dffc40ae8124fbec05",
+  "text_state": "unverified_snapshot",
+  "checksum": "c1d77f3b2002d470c2fe6f0b32bddc26c9df3058ea23f13beb80ce69968fc0c3",
+  "bytes": 245595,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61956/0",
+  "title": "Versión pública de sentencia 61956",
+  "kind": "pdf",
+  "source_id": "61956",
+  "publication_date": "06/10/2026",
+  "court": "JUZGADO SEGUNDO CIVIL",
+  "preserve_original": true,
+  "id": "885c832ed162c6e034de65e3",
+  "text_state": "unverified_snapshot",
+  "checksum": "f941679a48daf0aca1066e531f44edb6057742371bf7c4136ac0c3dea9e9a940",
+  "bytes": 335690,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

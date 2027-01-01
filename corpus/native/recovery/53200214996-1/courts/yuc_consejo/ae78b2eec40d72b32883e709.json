@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62258/0",
+  "title": "Versión pública de sentencia 62258",
+  "kind": "pdf",
+  "source_id": "62258",
+  "publication_date": "19/03/2026",
+  "court": "TRIBUNAL UNITARIO 4° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "ae78b2eec40d72b32883e709",
+  "text_state": "unverified_snapshot",
+  "checksum": "65ccb705c8312bc13541635b1030241fb3a77f92afff432b5811073b4be3e1d5",
+  "bytes": 1168873,
+  "downloaded": true,
+  "pages": 76,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

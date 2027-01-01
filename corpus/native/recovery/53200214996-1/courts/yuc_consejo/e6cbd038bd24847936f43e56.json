@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59359/0",
+  "title": "Versión pública de sentencia 59359",
+  "kind": "pdf",
+  "source_id": "59359",
+  "publication_date": "09/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e6cbd038bd24847936f43e56",
+  "text_state": "unverified_snapshot",
+  "checksum": "e80df439b53641c53b2a7681943e79aaf505dba804e13cda95d21c7127fb08ca",
+  "bytes": 1269290,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

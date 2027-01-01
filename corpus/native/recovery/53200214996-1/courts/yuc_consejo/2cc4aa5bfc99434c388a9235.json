@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60100/0",
+  "title": "Versión pública de sentencia 60100",
+  "kind": "pdf",
+  "source_id": "60100",
+  "publication_date": "12/06/2026",
+  "court": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "2cc4aa5bfc99434c388a9235",
+  "text_state": "unverified_snapshot",
+  "checksum": "2cb2ed540f7c83bc59e76d77ec9809999040062f93b7f8e0682fd05e1e845bbc",
+  "bytes": 917916,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

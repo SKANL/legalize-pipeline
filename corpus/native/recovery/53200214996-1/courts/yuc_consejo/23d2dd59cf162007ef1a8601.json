@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58726/0",
+  "title": "Versión pública de sentencia 58726",
+  "kind": "pdf",
+  "source_id": "58726",
+  "publication_date": "01/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "23d2dd59cf162007ef1a8601",
+  "text_state": "unverified_snapshot",
+  "checksum": "b0d25646ce921bf87648919a8bed03361600acf42a967e68b45415c06d24b240",
+  "bytes": 1015367,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

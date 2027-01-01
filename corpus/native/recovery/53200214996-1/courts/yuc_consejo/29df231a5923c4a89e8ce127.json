@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62649/0",
+  "title": "Versión pública de sentencia 62649",
+  "kind": "pdf",
+  "source_id": "62649",
+  "publication_date": "27/03/2026",
+  "court": "TRIBUNAL UNITARIO 4° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "29df231a5923c4a89e8ce127",
+  "text_state": "unverified_snapshot",
+  "checksum": "b42e83e611cc32ea527551113e8f2f560bd44f4304f6f1f1e6ef88a33a15dbde",
+  "bytes": 586566,
+  "downloaded": true,
+  "pages": 66,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58697/0",
+  "title": "Versión pública de sentencia 58697",
+  "kind": "pdf",
+  "source_id": "58697",
+  "publication_date": "21/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e854ca8a73e795ee6effcd1b",
+  "text_state": "unverified_snapshot",
+  "checksum": "ad64349f9f0b1dd1f41cd3eb88921219a416351c5eec9d25c00f4c2fa956a089",
+  "bytes": 457886,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

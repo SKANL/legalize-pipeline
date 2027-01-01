@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59300/0",
+  "title": "Versión pública de sentencia 59300",
+  "kind": "pdf",
+  "source_id": "59300",
+  "publication_date": "13/08/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "86554744a091abeba095c0db",
+  "text_state": "unverified_snapshot",
+  "checksum": "0b723aa492328b7975055fffb50be30b9283cf9974068840ff007a0602ad541a",
+  "bytes": 256775,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

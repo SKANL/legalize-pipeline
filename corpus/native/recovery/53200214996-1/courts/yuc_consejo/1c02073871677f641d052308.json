@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58464/0",
+  "title": "Versión pública de sentencia 58464",
+  "kind": "pdf",
+  "source_id": "58464",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1c02073871677f641d052308",
+  "text_state": "unverified_snapshot",
+  "checksum": "4ac27ad52d37f8537917f3bd1c2b4bed4fb8e8ca46036ff01b61afa67371611b",
+  "bytes": 422878,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

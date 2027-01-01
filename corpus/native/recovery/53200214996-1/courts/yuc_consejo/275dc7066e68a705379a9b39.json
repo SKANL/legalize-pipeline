@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61969/0",
+  "title": "Versión pública de sentencia 61969",
+  "kind": "pdf",
+  "source_id": "61969",
+  "publication_date": "19/06/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 3º DJ SJPAO-TEKAX",
+  "preserve_original": true,
+  "id": "275dc7066e68a705379a9b39",
+  "text_state": "unverified_snapshot",
+  "checksum": "c578dc8fed03cf7b7d5f412e679ea889082285229c80797e80e1c806132db3cb",
+  "bytes": 513076,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59981/0",
+  "title": "Versión pública de sentencia 59981",
+  "kind": "pdf",
+  "source_id": "59981",
+  "publication_date": "25/06/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "013555f553dd2a07724d1f4f",
+  "text_state": "unverified_snapshot",
+  "checksum": "333410ee749e7b26e2859f0b9a16aa02c7733f6504b70d6995e31d587ed11efc",
+  "bytes": 560167,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

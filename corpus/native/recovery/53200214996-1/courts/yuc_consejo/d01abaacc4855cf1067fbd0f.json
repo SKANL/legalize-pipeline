@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60066/0",
+  "title": "Versión pública de sentencia 60066",
+  "kind": "pdf",
+  "source_id": "60066",
+  "publication_date": "13/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d01abaacc4855cf1067fbd0f",
+  "text_state": "unverified_snapshot",
+  "checksum": "e43e3f7d4ac5f341df965e7a3ed9ad2f57322f4d5a814d7014e872f9187722a9",
+  "bytes": 638320,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

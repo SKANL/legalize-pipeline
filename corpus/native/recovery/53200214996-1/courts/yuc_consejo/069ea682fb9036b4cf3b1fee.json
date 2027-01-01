@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60072/0",
+  "title": "Versión pública de sentencia 60072",
+  "kind": "pdf",
+  "source_id": "60072",
+  "publication_date": "28/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "069ea682fb9036b4cf3b1fee",
+  "text_state": "unverified_snapshot",
+  "checksum": "3b08dc3787ad959bc505606759c79a3a72928ad41f0743abffc2519eae4d1edc",
+  "bytes": 615361,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

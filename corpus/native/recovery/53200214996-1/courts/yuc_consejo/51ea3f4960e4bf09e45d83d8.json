@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60028/0",
+  "title": "Versión pública de sentencia 60028",
+  "kind": "pdf",
+  "source_id": "60028",
+  "publication_date": "30/01/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 4º DJ SJPAO-UMAN",
+  "preserve_original": true,
+  "id": "51ea3f4960e4bf09e45d83d8",
+  "text_state": "unverified_snapshot",
+  "checksum": "a98dd229b80d1aa16962fe86ed31cb45c6364e95f84752685197a8ffd972f653",
+  "bytes": 896336,
+  "downloaded": true,
+  "pages": 45,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

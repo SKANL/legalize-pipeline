@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58433/0",
+  "title": "Versión pública de sentencia 58433",
+  "kind": "pdf",
+  "source_id": "58433",
+  "publication_date": "20/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bfaca38069dc26fca1bc1738",
+  "text_state": "unverified_snapshot",
+  "checksum": "ccee5d1a6c6087a49253c5e2ffb507e6467c931de4ec0d8720d9fcf0c7859e9d",
+  "bytes": 244611,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

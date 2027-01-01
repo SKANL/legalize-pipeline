@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58467/0",
+  "title": "Versión pública de sentencia 58467",
+  "kind": "pdf",
+  "source_id": "58467",
+  "publication_date": "29/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "07aed8b6ae788d86c8888663",
+  "text_state": "unverified_snapshot",
+  "checksum": "639457da9a4afae2d3fb31ff91a9e196705152440890b2c2eb7aeb8bddcbdc85",
+  "bytes": 575423,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

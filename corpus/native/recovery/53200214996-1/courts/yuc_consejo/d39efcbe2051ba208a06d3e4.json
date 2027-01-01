@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58901/0",
+  "title": "Versión pública de sentencia 58901",
+  "kind": "pdf",
+  "source_id": "58901",
+  "publication_date": "15/07/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "d39efcbe2051ba208a06d3e4",
+  "text_state": "unverified_snapshot",
+  "checksum": "ff58042a786b7fae59b9b73633a637ab0d841b266a3dd58a1e63e73ed0828d58",
+  "bytes": 720953,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

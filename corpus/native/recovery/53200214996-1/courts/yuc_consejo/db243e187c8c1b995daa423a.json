@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59789/0",
+  "title": "Versión pública de sentencia 59789",
+  "kind": "pdf",
+  "source_id": "59789",
+  "publication_date": "03/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "db243e187c8c1b995daa423a",
+  "text_state": "unverified_snapshot",
+  "checksum": "3e252693c55b97f9b3a31ef0621360b2bcda43aee12900fe7391ae9301b7c3b7",
+  "bytes": 837557,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

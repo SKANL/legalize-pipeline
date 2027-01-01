@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59379/0",
+  "title": "Versión pública de sentencia 59379",
+  "kind": "pdf",
+  "source_id": "59379",
+  "publication_date": "20/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "dc70c2791215a9b1fd2751a5",
+  "text_state": "unverified_snapshot",
+  "checksum": "6bfb98b633a1fffbcb1058a1c71ab24efd67a3b67ec3db0a20b039f063cc4800",
+  "bytes": 741552,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

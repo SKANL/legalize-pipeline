@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59834/0",
+  "title": "Versión pública de sentencia 59834",
+  "kind": "pdf",
+  "source_id": "59834",
+  "publication_date": "28/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4085b8403cd130a67981853d",
+  "text_state": "unverified_snapshot",
+  "checksum": "bdd1cb2dfe105792e830bf19cc33436885d675402b9645c86db2889079a138d3",
+  "bytes": 1029694,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

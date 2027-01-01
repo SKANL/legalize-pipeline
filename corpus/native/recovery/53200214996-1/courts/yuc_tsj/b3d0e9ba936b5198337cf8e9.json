@@ -1,0 +1,20 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54871/0",
+  "title": "Versión pública de sentencia 54871",
+  "kind": "pdf",
+  "source_id": "54871",
+  "publication_date": "25/02/2026",
+  "court": "SEGUNDA SALA COLEGIADA PENAL Y CIVIL DEL TSJ",
+  "preserve_original": true,
+  "id": "b3d0e9ba936b5198337cf8e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "c91fc754ad5465f492ae0ba0893499ce0d482237f04504c85284b15834dad796",
+  "bytes": 1550084,
+  "downloaded": true,
+  "pages": 35,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

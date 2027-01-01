@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59354/0",
+  "title": "Versión pública de sentencia 59354",
+  "kind": "pdf",
+  "source_id": "59354",
+  "publication_date": "01/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7f66cbbd5d61d13c5f830752",
+  "text_state": "unverified_snapshot",
+  "checksum": "4f90c1c755921bb93ac231cebbfb3c6a74167616f231620801980ff42f361ef1",
+  "bytes": 642587,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

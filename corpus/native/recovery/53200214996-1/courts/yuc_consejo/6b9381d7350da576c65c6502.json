@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58439/0",
+  "title": "Versión pública de sentencia 58439",
+  "kind": "pdf",
+  "source_id": "58439",
+  "publication_date": "31/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6b9381d7350da576c65c6502",
+  "text_state": "unverified_snapshot",
+  "checksum": "692ef3ea1e6a28a64cd65e75ea50d8c5444924269d899afa1760e7c0b1449884",
+  "bytes": 244962,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

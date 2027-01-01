@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58931/0",
+  "title": "Versión pública de sentencia 58931",
+  "kind": "pdf",
+  "source_id": "58931",
+  "publication_date": "23/02/2026",
+  "court": "TRIBUNAL UNITARIO 5° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "d2fa7aa85f1bb3f2462fa3c5",
+  "text_state": "unverified_snapshot",
+  "checksum": "5136dfee68d722e6a377fc373fc8596af3b0e7dfdb3de19f18b7dcf2d7edd4fc",
+  "bytes": 790131,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

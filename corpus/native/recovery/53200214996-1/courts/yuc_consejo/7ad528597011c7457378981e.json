@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59515/0",
+  "title": "Versión pública de sentencia 59515",
+  "kind": "pdf",
+  "source_id": "59515",
+  "publication_date": "30/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7ad528597011c7457378981e",
+  "text_state": "unverified_snapshot",
+  "checksum": "29c6c06cf5d7209e4285e1b004848ca1a6816692379ec87a49cf9f1d430ddf5e",
+  "bytes": 541644,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

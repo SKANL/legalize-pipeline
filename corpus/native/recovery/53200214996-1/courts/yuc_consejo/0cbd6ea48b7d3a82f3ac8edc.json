@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59234/0",
+  "title": "Versión pública de sentencia 59234",
+  "kind": "pdf",
+  "source_id": "59234",
+  "publication_date": "11/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "0cbd6ea48b7d3a82f3ac8edc",
+  "text_state": "unverified_snapshot",
+  "checksum": "e01e41609ba8c806c28d8fa915e49d00c2417bd3229041227e8fe7bd70cb4915",
+  "bytes": 685679,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58407/0",
+  "title": "Versión pública de sentencia 58407",
+  "kind": "pdf",
+  "source_id": "58407",
+  "publication_date": "24/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "13586fb9a594b6b9ef422627",
+  "text_state": "unverified_snapshot",
+  "checksum": "7b4934dc88218f62b6106728b4816e865172d41d1a700ae8567e7176fd639cd9",
+  "bytes": 247622,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

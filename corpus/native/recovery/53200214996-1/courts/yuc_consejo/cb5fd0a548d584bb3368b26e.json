@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59199/0",
+  "title": "Versión pública de sentencia 59199",
+  "kind": "pdf",
+  "source_id": "59199",
+  "publication_date": "12/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "cb5fd0a548d584bb3368b26e",
+  "text_state": "unverified_snapshot",
+  "checksum": "a4d37fc9a846ed385acf56cf056f6a82f963a445ae82108e1d2937e060fa1894",
+  "bytes": 575285,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

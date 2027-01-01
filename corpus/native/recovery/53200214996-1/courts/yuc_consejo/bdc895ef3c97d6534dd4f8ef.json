@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58900/0",
+  "title": "Versión pública de sentencia 58900",
+  "kind": "pdf",
+  "source_id": "58900",
+  "publication_date": "08/07/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "bdc895ef3c97d6534dd4f8ef",
+  "text_state": "unverified_snapshot",
+  "checksum": "31ac44081a7b61eb8928b3127d20e7d118dcf9488434884c5d15fbada28ddd25",
+  "bytes": 686525,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

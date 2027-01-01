@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61695/0",
+  "title": "Versión pública de sentencia 61695",
+  "kind": "pdf",
+  "source_id": "61695",
+  "publication_date": "02/09/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "a44a44134c76a99026ceb3d7",
+  "text_state": "unverified_snapshot",
+  "checksum": "00292d3332f2d78c508075b38050ca54c8ffcd89db3306f3e5535114325d724a",
+  "bytes": 550958,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

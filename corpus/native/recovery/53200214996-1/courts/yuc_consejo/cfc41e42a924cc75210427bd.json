@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59204/0",
+  "title": "Versión pública de sentencia 59204",
+  "kind": "pdf",
+  "source_id": "59204",
+  "publication_date": "20/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "cfc41e42a924cc75210427bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "1c6a938bbf2cb83221feba04b6532247fe46ab6c2cab18380cf246d86a688026",
+  "bytes": 847342,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

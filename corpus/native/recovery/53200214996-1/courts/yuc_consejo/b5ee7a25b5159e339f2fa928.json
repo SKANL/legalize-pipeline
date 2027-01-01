@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58417/0",
+  "title": "Versión pública de sentencia 58417",
+  "kind": "pdf",
+  "source_id": "58417",
+  "publication_date": "26/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b5ee7a25b5159e339f2fa928",
+  "text_state": "unverified_snapshot",
+  "checksum": "1d3ab25b78495402d0da78c5c8e1af6acb41bded35e495a21de75f54f858c3d7",
+  "bytes": 254581,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

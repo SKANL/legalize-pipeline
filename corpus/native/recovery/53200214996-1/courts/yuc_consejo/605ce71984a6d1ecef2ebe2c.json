@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58832/0",
+  "title": "Versión pública de sentencia 58832",
+  "kind": "pdf",
+  "source_id": "58832",
+  "publication_date": "10/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "605ce71984a6d1ecef2ebe2c",
+  "text_state": "unverified_snapshot",
+  "checksum": "626794448d786f09bde441ddb83eb44129f0c85a800e8eede8e4b2bd649b2a69",
+  "bytes": 861697,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

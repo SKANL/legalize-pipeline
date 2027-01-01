@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58468/0",
+  "title": "Versión pública de sentencia 58468",
+  "kind": "pdf",
+  "source_id": "58468",
+  "publication_date": "29/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "59ce988e9d551b8684a0bf6d",
+  "text_state": "unverified_snapshot",
+  "checksum": "2222e884efe5c3f35c4c01698242f865b1726a98df4be8641d619e6a3b386b85",
+  "bytes": 740831,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

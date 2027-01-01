@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59820/0",
+  "title": "Versión pública de sentencia 59820",
+  "kind": "pdf",
+  "source_id": "59820",
+  "publication_date": "12/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e8da180fb1f3fb2d00a99a1c",
+  "text_state": "unverified_snapshot",
+  "checksum": "be67dda518b37666ed1304028298f91fc95e829b5d9800eca29f15eca0d88c59",
+  "bytes": 844033,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

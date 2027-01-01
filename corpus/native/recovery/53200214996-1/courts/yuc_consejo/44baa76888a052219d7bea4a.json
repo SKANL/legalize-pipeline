@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59276/0",
+  "title": "Versión pública de sentencia 59276",
+  "kind": "pdf",
+  "source_id": "59276",
+  "publication_date": "11/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "44baa76888a052219d7bea4a",
+  "text_state": "unverified_snapshot",
+  "checksum": "3db4ee5793d9825fbcd9cef6cdc9596cf66636aff1ebcaa86687f18ef316fe0b",
+  "bytes": 702251,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61045/0",
+  "title": "Versión pública de sentencia 61045",
+  "kind": "pdf",
+  "source_id": "61045",
+  "publication_date": "10/06/2026",
+  "court": "JUZGADO SEXTO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "d7399e2da410489b649d3fde",
+  "text_state": "unverified_snapshot",
+  "checksum": "6b4cfcff406be5bed4b826ff951f4a085c07211cdc26d3fd4e9c2ca36dda444d",
+  "bytes": 513108,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

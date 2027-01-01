@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54331/0",
+  "title": "Versión pública de sentencia 54331",
+  "kind": "pdf",
+  "source_id": "54331",
+  "publication_date": "31/03/2026",
+  "court": "SALA COLEGIADA MERCANTIL, DE EXTINCION Y LABORAL",
+  "preserve_original": true,
+  "id": "bea321c2f2e58658e1aa88c6",
+  "text_state": "unverified_snapshot",
+  "checksum": "3bed3bc545ef2bfb8e2b1207e8bab8da6382494d731c4adb9a2256f4173abfbe",
+  "bytes": 561569,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    34
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

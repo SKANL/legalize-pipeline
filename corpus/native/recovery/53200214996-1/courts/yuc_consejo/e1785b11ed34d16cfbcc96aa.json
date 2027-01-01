@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59109/0",
+  "title": "Versión pública de sentencia 59109",
+  "kind": "pdf",
+  "source_id": "59109",
+  "publication_date": "25/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e1785b11ed34d16cfbcc96aa",
+  "text_state": "unverified_snapshot",
+  "checksum": "b0c5093b8e44f2d96246990e3b0cf8f366ece2bd222ab8e4d7a93e28fd73a93e",
+  "bytes": 525581,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58700/0",
+  "title": "Versión pública de sentencia 58700",
+  "kind": "pdf",
+  "source_id": "58700",
+  "publication_date": "13/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4a25fa7e6cff87dfa3863493",
+  "text_state": "unverified_snapshot",
+  "checksum": "c4bc906d21c7a7b5c2d542d207a884ddc12a77d95e73d77b841fd0a59a0ef197",
+  "bytes": 1026209,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62472/0",
+  "title": "Versión pública de sentencia 62472",
+  "kind": "pdf",
+  "source_id": "62472",
+  "publication_date": "14/10/2026",
+  "court": "TRIBUNAL UNITARIO 2° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "d6b425bc41a9d42b05df7977",
+  "text_state": "unverified_snapshot",
+  "checksum": "7a8cf7dc2ce566f970e18cc563dd8d4963ac5e9d3609fe82a539bc6e1974364c",
+  "bytes": 1103328,
+  "downloaded": true,
+  "pages": 122,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

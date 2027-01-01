@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59365/0",
+  "title": "Versión pública de sentencia 59365",
+  "kind": "pdf",
+  "source_id": "59365",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "12c27fe684c662f378733699",
+  "text_state": "unverified_snapshot",
+  "checksum": "c70457b1906ae75b20e66fb72afb1b53adbe1bd32c7c7587b6481c2a7b53142a",
+  "bytes": 566245,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

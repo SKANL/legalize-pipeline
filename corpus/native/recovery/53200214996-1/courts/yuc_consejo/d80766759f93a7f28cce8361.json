@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60092/0",
+  "title": "Versión pública de sentencia 60092",
+  "kind": "pdf",
+  "source_id": "60092",
+  "publication_date": "02/03/2026",
+  "court": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "d80766759f93a7f28cce8361",
+  "text_state": "unverified_snapshot",
+  "checksum": "0529da4c71f5ff39881639d887177c337a296716fdf6f5a29992350d1271d435",
+  "bytes": 1192621,
+  "downloaded": true,
+  "pages": 106,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

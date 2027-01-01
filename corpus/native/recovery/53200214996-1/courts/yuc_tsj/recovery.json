@@ -1,0 +1,15 @@
+{
+  "source": "yuc_tsj",
+  "catalogue_urls": 1399,
+  "previously_extracted": 1368,
+  "queued": 31,
+  "attempted": 31,
+  "statuses": {
+    "partial": 3,
+    "extracted": 8,
+    "failed": 20
+  },
+  "pending": 23,
+  "errors": [],
+  "coverage": "unverified"
+}

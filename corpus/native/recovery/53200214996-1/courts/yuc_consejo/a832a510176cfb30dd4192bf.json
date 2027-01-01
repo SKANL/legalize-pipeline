@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62906/0",
+  "title": "Versión pública de sentencia 62906",
+  "kind": "pdf",
+  "source_id": "62906",
+  "publication_date": "04/03/2026",
+  "court": "TRIBUNAL UNITARIO 3° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "a832a510176cfb30dd4192bf",
+  "text_state": "unverified_snapshot",
+  "checksum": "e4f0b27a52523a08a288c674a8a89f27eb1f73986b3b5686eaabe7f9f0461dc3",
+  "bytes": 834299,
+  "downloaded": true,
+  "pages": 62,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

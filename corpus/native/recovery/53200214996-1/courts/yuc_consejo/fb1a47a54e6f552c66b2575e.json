@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58385/0",
+  "title": "Versión pública de sentencia 58385",
+  "kind": "pdf",
+  "source_id": "58385",
+  "publication_date": "09/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "fb1a47a54e6f552c66b2575e",
+  "text_state": "unverified_snapshot",
+  "checksum": "71b306972608cbfbdee7eb4595eba9459aeb77aeea51ce5957aa2efa558e5096",
+  "bytes": 232411,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

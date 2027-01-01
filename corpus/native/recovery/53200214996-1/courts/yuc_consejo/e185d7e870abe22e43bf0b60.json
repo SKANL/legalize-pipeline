@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59492/0",
+  "title": "Versión pública de sentencia 59492",
+  "kind": "pdf",
+  "source_id": "59492",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "e185d7e870abe22e43bf0b60",
+  "text_state": "unverified_snapshot",
+  "checksum": "26b6ec703b09d109d781ddf3d25daa7e1446583d2f5308a0851957d3eea0b7c5",
+  "bytes": 220248,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58390/0",
+  "title": "Versión pública de sentencia 58390",
+  "kind": "pdf",
+  "source_id": "58390",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "07f92169bc269b0f75073142",
+  "text_state": "unverified_snapshot",
+  "checksum": "1a7b97b031790912a54bf5d33cf70595134db2e221de57f8cd50c46728a318a1",
+  "bytes": 258154,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

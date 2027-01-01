@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62741/0",
+  "title": "Versión pública de sentencia 62741",
+  "kind": "pdf",
+  "source_id": "62741",
+  "publication_date": "10/06/2026",
+  "court": "TRIBUNAL UNITARIO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "adb5889f8a998eb9b117f999",
+  "text_state": "unverified_snapshot",
+  "checksum": "ab587c6d82da8bd3046166b3d967545b17e3032b70820c8cdc735d58e70fff51",
+  "bytes": 685637,
+  "downloaded": true,
+  "pages": 53,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

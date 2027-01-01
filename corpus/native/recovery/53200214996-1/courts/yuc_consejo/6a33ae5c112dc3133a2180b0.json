@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60002/0",
+  "title": "Versión pública de sentencia 60002",
+  "kind": "pdf",
+  "source_id": "60002",
+  "publication_date": "12/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "6a33ae5c112dc3133a2180b0",
+  "text_state": "unverified_snapshot",
+  "checksum": "dccf68cbfe5d7d8a7880daabbdcfae931545d750b5087191a492109abdb0f12b",
+  "bytes": 634024,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

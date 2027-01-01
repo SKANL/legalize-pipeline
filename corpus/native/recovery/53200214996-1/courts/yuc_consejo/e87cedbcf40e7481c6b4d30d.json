@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59841/0",
+  "title": "Versión pública de sentencia 59841",
+  "kind": "pdf",
+  "source_id": "59841",
+  "publication_date": "02/09/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e87cedbcf40e7481c6b4d30d",
+  "text_state": "unverified_snapshot",
+  "checksum": "7d07d24f73c85cd734e243e2136eef6d44d6a3e8253048304c55e6000e563e7b",
+  "bytes": 873166,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

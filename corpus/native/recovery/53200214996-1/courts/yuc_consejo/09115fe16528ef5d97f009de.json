@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61536/0",
+  "title": "Versión pública de sentencia 61536",
+  "kind": "pdf",
+  "source_id": "61536",
+  "publication_date": "29/01/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 3º DJ SJPAO-TEKAX",
+  "preserve_original": true,
+  "id": "09115fe16528ef5d97f009de",
+  "text_state": "unverified_snapshot",
+  "checksum": "758b2c06d2a45fd4a366f4bf6b6c8ef85837b005939ebd06eabb0df0d6381fd3",
+  "bytes": 726541,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

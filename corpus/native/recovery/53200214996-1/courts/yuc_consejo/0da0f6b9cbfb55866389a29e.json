@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60203/0",
+  "title": "Versión pública de sentencia 60203",
+  "kind": "pdf",
+  "source_id": "60203",
+  "publication_date": "28/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "0da0f6b9cbfb55866389a29e",
+  "text_state": "unverified_snapshot",
+  "checksum": "8aace7ea348728b0274161920735badd639bc8238fc4292739fa877ec9c67401",
+  "bytes": 719817,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

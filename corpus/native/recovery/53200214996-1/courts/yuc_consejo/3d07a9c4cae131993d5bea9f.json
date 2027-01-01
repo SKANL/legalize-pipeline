@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59801/0",
+  "title": "Versión pública de sentencia 59801",
+  "kind": "pdf",
+  "source_id": "59801",
+  "publication_date": "19/08/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "3d07a9c4cae131993d5bea9f",
+  "text_state": "unverified_snapshot",
+  "checksum": "6b7966c7583c9ebc4a508a1089bc2a0e68421bab9f4b83e3efbea0506c4e01b0",
+  "bytes": 1107761,
+  "downloaded": true,
+  "pages": 85,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

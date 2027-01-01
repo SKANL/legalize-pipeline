@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59913/0",
+  "title": "Versión pública de sentencia 59913",
+  "kind": "pdf",
+  "source_id": "59913",
+  "publication_date": "11/05/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "4d2fbaf06675bb11dca007d2",
+  "text_state": "unverified_snapshot",
+  "checksum": "f28eaac2e80b65bab0267b6b5e393992a5cac25e36774927fa5b6bf469ef6672",
+  "bytes": 657699,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58458/0",
+  "title": "Versión pública de sentencia 58458",
+  "kind": "pdf",
+  "source_id": "58458",
+  "publication_date": "12/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ec77fd0a912d28350acae4f8",
+  "text_state": "unverified_snapshot",
+  "checksum": "d74656c49da1b76667ae17f1ae9f8e7cf74c81f4499b2488dd8b77a9ea522715",
+  "bytes": 247257,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

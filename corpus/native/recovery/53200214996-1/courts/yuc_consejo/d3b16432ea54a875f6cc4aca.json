@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58462/0",
+  "title": "Versión pública de sentencia 58462",
+  "kind": "pdf",
+  "source_id": "58462",
+  "publication_date": "14/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d3b16432ea54a875f6cc4aca",
+  "text_state": "unverified_snapshot",
+  "checksum": "2bab2d387b37b1f8e1f3077e3fb51936c057ea6351d00334dfec733df9a1b7e7",
+  "bytes": 683195,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59800/0",
+  "title": "Versión pública de sentencia 59800",
+  "kind": "pdf",
+  "source_id": "59800",
+  "publication_date": "03/08/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "a323ba59f64346f73903b885",
+  "text_state": "unverified_snapshot",
+  "checksum": "f54721828fdafbbfbb8626f724b7d639b82257185f4fe82a96c7fa8bb091bfb3",
+  "bytes": 1198469,
+  "downloaded": true,
+  "pages": 68,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

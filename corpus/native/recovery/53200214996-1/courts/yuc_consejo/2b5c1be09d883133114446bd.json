@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59221/0",
+  "title": "Versión pública de sentencia 59221",
+  "kind": "pdf",
+  "source_id": "59221",
+  "publication_date": "20/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2b5c1be09d883133114446bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "4f20e65b93e344c20156d3893130bb7ea3eef339aa096ba00122466cbba7cc03",
+  "bytes": 1013685,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

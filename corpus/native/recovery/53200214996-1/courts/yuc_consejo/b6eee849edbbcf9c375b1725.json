@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59149/0",
+  "title": "Versión pública de sentencia 59149",
+  "kind": "pdf",
+  "source_id": "59149",
+  "publication_date": "07/07/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b6eee849edbbcf9c375b1725",
+  "text_state": "unverified_snapshot",
+  "checksum": "cf826587d69dfb3da86ffdff0ff60427ec70e480e905f90a50551fd50d766012",
+  "bytes": 218297,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

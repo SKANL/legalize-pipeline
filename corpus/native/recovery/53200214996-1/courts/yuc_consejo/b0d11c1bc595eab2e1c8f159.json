@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58451/0",
+  "title": "Versión pública de sentencia 58451",
+  "kind": "pdf",
+  "source_id": "58451",
+  "publication_date": "24/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b0d11c1bc595eab2e1c8f159",
+  "text_state": "unverified_snapshot",
+  "checksum": "8bce7be1af15fb1b5a657d8d2e79e2218facda19d2e1891b98aa336b0384d33b",
+  "bytes": 245252,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

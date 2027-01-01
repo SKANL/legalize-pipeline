@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60264/0",
+  "title": "Versión pública de sentencia 60264",
+  "kind": "pdf",
+  "source_id": "60264",
+  "publication_date": "27/04/2026",
+  "court": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "8f91516b0b3732c6a89817fa",
+  "text_state": "unverified_snapshot",
+  "checksum": "beb8672eeec8931a735ee9a35adc9b419f5d1a16803de2d2f55275a9313baeba",
+  "bytes": 1027162,
+  "downloaded": true,
+  "pages": 44,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

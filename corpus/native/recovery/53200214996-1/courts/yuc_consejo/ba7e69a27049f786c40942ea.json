@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62556/0",
+  "title": "Versión pública de sentencia 62556",
+  "kind": "pdf",
+  "source_id": "62556",
+  "publication_date": "15/07/2026",
+  "court": "TRIBUNAL COLEGIADO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "ba7e69a27049f786c40942ea",
+  "text_state": "unverified_snapshot",
+  "checksum": "a70ff7bc69b05035721655aeeadf3857b9ff2c9ed3ba983c73dae6525eba7f87",
+  "bytes": 976186,
+  "downloaded": true,
+  "pages": 86,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

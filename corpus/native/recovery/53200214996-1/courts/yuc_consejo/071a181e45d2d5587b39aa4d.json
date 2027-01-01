@@ -1,0 +1,24 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52547/0",
+  "title": "Versión pública de sentencia 52547",
+  "kind": "pdf",
+  "source_id": "52547",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO PRIMERO CIVIL",
+  "preserve_original": true,
+  "id": "071a181e45d2d5587b39aa4d",
+  "text_state": "unverified_snapshot",
+  "checksum": "661b5fb73ba57c75f7cec6a86fa6dd284518fb10e73ceda9611f51efd74d5e27",
+  "bytes": 521273,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

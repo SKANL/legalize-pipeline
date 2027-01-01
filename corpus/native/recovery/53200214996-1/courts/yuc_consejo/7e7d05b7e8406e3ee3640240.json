@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54739/0",
+  "title": "Versión pública de sentencia 54739",
+  "kind": "pdf",
+  "source_id": "54739",
+  "publication_date": "02/03/2026",
+  "court": "JUZGADO SEGUNDO CIVIL",
+  "preserve_original": true,
+  "id": "7e7d05b7e8406e3ee3640240",
+  "text_state": "unverified_snapshot",
+  "checksum": "9dca31e2150cb8f0fd577577d8e50dfc837cd61f2dec6d700cd0e33b3243308d",
+  "bytes": 727900,
+  "downloaded": true,
+  "pages": 81,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    40
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

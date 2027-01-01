@@ -1,0 +1,20 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54753/0",
+  "title": "Versión pública de sentencia 54753",
+  "kind": "pdf",
+  "source_id": "54753",
+  "publication_date": "25/03/2026",
+  "court": "PRIMERA SALA COLEGIADA PENAL Y CIVIL",
+  "preserve_original": true,
+  "id": "05b0c9d47a9fe0423cbe20b9",
+  "text_state": "unverified_snapshot",
+  "checksum": "0c7ace8be243b63ce75945ba1ea1624d2e12356e0eb199ab03c8bbd6ba9f1501",
+  "bytes": 3634918,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 13,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

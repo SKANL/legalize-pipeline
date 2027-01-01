@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59355/0",
+  "title": "Versión pública de sentencia 59355",
+  "kind": "pdf",
+  "source_id": "59355",
+  "publication_date": "14/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "5f1f94c91e4aab142cf16fb9",
+  "text_state": "unverified_snapshot",
+  "checksum": "065c109822089da20b386afe15604ba05c88e0c072cb3a4bac32da7671b270e7",
+  "bytes": 1242024,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

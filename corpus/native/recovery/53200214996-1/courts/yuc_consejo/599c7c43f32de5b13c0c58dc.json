@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60619/0",
+  "title": "Versión pública de sentencia 60619",
+  "kind": "pdf",
+  "source_id": "60619",
+  "publication_date": "14/01/2026",
+  "court": "JUZG. ESP. EN JUSTICIA P/ADOLESCENTES DEL SIST. AC",
+  "preserve_original": true,
+  "id": "599c7c43f32de5b13c0c58dc",
+  "text_state": "unverified_snapshot",
+  "checksum": "ed3780e701c28868e03fb85ecc021fe1b3fbdcc0f197322429ca42f3b444590e",
+  "bytes": 623484,
+  "downloaded": true,
+  "pages": 52,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

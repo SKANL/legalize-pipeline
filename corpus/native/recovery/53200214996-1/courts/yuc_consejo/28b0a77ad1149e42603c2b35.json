@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60941/0",
+  "title": "Versión pública de sentencia 60941",
+  "kind": "pdf",
+  "source_id": "60941",
+  "publication_date": "11/09/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "28b0a77ad1149e42603c2b35",
+  "text_state": "unverified_snapshot",
+  "checksum": "61ddca63ed0677e9c8bb93e316b38925e2f107fb1f79292e03829b7e0ae0ee46",
+  "bytes": 1365796,
+  "downloaded": true,
+  "pages": 85,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

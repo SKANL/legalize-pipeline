@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58698/0",
+  "title": "Versión pública de sentencia 58698",
+  "kind": "pdf",
+  "source_id": "58698",
+  "publication_date": "15/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "27c8cb3a639e4f7d57511dc6",
+  "text_state": "unverified_snapshot",
+  "checksum": "7d5dd01c2d9e174d0e4d861cd036547d4a09475b41b041b03e7d318b164d27f0",
+  "bytes": 466886,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

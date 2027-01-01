@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58800/0",
+  "title": "Versión pública de sentencia 58800",
+  "kind": "pdf",
+  "source_id": "58800",
+  "publication_date": "07/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "8355b433ad0e130c800eda8a",
+  "text_state": "unverified_snapshot",
+  "checksum": "ae08f0058a36ce71d902b945f9fa23daa5bca0cae93b680feaa68e2545955637",
+  "bytes": 1029011,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

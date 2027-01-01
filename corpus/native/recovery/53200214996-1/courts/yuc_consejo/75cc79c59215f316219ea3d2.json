@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59796/0",
+  "title": "Versión pública de sentencia 59796",
+  "kind": "pdf",
+  "source_id": "59796",
+  "publication_date": "04/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "75cc79c59215f316219ea3d2",
+  "text_state": "unverified_snapshot",
+  "checksum": "26d5eb6bcc597f555109841dc5f175b0efca740787e352014f4155d02682969e",
+  "bytes": 858511,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52641/0",
+  "title": "Versión pública de sentencia 52641",
+  "kind": "pdf",
+  "source_id": "52641",
+  "publication_date": "29/01/2026",
+  "court": "JUZGADO 1º MIXTO  CIV.,  FAM Y MERC  2ºDJE-TEKAX, ",
+  "preserve_original": true,
+  "id": "24f8e9af293cda30c653dd6d",
+  "text_state": "unverified_snapshot",
+  "checksum": "8c17b6b2681c78682a0488c30ef98d438402b97fc6398335b4f364540a703470",
+  "bytes": 241462,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

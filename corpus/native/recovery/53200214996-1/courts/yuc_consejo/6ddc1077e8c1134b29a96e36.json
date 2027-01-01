@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62738/0",
+  "title": "Versión pública de sentencia 62738",
+  "kind": "pdf",
+  "source_id": "62738",
+  "publication_date": "05/03/2026",
+  "court": "TRIBUNAL UNITARIO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "6ddc1077e8c1134b29a96e36",
+  "text_state": "unverified_snapshot",
+  "checksum": "ace231e642fe58253f4a5db5d8279c4963ab165b869ed1af2444991c4abd564e",
+  "bytes": 771673,
+  "downloaded": true,
+  "pages": 74,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

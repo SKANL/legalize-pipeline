@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59797/0",
+  "title": "Versión pública de sentencia 59797",
+  "kind": "pdf",
+  "source_id": "59797",
+  "publication_date": "26/08/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "49a3c3f6f4702126b6f4a144",
+  "text_state": "unverified_snapshot",
+  "checksum": "002e3a4c614e5072a3978af68e181ab1dc9b5fbd653bb083adbf9d74bcee2dd0",
+  "bytes": 1418599,
+  "downloaded": true,
+  "pages": 86,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

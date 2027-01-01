@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62280/0",
+  "title": "Versión pública de sentencia 62280",
+  "kind": "pdf",
+  "source_id": "62280",
+  "publication_date": "20/02/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 3º DJ SJPAO-TEKAX",
+  "preserve_original": true,
+  "id": "0c6f1050297d5bd27c51f959",
+  "text_state": "unverified_snapshot",
+  "checksum": "686a9a05b88d54d1904f1cf50405f86de093618dad62ca6d6abc414fe9b3f511",
+  "bytes": 498654,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

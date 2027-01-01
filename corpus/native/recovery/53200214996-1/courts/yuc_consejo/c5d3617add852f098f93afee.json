@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60939/0",
+  "title": "Versión pública de sentencia 60939",
+  "kind": "pdf",
+  "source_id": "60939",
+  "publication_date": "25/09/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "c5d3617add852f098f93afee",
+  "text_state": "unverified_snapshot",
+  "checksum": "5b55b330f02418b00fa1158c306d801f460a2512aa5733b2f22310eb191bb34c",
+  "bytes": 1451945,
+  "downloaded": true,
+  "pages": 86,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

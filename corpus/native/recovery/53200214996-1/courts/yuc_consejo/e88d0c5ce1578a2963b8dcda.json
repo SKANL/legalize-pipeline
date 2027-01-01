@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58396/0",
+  "title": "Versión pública de sentencia 58396",
+  "kind": "pdf",
+  "source_id": "58396",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e88d0c5ce1578a2963b8dcda",
+  "text_state": "unverified_snapshot",
+  "checksum": "6dde96108fa9e37b43afc941883f7eb924ce1edbedff1cef5ad128ba549aff28",
+  "bytes": 247567,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59828/0",
+  "title": "Versión pública de sentencia 59828",
+  "kind": "pdf",
+  "source_id": "59828",
+  "publication_date": "26/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "40c78f8885f3b7dfb6457f2f",
+  "text_state": "unverified_snapshot",
+  "checksum": "f8a0bef0e71fb7ad79963c3bae7d09a2414e9953c771e674978ebf8a152dfc7f",
+  "bytes": 842521,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

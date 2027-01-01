@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62557/0",
+  "title": "Versión pública de sentencia 62557",
+  "kind": "pdf",
+  "source_id": "62557",
+  "publication_date": "17/06/2026",
+  "court": "TRIBUNAL UNITARIO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "93b8f490af4fd571543ca026",
+  "text_state": "unverified_snapshot",
+  "checksum": "a7525617253cef4c506efb9d67859a0d279cfe9a7d02e9b99f2976bfb500e313",
+  "bytes": 699087,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

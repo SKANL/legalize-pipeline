@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59298/0",
+  "title": "Versión pública de sentencia 59298",
+  "kind": "pdf",
+  "source_id": "59298",
+  "publication_date": "07/08/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "795ceee232d6244b09913742",
+  "text_state": "unverified_snapshot",
+  "checksum": "82b55a97dd9cbaba5fdd02b0226681f688a94fa0aefaee15cf7ea84b0504c360",
+  "bytes": 245704,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58456/0",
+  "title": "Versión pública de sentencia 58456",
+  "kind": "pdf",
+  "source_id": "58456",
+  "publication_date": "09/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a632ab376e9b63d4c698373e",
+  "text_state": "unverified_snapshot",
+  "checksum": "afb0b7068e0292a106b44aeb15f86c41c7c38b8477c04755e7992398f17569cf",
+  "bytes": 247635,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58394/0",
+  "title": "Versión pública de sentencia 58394",
+  "kind": "pdf",
+  "source_id": "58394",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "29405bdb88a5f0f47d9248bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "0bc5574f4586eb66c47b8cd43bc986cb2e33530ca797cb403a4c23ff43ea185f",
+  "bytes": 247884,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

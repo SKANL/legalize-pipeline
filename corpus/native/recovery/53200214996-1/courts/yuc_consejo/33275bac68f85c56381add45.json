@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60012/0",
+  "title": "Versión pública de sentencia 60012",
+  "kind": "pdf",
+  "source_id": "60012",
+  "publication_date": "11/06/2026",
+  "court": "JUZG. 5º MIXTO CIVIL, FAM.Y MERC. 1ºDJE-IZAMAL,YUC",
+  "preserve_original": true,
+  "id": "33275bac68f85c56381add45",
+  "text_state": "unverified_snapshot",
+  "checksum": "6c4f1a243c7619c76ed33c038210f36e86615297b0da91949ed5ff5a2c0af733",
+  "bytes": 517437,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

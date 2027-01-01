@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58449/0",
+  "title": "Versión pública de sentencia 58449",
+  "kind": "pdf",
+  "source_id": "58449",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1c02c6fb305e0789b9bb4c09",
+  "text_state": "unverified_snapshot",
+  "checksum": "54c0237a2641ec15d31a900754ddc705658c3102a281bc621b2e29d134c3e7a4",
+  "bytes": 250303,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

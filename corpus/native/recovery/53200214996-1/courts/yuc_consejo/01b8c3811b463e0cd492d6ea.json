@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58405/0",
+  "title": "Versión pública de sentencia 58405",
+  "kind": "pdf",
+  "source_id": "58405",
+  "publication_date": "14/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "01b8c3811b463e0cd492d6ea",
+  "text_state": "unverified_snapshot",
+  "checksum": "47949f1510f0529892af24ba9f379f004c08e3ef4b18956749e6503b423b2b79",
+  "bytes": 251109,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

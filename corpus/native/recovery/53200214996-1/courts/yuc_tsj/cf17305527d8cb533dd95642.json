@@ -1,0 +1,20 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54802/0",
+  "title": "Versión pública de sentencia 54802",
+  "kind": "pdf",
+  "source_id": "54802",
+  "publication_date": "20/02/2026",
+  "court": "PRIMERA SALA COLEGIADA PENAL Y CIVIL",
+  "preserve_original": true,
+  "id": "cf17305527d8cb533dd95642",
+  "text_state": "unverified_snapshot",
+  "checksum": "028c3f91fe32d3f29063047412bd427d13658716e7a5eb64c2411a616a74c504",
+  "bytes": 4668738,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 18,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

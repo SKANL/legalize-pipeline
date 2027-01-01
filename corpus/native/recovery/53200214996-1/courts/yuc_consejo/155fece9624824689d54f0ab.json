@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58452/0",
+  "title": "Versión pública de sentencia 58452",
+  "kind": "pdf",
+  "source_id": "58452",
+  "publication_date": "19/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "155fece9624824689d54f0ab",
+  "text_state": "unverified_snapshot",
+  "checksum": "a9173a2502aa64aa30a4d88b48263ab6e4163faa8ec62217c21105fb1f730704",
+  "bytes": 246776,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

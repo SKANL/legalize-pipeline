@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59724/0",
+  "title": "Versión pública de sentencia 59724",
+  "kind": "pdf",
+  "source_id": "59724",
+  "publication_date": "31/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "e0bc7b239a1a52e241f20af4",
+  "text_state": "unverified_snapshot",
+  "checksum": "80895975a263ae90724189d6f4d2571567f3f2b3c84c0fa8d9db773a2d683b0f",
+  "bytes": 505733,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

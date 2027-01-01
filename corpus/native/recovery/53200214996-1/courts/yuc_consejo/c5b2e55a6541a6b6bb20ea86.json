@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59807/0",
+  "title": "Versión pública de sentencia 59807",
+  "kind": "pdf",
+  "source_id": "59807",
+  "publication_date": "07/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c5b2e55a6541a6b6bb20ea86",
+  "text_state": "unverified_snapshot",
+  "checksum": "01ada0d5f60547e2af55ea5ffd1258c2fafe2cdbb4457ad7e83dd64937a0da5d",
+  "bytes": 1008973,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

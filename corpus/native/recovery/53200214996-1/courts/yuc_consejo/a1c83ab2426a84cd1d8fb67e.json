@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62708/0",
+  "title": "Versión pública de sentencia 62708",
+  "kind": "pdf",
+  "source_id": "62708",
+  "publication_date": "07/04/2026",
+  "court": "TRIBUNAL COLEGIADO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "a1c83ab2426a84cd1d8fb67e",
+  "text_state": "unverified_snapshot",
+  "checksum": "151c1597e7b54a1ae7d2c9e9eda4b5f1a92b94d7bcd8934009ac5c81251cec36",
+  "bytes": 861989,
+  "downloaded": true,
+  "pages": 68,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62661/0",
+  "title": "Versión pública de sentencia 62661",
+  "kind": "pdf",
+  "source_id": "62661",
+  "publication_date": "11/09/2026",
+  "court": "TRIBUNAL TERCERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "0ed5ae86a9c63f2ccade126d",
+  "text_state": "unverified_snapshot",
+  "checksum": "8c3c6c17161488424d51a4b51b7dcb122cbe05ad3d57752931fd833e33baf6c5",
+  "bytes": 907151,
+  "downloaded": true,
+  "pages": 69,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

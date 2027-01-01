@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59223/0",
+  "title": "Versión pública de sentencia 59223",
+  "kind": "pdf",
+  "source_id": "59223",
+  "publication_date": "07/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d4214b03c3328fa6858473ef",
+  "text_state": "unverified_snapshot",
+  "checksum": "dfa7be726d2fb96dc77d88107ba9f858023740acdbf1b1fd030f15f35f128721",
+  "bytes": 715600,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

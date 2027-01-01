@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62320/0",
+  "title": "Versión pública de sentencia 62320",
+  "kind": "pdf",
+  "source_id": "62320",
+  "publication_date": "23/02/2026",
+  "court": "TRIBUNAL UNITARIO 5° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "5b333ad871affc363aa4f640",
+  "text_state": "unverified_snapshot",
+  "checksum": "95bd661f75a2d2a9c36d916861633f4f512c052273768af96d2631b7dde9dd3a",
+  "bytes": 805722,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

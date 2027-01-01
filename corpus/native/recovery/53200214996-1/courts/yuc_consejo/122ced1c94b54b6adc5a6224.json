@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59116/0",
+  "title": "Versión pública de sentencia 59116",
+  "kind": "pdf",
+  "source_id": "59116",
+  "publication_date": "15/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "122ced1c94b54b6adc5a6224",
+  "text_state": "unverified_snapshot",
+  "checksum": "0933752b2a28ef21da6452da88fc3beb62b0a47046fe037432c98fbf3eeec1a7",
+  "bytes": 541875,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

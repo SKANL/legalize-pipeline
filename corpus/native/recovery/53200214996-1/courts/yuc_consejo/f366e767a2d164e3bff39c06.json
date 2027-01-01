@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59267/0",
+  "title": "Versión pública de sentencia 59267",
+  "kind": "pdf",
+  "source_id": "59267",
+  "publication_date": "11/05/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "f366e767a2d164e3bff39c06",
+  "text_state": "unverified_snapshot",
+  "checksum": "fe9b1fc4ed77075d2881ab3fdeac7f8440b6e0a36b0c3cf726fb8c97d56aac6d",
+  "bytes": 705143,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    14
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

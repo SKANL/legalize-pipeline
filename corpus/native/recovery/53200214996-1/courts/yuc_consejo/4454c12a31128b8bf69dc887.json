@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59792/0",
+  "title": "Versión pública de sentencia 59792",
+  "kind": "pdf",
+  "source_id": "59792",
+  "publication_date": "04/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4454c12a31128b8bf69dc887",
+  "text_state": "unverified_snapshot",
+  "checksum": "413c4e28e366898e65f650232c9e42bfe5fde7de83abe6331a3dc73e5e503b83",
+  "bytes": 844831,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

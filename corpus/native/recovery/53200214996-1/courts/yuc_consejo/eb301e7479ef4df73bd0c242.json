@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60385/0",
+  "title": "Versión pública de sentencia 60385",
+  "kind": "pdf",
+  "source_id": "60385",
+  "publication_date": "13/02/2026",
+  "court": "JUZG. ESP. EN JUSTICIA P/ADOLESCENTES DEL SIST. AC",
+  "preserve_original": true,
+  "id": "eb301e7479ef4df73bd0c242",
+  "text_state": "unverified_snapshot",
+  "checksum": "7da8881db27b6e39ccf74f20bc2b9203372c1a1b7d1c52acbf17eb2b92d06370",
+  "bytes": 785904,
+  "downloaded": true,
+  "pages": 65,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

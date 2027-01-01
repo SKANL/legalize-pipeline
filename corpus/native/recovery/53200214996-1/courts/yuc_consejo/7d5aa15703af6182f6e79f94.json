@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60379/0",
+  "title": "Versión pública de sentencia 60379",
+  "kind": "pdf",
+  "source_id": "60379",
+  "publication_date": "09/02/2026",
+  "court": "JUZG. ESP. EN JUSTICIA P/ADOLESCENTES DEL SIST. AC",
+  "preserve_original": true,
+  "id": "7d5aa15703af6182f6e79f94",
+  "text_state": "unverified_snapshot",
+  "checksum": "962e2ea7cb3c16dcecf0ef665a6e903917aeaed2074b7def4afd418c4198fb15",
+  "bytes": 815944,
+  "downloaded": true,
+  "pages": 61,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

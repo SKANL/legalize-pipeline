@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58400/0",
+  "title": "Versión pública de sentencia 58400",
+  "kind": "pdf",
+  "source_id": "58400",
+  "publication_date": "23/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e5585b1df418859071f7e9e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "fad75f999cc10b52813ee08fab58d624a8d51fac95a6429632d4d2475c6bce6b",
+  "bytes": 312455,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

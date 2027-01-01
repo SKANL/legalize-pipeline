@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60271/0",
+  "title": "Versión pública de sentencia 60271",
+  "kind": "pdf",
+  "source_id": "60271",
+  "publication_date": "15/05/2026",
+  "court": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "b7a5d7a47ae25e3954f7753c",
+  "text_state": "unverified_snapshot",
+  "checksum": "4faa6e98f2984cbb83b356dc25e5d42241add95cdb44af81f5af40abbb96ad6d",
+  "bytes": 1179928,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

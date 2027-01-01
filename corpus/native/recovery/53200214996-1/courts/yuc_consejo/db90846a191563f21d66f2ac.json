@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62910/0",
+  "title": "Versión pública de sentencia 62910",
+  "kind": "pdf",
+  "source_id": "62910",
+  "publication_date": "15/07/2026",
+  "court": "TRIBUNAL UNITARIO 3° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "db90846a191563f21d66f2ac",
+  "text_state": "unverified_snapshot",
+  "checksum": "581d729313b752fdbfb28ac97c8188a429d04f3fd585e5de54e5b1388c92d26e",
+  "bytes": 493437,
+  "downloaded": true,
+  "pages": 43,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

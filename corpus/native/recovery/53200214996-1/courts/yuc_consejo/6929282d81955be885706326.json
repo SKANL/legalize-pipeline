@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62706/0",
+  "title": "Versión pública de sentencia 62706",
+  "kind": "pdf",
+  "source_id": "62706",
+  "publication_date": "23/03/2026",
+  "court": "TRIBUNAL COLEGIADO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "6929282d81955be885706326",
+  "text_state": "unverified_snapshot",
+  "checksum": "67f767e119e0af1d4e258191280f1dcb7d92a9df8aa0aca4ea84fe5098f4a1a6",
+  "bytes": 939755,
+  "downloaded": true,
+  "pages": 95,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

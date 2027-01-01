@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59824/0",
+  "title": "Versión pública de sentencia 59824",
+  "kind": "pdf",
+  "source_id": "59824",
+  "publication_date": "13/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "8f181b8291e393a20ae79770",
+  "text_state": "unverified_snapshot",
+  "checksum": "d5b0ac4cc8ccbb55a57ae86469c84c3c29bfad23b27114e9fd9b0d23679a041e",
+  "bytes": 1003048,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

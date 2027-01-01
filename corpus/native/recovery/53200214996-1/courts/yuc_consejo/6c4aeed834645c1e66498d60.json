@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58703/0",
+  "title": "Versión pública de sentencia 58703",
+  "kind": "pdf",
+  "source_id": "58703",
+  "publication_date": "24/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6c4aeed834645c1e66498d60",
+  "text_state": "unverified_snapshot",
+  "checksum": "b6a3afb02cbbf05c9f676c1221d73d85af12e942a7b03f60c83321a784d873c3",
+  "bytes": 589391,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59449/0",
+  "title": "Versión pública de sentencia 59449",
+  "kind": "pdf",
+  "source_id": "59449",
+  "publication_date": "25/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "3876189343ba9dd85bb55bd0",
+  "text_state": "unverified_snapshot",
+  "checksum": "c5a2586eea7c28ed5d477d072b15d0eb9a4358bd29ee9999fe658c428d4518d6",
+  "bytes": 655714,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

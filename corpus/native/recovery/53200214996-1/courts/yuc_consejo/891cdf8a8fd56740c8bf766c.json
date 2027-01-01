@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59997/0",
+  "title": "Versión pública de sentencia 59997",
+  "kind": "pdf",
+  "source_id": "59997",
+  "publication_date": "10/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "891cdf8a8fd56740c8bf766c",
+  "text_state": "unverified_snapshot",
+  "checksum": "b25cbe3cf418fbd7cb13de0eb7caf8f9bc7a3a38bfed0ec732469691eb65e5a6",
+  "bytes": 208732,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

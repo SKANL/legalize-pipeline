@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60172/0",
+  "title": "Versión pública de sentencia 60172",
+  "kind": "pdf",
+  "source_id": "60172",
+  "publication_date": "26/08/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2c18c14f5c24c8842005f81c",
+  "text_state": "unverified_snapshot",
+  "checksum": "6e18deafab7b751aecdfeb145f4b1b15fcbbc3bf369d22213f89adc64570dffe",
+  "bytes": 251577,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

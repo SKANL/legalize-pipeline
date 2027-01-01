@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60268/0",
+  "title": "Versión pública de sentencia 60268",
+  "kind": "pdf",
+  "source_id": "60268",
+  "publication_date": "06/05/2026",
+  "court": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "cd1b506bd66675dd7259ff4d",
+  "text_state": "unverified_snapshot",
+  "checksum": "2ca14f6e065883d533f18e0a2e82c163089e36eb8a88cdb18edb520193b6f735",
+  "bytes": 979104,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

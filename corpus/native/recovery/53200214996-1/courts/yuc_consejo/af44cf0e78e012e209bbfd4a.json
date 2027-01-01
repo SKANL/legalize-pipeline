@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59799/0",
+  "title": "Versión pública de sentencia 59799",
+  "kind": "pdf",
+  "source_id": "59799",
+  "publication_date": "14/08/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "af44cf0e78e012e209bbfd4a",
+  "text_state": "unverified_snapshot",
+  "checksum": "655183fe724929ee8f20ad897347007967bfe4ac5d80bbd8cc79d0c3d7d56687",
+  "bytes": 765665,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

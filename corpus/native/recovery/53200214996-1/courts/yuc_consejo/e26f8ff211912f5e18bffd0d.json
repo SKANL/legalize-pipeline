@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58902/0",
+  "title": "Versión pública de sentencia 58902",
+  "kind": "pdf",
+  "source_id": "58902",
+  "publication_date": "15/07/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "e26f8ff211912f5e18bffd0d",
+  "text_state": "unverified_snapshot",
+  "checksum": "bd9755e3f0a6a403c4e935fb6af952884f148afb3b68a07a3260c50608c35025",
+  "bytes": 787100,
+  "downloaded": true,
+  "pages": 41,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

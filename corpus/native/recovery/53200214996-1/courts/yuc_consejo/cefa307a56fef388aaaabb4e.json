@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60943/0",
+  "title": "Versión pública de sentencia 60943",
+  "kind": "pdf",
+  "source_id": "60943",
+  "publication_date": "30/09/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "cefa307a56fef388aaaabb4e",
+  "text_state": "unverified_snapshot",
+  "checksum": "fc03dd8bf89d4679132eb4627064429ad07fa02450d41a71e1f2738a8de93182",
+  "bytes": 1445387,
+  "downloaded": true,
+  "pages": 94,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

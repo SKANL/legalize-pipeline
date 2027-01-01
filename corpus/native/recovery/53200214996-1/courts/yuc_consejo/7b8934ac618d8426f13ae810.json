@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58430/0",
+  "title": "Versión pública de sentencia 58430",
+  "kind": "pdf",
+  "source_id": "58430",
+  "publication_date": "14/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7b8934ac618d8426f13ae810",
+  "text_state": "unverified_snapshot",
+  "checksum": "e0943e2fc5bbc1494a69ab8a091d3329cbb62dd469ef4bc8bc6aee6b7377340c",
+  "bytes": 256401,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

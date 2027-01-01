@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62680/0",
+  "title": "Versión pública de sentencia 62680",
+  "kind": "pdf",
+  "source_id": "62680",
+  "publication_date": "01/10/2026",
+  "court": "TRIBUNAL TERCERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "35abd06a26b76cddbeb58913",
+  "text_state": "unverified_snapshot",
+  "checksum": "39b2435f73f6e8163c0b02e12422b22d13fb7e50227a57539c24f8728b7caac1",
+  "bytes": 725613,
+  "downloaded": true,
+  "pages": 49,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

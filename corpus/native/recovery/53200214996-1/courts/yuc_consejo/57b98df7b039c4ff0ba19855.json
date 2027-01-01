@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59364/0",
+  "title": "Versión pública de sentencia 59364",
+  "kind": "pdf",
+  "source_id": "59364",
+  "publication_date": "16/01/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "57b98df7b039c4ff0ba19855",
+  "text_state": "unverified_snapshot",
+  "checksum": "cbc2e5c8acb4af91b4b2253197be445a5bd34c67c75869512815c53b5c6b19b6",
+  "bytes": 623058,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

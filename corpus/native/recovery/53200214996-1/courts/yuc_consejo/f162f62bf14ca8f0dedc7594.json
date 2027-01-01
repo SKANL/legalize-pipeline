@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58709/0",
+  "title": "Versión pública de sentencia 58709",
+  "kind": "pdf",
+  "source_id": "58709",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f162f62bf14ca8f0dedc7594",
+  "text_state": "unverified_snapshot",
+  "checksum": "82b9d2fa9c816a76c5229ba8165f44a62333e777a8ac13c6b708b5dc399a2e99",
+  "bytes": 551257,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

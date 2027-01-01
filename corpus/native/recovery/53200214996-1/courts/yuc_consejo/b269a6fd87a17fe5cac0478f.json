@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59730/0",
+  "title": "Versión pública de sentencia 59730",
+  "kind": "pdf",
+  "source_id": "59730",
+  "publication_date": "14/04/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "b269a6fd87a17fe5cac0478f",
+  "text_state": "unverified_snapshot",
+  "checksum": "94369464e19e22822a7acb243a907f02693af02407ccc3ec67356b0098105f33",
+  "bytes": 654530,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

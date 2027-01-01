@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60609/0",
+  "title": "Versión pública de sentencia 60609",
+  "kind": "pdf",
+  "source_id": "60609",
+  "publication_date": "20/02/2026",
+  "court": "JUZG. ESP. EN JUSTICIA P/ADOLESCENTES DEL SIST. AC",
+  "preserve_original": true,
+  "id": "a502dcb2362fecd9d99864f4",
+  "text_state": "unverified_snapshot",
+  "checksum": "81cb7893b8aca9d3d280f30e20a06dabcd8ffaebae39d301b3942b3b45b24a42",
+  "bytes": 772519,
+  "downloaded": true,
+  "pages": 65,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58711/0",
+  "title": "Versión pública de sentencia 58711",
+  "kind": "pdf",
+  "source_id": "58711",
+  "publication_date": "09/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b446d7cccddf8f7782d8975f",
+  "text_state": "unverified_snapshot",
+  "checksum": "0fb676936cc595208496f4a94651c100c7d0f23eae2dc1c673d372b966c5d61f",
+  "bytes": 621984,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

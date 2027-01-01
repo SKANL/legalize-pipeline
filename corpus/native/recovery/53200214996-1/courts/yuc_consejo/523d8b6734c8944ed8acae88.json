@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58823/0",
+  "title": "Versión pública de sentencia 58823",
+  "kind": "pdf",
+  "source_id": "58823",
+  "publication_date": "13/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "523d8b6734c8944ed8acae88",
+  "text_state": "unverified_snapshot",
+  "checksum": "af97ba9439e0fe759ce64cae9aa94a30f63115c42e497b7abd48189e95bc22aa",
+  "bytes": 1012487,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

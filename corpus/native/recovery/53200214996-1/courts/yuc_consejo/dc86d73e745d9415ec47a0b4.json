@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59783/0",
+  "title": "Versión pública de sentencia 59783",
+  "kind": "pdf",
+  "source_id": "59783",
+  "publication_date": "17/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "dc86d73e745d9415ec47a0b4",
+  "text_state": "unverified_snapshot",
+  "checksum": "b94754f97ecbbe764746a6c3738e7fa0c8453414177766ee1b8dfcac3c87fffc",
+  "bytes": 848482,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

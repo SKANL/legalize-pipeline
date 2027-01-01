@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59237/0",
+  "title": "Versión pública de sentencia 59237",
+  "kind": "pdf",
+  "source_id": "59237",
+  "publication_date": "13/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "51f90de036508a1cfb0102b4",
+  "text_state": "unverified_snapshot",
+  "checksum": "cb83a8475113dbe185260394f5430c983c5f7ce24d9e7f91746fa57310049a70",
+  "bytes": 687288,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

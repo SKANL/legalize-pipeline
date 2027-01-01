@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59979/0",
+  "title": "Versión pública de sentencia 59979",
+  "kind": "pdf",
+  "source_id": "59979",
+  "publication_date": "07/07/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "8cfdd89acc0873d963a3cb81",
+  "text_state": "unverified_snapshot",
+  "checksum": "865c416d12d8b54ac027457f5de0e0c4a7b0e7ec2669eecf9da21dbee05f718d",
+  "bytes": 675457,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

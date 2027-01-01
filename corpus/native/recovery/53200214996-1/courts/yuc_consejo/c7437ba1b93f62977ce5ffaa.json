@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60940/0",
+  "title": "Versión pública de sentencia 60940",
+  "kind": "pdf",
+  "source_id": "60940",
+  "publication_date": "01/09/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "c7437ba1b93f62977ce5ffaa",
+  "text_state": "unverified_snapshot",
+  "checksum": "4508980ef369a361a375db9ab947daf401d3cd1cf4ceddb066a11cb97c0de0d8",
+  "bytes": 1208700,
+  "downloaded": true,
+  "pages": 69,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

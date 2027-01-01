@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59356/0",
+  "title": "Versión pública de sentencia 59356",
+  "kind": "pdf",
+  "source_id": "59356",
+  "publication_date": "07/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f8405b50e8de3f299f097254",
+  "text_state": "unverified_snapshot",
+  "checksum": "8189818ffee09b6bc2093e67c74b459e5bdef8830a847bfed69665864ccf6efc",
+  "bytes": 1369257,
+  "downloaded": true,
+  "pages": 31,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

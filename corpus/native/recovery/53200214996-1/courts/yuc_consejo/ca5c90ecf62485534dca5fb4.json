@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59544/0",
+  "title": "Versión pública de sentencia 59544",
+  "kind": "pdf",
+  "source_id": "59544",
+  "publication_date": "30/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "ca5c90ecf62485534dca5fb4",
+  "text_state": "unverified_snapshot",
+  "checksum": "6a3842474d23f31660a2b86fd1e47c3cbfc2da8504d77cbb80d3279fa949ac71",
+  "bytes": 352042,
+  "downloaded": true,
+  "pages": 46,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

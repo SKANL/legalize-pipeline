@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59117/0",
+  "title": "Versión pública de sentencia 59117",
+  "kind": "pdf",
+  "source_id": "59117",
+  "publication_date": "15/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bbf3aa7a2da19683be9d6dc4",
+  "text_state": "unverified_snapshot",
+  "checksum": "a1055ecc7fdf0ff6b9b4326712097e5b1dd4da2817fb97c604226df9c119b838",
+  "bytes": 673216,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

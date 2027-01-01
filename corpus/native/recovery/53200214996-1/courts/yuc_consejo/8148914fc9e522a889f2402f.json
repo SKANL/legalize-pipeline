@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58744/0",
+  "title": "Versión pública de sentencia 58744",
+  "kind": "pdf",
+  "source_id": "58744",
+  "publication_date": "17/06/2026",
+  "court": "JUZGADO SEXTO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "8148914fc9e522a889f2402f",
+  "text_state": "unverified_snapshot",
+  "checksum": "70c572741a2665a918842e99c9298d509ba1732bdc7eb1b1fbfd6be298b4691c",
+  "bytes": 611472,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

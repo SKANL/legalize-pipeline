@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58448/0",
+  "title": "Versión pública de sentencia 58448",
+  "kind": "pdf",
+  "source_id": "58448",
+  "publication_date": "28/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a6c5d309fed215c1ac5e6156",
+  "text_state": "unverified_snapshot",
+  "checksum": "43c427d6a6348b42e004e937b23c73a90a632761f252d2ab15b4fdd4ddc03a5c",
+  "bytes": 255614,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

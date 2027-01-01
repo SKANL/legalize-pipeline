@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62715/0",
+  "title": "Versión pública de sentencia 62715",
+  "kind": "pdf",
+  "source_id": "62715",
+  "publication_date": "25/03/2026",
+  "court": "TRIBUNAL COLEGIADO 2° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "7a023410378882acdf802862",
+  "text_state": "unverified_snapshot",
+  "checksum": "222c1d3ba59c16ba5eb0d2a56e047b1cb8df7618c990f3bc78c58e1a3c5b21de",
+  "bytes": 771134,
+  "downloaded": true,
+  "pages": 99,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

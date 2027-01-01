@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60000/0",
+  "title": "Versión pública de sentencia 60000",
+  "kind": "pdf",
+  "source_id": "60000",
+  "publication_date": "25/08/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "8784ccc35838d02fef7083a1",
+  "text_state": "unverified_snapshot",
+  "checksum": "64f79ca07be9f991d6a16039d209d8706eec896f1c7752742faa25abc1a2469a",
+  "bytes": 545352,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

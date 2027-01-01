@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59207/0",
+  "title": "Versión pública de sentencia 59207",
+  "kind": "pdf",
+  "source_id": "59207",
+  "publication_date": "03/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "ad922ba786977446e2f059f1",
+  "text_state": "unverified_snapshot",
+  "checksum": "5cf2ce4c38bacc0306ad407eea8fea20993d549bffcadfc5f50d4b8a4de4fcb8",
+  "bytes": 729494,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

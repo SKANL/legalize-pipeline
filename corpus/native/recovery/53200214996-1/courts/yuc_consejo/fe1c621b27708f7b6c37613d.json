@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59982/0",
+  "title": "Versión pública de sentencia 59982",
+  "kind": "pdf",
+  "source_id": "59982",
+  "publication_date": "25/06/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "fe1c621b27708f7b6c37613d",
+  "text_state": "unverified_snapshot",
+  "checksum": "55b193fb96fb8e37f171a135a77e5fafce7ba19e39737b3f94bfdf974ee4522b",
+  "bytes": 544474,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

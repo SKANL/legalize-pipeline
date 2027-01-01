@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59837/0",
+  "title": "Versión pública de sentencia 59837",
+  "kind": "pdf",
+  "source_id": "59837",
+  "publication_date": "31/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "73221e56bd0eab6a64240a40",
+  "text_state": "unverified_snapshot",
+  "checksum": "0b40bdd9697474a13f98949015471cb39c896e81d1b8edd9fc987f4b467bb27f",
+  "bytes": 1028415,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

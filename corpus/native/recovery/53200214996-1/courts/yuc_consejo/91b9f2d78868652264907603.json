@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61573/0",
+  "title": "Versión pública de sentencia 61573",
+  "kind": "pdf",
+  "source_id": "61573",
+  "publication_date": "09/04/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "91b9f2d78868652264907603",
+  "text_state": "unverified_snapshot",
+  "checksum": "df30e485fbc29dc83c635ca9f6275482794ea07abfa4ff4b3454b3654ff2f707",
+  "bytes": 1353749,
+  "downloaded": true,
+  "pages": 55,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    32
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

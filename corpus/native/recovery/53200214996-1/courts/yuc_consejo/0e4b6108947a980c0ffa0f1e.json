@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59440/0",
+  "title": "Versión pública de sentencia 59440",
+  "kind": "pdf",
+  "source_id": "59440",
+  "publication_date": "27/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0e4b6108947a980c0ffa0f1e",
+  "text_state": "unverified_snapshot",
+  "checksum": "c155487bfaf9bccd6347527b45893d070718d3aa5eb1f29b29dc7d027a95db8e",
+  "bytes": 863981,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

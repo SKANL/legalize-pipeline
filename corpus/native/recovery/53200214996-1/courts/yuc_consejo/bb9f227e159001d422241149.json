@@ -1,0 +1,23 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59012/0",
+  "title": "Versión pública de sentencia 59012",
+  "kind": "pdf",
+  "source_id": "59012",
+  "publication_date": "08/07/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "bb9f227e159001d422241149",
+  "text_state": "unverified_snapshot",
+  "checksum": "935a90515898a836a6c8439e96e1d7628462fce2faa04968c53bcbc6483b09d1",
+  "bytes": 492062,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6,
+    20
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

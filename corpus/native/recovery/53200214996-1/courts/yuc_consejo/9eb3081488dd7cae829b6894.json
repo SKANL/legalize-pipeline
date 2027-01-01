@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62703/0",
+  "title": "Versión pública de sentencia 62703",
+  "kind": "pdf",
+  "source_id": "62703",
+  "publication_date": "04/09/2026",
+  "court": "TRIBUNAL UNITARIO 2° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "9eb3081488dd7cae829b6894",
+  "text_state": "unverified_snapshot",
+  "checksum": "01169ced2bd392143f73b42766b7422d64e8ac7764eaff324fdd7275d690fe3d",
+  "bytes": 915774,
+  "downloaded": true,
+  "pages": 80,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

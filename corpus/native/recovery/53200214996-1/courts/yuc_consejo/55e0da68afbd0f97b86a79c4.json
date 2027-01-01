@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59482/0",
+  "title": "Versión pública de sentencia 59482",
+  "kind": "pdf",
+  "source_id": "59482",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "55e0da68afbd0f97b86a79c4",
+  "text_state": "unverified_snapshot",
+  "checksum": "081f13864ca55787fc082f768cc0440dfc9d496a9208032bcaeb1f65fadb3a56",
+  "bytes": 326484,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

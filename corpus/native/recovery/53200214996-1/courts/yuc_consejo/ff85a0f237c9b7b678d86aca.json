@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60664/0",
+  "title": "Versión pública de sentencia 60664",
+  "kind": "pdf",
+  "source_id": "60664",
+  "publication_date": "03/02/2026",
+  "court": "JUZG. ESP. EN JUSTICIA P/ADOLESCENTES DEL SIST. AC",
+  "preserve_original": true,
+  "id": "ff85a0f237c9b7b678d86aca",
+  "text_state": "unverified_snapshot",
+  "checksum": "c9d8516d70900d7098e2926a8b083e7a0c3c36e95743e35d484713e8b0acc702",
+  "bytes": 608450,
+  "downloaded": true,
+  "pages": 58,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

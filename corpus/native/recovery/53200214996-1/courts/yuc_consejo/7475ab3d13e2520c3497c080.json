@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59805/0",
+  "title": "Versión pública de sentencia 59805",
+  "kind": "pdf",
+  "source_id": "59805",
+  "publication_date": "05/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7475ab3d13e2520c3497c080",
+  "text_state": "unverified_snapshot",
+  "checksum": "223491c417d2d6bcf416f4c8bc6448dc32772578783a4a46a32b468c4d8f455e",
+  "bytes": 997450,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

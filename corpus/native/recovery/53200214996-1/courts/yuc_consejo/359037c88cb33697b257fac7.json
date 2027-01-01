@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59444/0",
+  "title": "Versión pública de sentencia 59444",
+  "kind": "pdf",
+  "source_id": "59444",
+  "publication_date": "24/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "359037c88cb33697b257fac7",
+  "text_state": "unverified_snapshot",
+  "checksum": "ce73b5a0dd0f61db966f2d523aa956fae4dbc0f5a1230243df6d7ed4af97a8d5",
+  "bytes": 357497,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

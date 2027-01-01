@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58826/0",
+  "title": "Versión pública de sentencia 58826",
+  "kind": "pdf",
+  "source_id": "58826",
+  "publication_date": "19/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "dab4fc4635ae3f07521a01ff",
+  "text_state": "unverified_snapshot",
+  "checksum": "6a6d99ead8ece931a1027b48ac3e15ac894ceb9f315b86c06685db6d8f7cdcd7",
+  "bytes": 922619,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

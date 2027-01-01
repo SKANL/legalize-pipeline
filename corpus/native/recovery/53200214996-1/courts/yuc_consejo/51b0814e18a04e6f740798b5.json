@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59363/0",
+  "title": "Versión pública de sentencia 59363",
+  "kind": "pdf",
+  "source_id": "59363",
+  "publication_date": "09/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "51b0814e18a04e6f740798b5",
+  "text_state": "unverified_snapshot",
+  "checksum": "92315c5a2729d18325c6dd1cd111b6f07951943a5985a45d9f77e0bcd1a38129",
+  "bytes": 1213772,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

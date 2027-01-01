@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62652/0",
+  "title": "Versión pública de sentencia 62652",
+  "kind": "pdf",
+  "source_id": "62652",
+  "publication_date": "22/04/2026",
+  "court": "TRIBUNAL UNITARIO 4° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "ac2d2012f55a9a4f38df2581",
+  "text_state": "unverified_snapshot",
+  "checksum": "4cc573778ba20e9af6af5790c0aa4e216a19e5547e2970a6605ee801edd53fc8",
+  "bytes": 569111,
+  "downloaded": true,
+  "pages": 43,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

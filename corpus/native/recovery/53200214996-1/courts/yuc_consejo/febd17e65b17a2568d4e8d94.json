@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59794/0",
+  "title": "Versión pública de sentencia 59794",
+  "kind": "pdf",
+  "source_id": "59794",
+  "publication_date": "13/08/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "febd17e65b17a2568d4e8d94",
+  "text_state": "unverified_snapshot",
+  "checksum": "7cd69d7f3e69eeb0210467e3f771074459e8eef124e0e8cfb8f79d8345cbee8e",
+  "bytes": 1254718,
+  "downloaded": true,
+  "pages": 72,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

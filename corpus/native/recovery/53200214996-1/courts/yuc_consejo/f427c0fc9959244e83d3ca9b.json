@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59488/0",
+  "title": "Versión pública de sentencia 59488",
+  "kind": "pdf",
+  "source_id": "59488",
+  "publication_date": "04/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "f427c0fc9959244e83d3ca9b",
+  "text_state": "unverified_snapshot",
+  "checksum": "ebd65c72f679fe1f9614a1083c95cc6f8cbc920752598333f0597e3fa048e2d1",
+  "bytes": 546130,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

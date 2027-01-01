@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58406/0",
+  "title": "Versión pública de sentencia 58406",
+  "kind": "pdf",
+  "source_id": "58406",
+  "publication_date": "19/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d54211fc6c97b9f330c3978c",
+  "text_state": "unverified_snapshot",
+  "checksum": "62d45f07e250982c574eaae77c3781573a1ee2613dcdf893366ce2f118d6cc49",
+  "bytes": 251511,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

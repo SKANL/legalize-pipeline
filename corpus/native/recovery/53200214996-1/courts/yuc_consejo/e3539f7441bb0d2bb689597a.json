@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58431/0",
+  "title": "Versión pública de sentencia 58431",
+  "kind": "pdf",
+  "source_id": "58431",
+  "publication_date": "28/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e3539f7441bb0d2bb689597a",
+  "text_state": "unverified_snapshot",
+  "checksum": "06d9d653a8109af80b62f2cf720b1a567880f0dd68358ca5b4a2ff842e84b91c",
+  "bytes": 224985,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58891/0",
+  "title": "Versión pública de sentencia 58891",
+  "kind": "pdf",
+  "source_id": "58891",
+  "publication_date": "08/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "de4a53eaddded7ce5afe43f0",
+  "text_state": "unverified_snapshot",
+  "checksum": "1ddd7c4b190a0efa4981d3d6e532d2844618fc5e58dc3a982f5e6a501f549be1",
+  "bytes": 646216,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

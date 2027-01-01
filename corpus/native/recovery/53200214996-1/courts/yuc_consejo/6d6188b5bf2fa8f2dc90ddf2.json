@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60942/0",
+  "title": "Versión pública de sentencia 60942",
+  "kind": "pdf",
+  "source_id": "60942",
+  "publication_date": "21/09/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "6d6188b5bf2fa8f2dc90ddf2",
+  "text_state": "unverified_snapshot",
+  "checksum": "b2b56556cc8f8f2ea726938af308b2d157584b8fe7dec65039c37ad356ef9d91",
+  "bytes": 1118393,
+  "downloaded": true,
+  "pages": 81,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

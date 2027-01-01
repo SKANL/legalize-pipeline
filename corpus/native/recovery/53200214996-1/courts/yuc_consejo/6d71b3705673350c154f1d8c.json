@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58420/0",
+  "title": "Versión pública de sentencia 58420",
+  "kind": "pdf",
+  "source_id": "58420",
+  "publication_date": "16/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6d71b3705673350c154f1d8c",
+  "text_state": "unverified_snapshot",
+  "checksum": "b44f40166a575e52ef5dc0d95492bf1bda2914f5b385eaae957ca3d7049de78e",
+  "bytes": 245381,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

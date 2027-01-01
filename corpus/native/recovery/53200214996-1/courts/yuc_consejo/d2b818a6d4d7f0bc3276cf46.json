@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62314/0",
+  "title": "Versión pública de sentencia 62314",
+  "kind": "pdf",
+  "source_id": "62314",
+  "publication_date": "03/07/2026",
+  "court": "TRIBUNAL UNITARIO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "d2b818a6d4d7f0bc3276cf46",
+  "text_state": "unverified_snapshot",
+  "checksum": "3d3af94c75da4b025262407b337609f80cb95094d52e6dbf2e58b7d31cc1e643",
+  "bytes": 681676,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

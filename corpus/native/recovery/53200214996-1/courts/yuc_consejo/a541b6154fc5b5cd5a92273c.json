@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53555/0",
+  "title": "Versión pública de sentencia 53555",
+  "kind": "pdf",
+  "source_id": "53555",
+  "publication_date": "26/02/2026",
+  "court": "JUZG.2° FAM. PROC. ESCRIT Y ORALES  1°DJE-KANASÍN",
+  "preserve_original": true,
+  "id": "a541b6154fc5b5cd5a92273c",
+  "text_state": "unverified_snapshot",
+  "checksum": "37d35ebb7097ef39f78ffe8a9ae0a2d32ad540dec1ec4c4db91fbdfc2dd97e77",
+  "bytes": 337940,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

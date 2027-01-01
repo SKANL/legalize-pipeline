@@ -1,0 +1,20 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57671/0",
+  "title": "Versión pública de sentencia 57671",
+  "kind": "pdf",
+  "source_id": "57671",
+  "publication_date": "09/06/2026",
+  "court": "SALA COLEGIADA CIVIL Y FAMILIAR",
+  "preserve_original": true,
+  "id": "abb0e24b6437b0212180e363",
+  "text_state": "unverified_snapshot",
+  "checksum": "16c1106f5401fb5623e55d6058969db7bda347ffda9ee028ddbd758eafebbb2d",
+  "bytes": 620472,
+  "downloaded": true,
+  "pages": 42,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58465/0",
+  "title": "Versión pública de sentencia 58465",
+  "kind": "pdf",
+  "source_id": "58465",
+  "publication_date": "29/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6967a9bd911b121d403a679e",
+  "text_state": "unverified_snapshot",
+  "checksum": "e5a29b541c4fc16909807b9ba6507c97bbc208b483ce23e82b34d7b11a55e247",
+  "bytes": 606851,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

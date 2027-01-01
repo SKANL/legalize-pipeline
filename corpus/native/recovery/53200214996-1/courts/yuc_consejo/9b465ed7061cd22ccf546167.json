@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58708/0",
+  "title": "Versión pública de sentencia 58708",
+  "kind": "pdf",
+  "source_id": "58708",
+  "publication_date": "03/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9b465ed7061cd22ccf546167",
+  "text_state": "unverified_snapshot",
+  "checksum": "97027bd9f3f506b116118d331390d6cbab757b3756eeff0feff0f0978c3f1d3d",
+  "bytes": 985999,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

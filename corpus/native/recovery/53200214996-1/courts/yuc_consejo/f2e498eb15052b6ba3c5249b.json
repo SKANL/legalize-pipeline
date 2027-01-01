@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58702/0",
+  "title": "Versión pública de sentencia 58702",
+  "kind": "pdf",
+  "source_id": "58702",
+  "publication_date": "29/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f2e498eb15052b6ba3c5249b",
+  "text_state": "unverified_snapshot",
+  "checksum": "de74f581e835e4e82054b7285f93c94250017eddb37066846fa747d83c0d7ec8",
+  "bytes": 1014376,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

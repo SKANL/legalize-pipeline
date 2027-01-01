@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59208/0",
+  "title": "Versión pública de sentencia 59208",
+  "kind": "pdf",
+  "source_id": "59208",
+  "publication_date": "12/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2196e95eaf6f4347b7047aba",
+  "text_state": "unverified_snapshot",
+  "checksum": "136e170ce7f4583fc143588dcf1d9c9ad1e59f574683b216e4ded0f2be6553f0",
+  "bytes": 936582,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

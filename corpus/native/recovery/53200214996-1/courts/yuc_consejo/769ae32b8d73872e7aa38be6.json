@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59146/0",
+  "title": "Versión pública de sentencia 59146",
+  "kind": "pdf",
+  "source_id": "59146",
+  "publication_date": "04/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "769ae32b8d73872e7aa38be6",
+  "text_state": "unverified_snapshot",
+  "checksum": "da8006e3004c36ba01a1e711fe9aeb0870607eab284423483e004c5d765bfa21",
+  "bytes": 556012,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58990/0",
+  "title": "Versión pública de sentencia 58990",
+  "kind": "pdf",
+  "source_id": "58990",
+  "publication_date": "28/04/2026",
+  "court": "TRIBUNAL TERCERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "fca3253eb8819d1891b22ac2",
+  "text_state": "unverified_snapshot",
+  "checksum": "5f8670293dbe271ca5abb3d431c2a4bedf0bf00bfb7b5e7dbea2dd3bf2188741",
+  "bytes": 924340,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

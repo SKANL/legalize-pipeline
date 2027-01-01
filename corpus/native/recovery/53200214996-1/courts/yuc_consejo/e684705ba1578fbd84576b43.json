@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58749/0",
+  "title": "Versión pública de sentencia 58749",
+  "kind": "pdf",
+  "source_id": "58749",
+  "publication_date": "10/07/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e684705ba1578fbd84576b43",
+  "text_state": "unverified_snapshot",
+  "checksum": "246b5b868f8f342a36868f42330f88103657aba45959db9b0de24d33ba57aae3",
+  "bytes": 552294,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

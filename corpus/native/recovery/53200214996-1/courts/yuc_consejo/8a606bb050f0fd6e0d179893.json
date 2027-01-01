@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59545/0",
+  "title": "Versión pública de sentencia 59545",
+  "kind": "pdf",
+  "source_id": "59545",
+  "publication_date": "31/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "8a606bb050f0fd6e0d179893",
+  "text_state": "unverified_snapshot",
+  "checksum": "054ffcde32df02d221cca206b4c7b42329ccca108620efd2e4a7d30fc0222326",
+  "bytes": 997427,
+  "downloaded": true,
+  "pages": 163,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58989/0",
+  "title": "Versión pública de sentencia 58989",
+  "kind": "pdf",
+  "source_id": "58989",
+  "publication_date": "22/04/2026",
+  "court": "TRIBUNAL TERCERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "c3a8ea75ee7eddacb57ded22",
+  "text_state": "unverified_snapshot",
+  "checksum": "f86a5d1b1a591aedec5f91521528d57224bfd342c5a73e80d15615fcaa082252",
+  "bytes": 1218105,
+  "downloaded": true,
+  "pages": 77,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

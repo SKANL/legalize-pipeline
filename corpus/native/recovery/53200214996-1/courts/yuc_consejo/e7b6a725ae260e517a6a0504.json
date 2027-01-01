@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60070/0",
+  "title": "Versión pública de sentencia 60070",
+  "kind": "pdf",
+  "source_id": "60070",
+  "publication_date": "21/08/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e7b6a725ae260e517a6a0504",
+  "text_state": "unverified_snapshot",
+  "checksum": "ef4f4032807ba001d1f0447942329cc17d7f9f8c366a640643a1e1902e25a6c6",
+  "bytes": 613294,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

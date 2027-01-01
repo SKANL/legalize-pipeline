@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59431/0",
+  "title": "Versión pública de sentencia 59431",
+  "kind": "pdf",
+  "source_id": "59431",
+  "publication_date": "25/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "27d0b3726a00395ad51ebd79",
+  "text_state": "unverified_snapshot",
+  "checksum": "5ac08d57faffb0b708f9ec7033335b1c5b26d09162fdbbedd9e8f8499f343abf",
+  "bytes": 1229753,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

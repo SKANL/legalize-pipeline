@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58426/0",
+  "title": "Versión pública de sentencia 58426",
+  "kind": "pdf",
+  "source_id": "58426",
+  "publication_date": "16/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c9e8c2091be52bdb25622cba",
+  "text_state": "unverified_snapshot",
+  "checksum": "e800b3c128383d7cf9f42f885f79672251c2487d2eaed391301778f9f61aaf51",
+  "bytes": 246682,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

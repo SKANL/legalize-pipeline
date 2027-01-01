@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62039/0",
+  "title": "Versión pública de sentencia 62039",
+  "kind": "pdf",
+  "source_id": "62039",
+  "publication_date": "05/10/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "9e91a3a0ee5ac425059d80b2",
+  "text_state": "unverified_snapshot",
+  "checksum": "fd9af2cd4b1fe65d88f4685ff7261784159097b7cf7feba2e74d3f2b36f2feb8",
+  "bytes": 363893,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58436/0",
+  "title": "Versión pública de sentencia 58436",
+  "kind": "pdf",
+  "source_id": "58436",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c1a972492bc8aa29ca6fd6b3",
+  "text_state": "unverified_snapshot",
+  "checksum": "a11c67229e800c1e16fca3a6bccecd13d319e91d5ee61192864f007f16c1b667",
+  "bytes": 247592,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

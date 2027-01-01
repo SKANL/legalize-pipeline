@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58461/0",
+  "title": "Versión pública de sentencia 58461",
+  "kind": "pdf",
+  "source_id": "58461",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4eb44114c926f0c49257aae2",
+  "text_state": "unverified_snapshot",
+  "checksum": "5316396a76a0eba61ea476b0aea203b079b9c19b5ed3222ddfca39e525a2d405",
+  "bytes": 524378,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58399/0",
+  "title": "Versión pública de sentencia 58399",
+  "kind": "pdf",
+  "source_id": "58399",
+  "publication_date": "28/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "cb1e82ab5cd3789c392659a4",
+  "text_state": "unverified_snapshot",
+  "checksum": "5dcc0e5a6bb29013ef6cd73c6875d0061d5ab8a69f49568e0a38d7c5e8ece78a",
+  "bytes": 249892,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

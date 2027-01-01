@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59914/0",
+  "title": "Versión pública de sentencia 59914",
+  "kind": "pdf",
+  "source_id": "59914",
+  "publication_date": "25/05/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "edeacd64b82749d1947dd8c8",
+  "text_state": "unverified_snapshot",
+  "checksum": "c6d062bc7e03586ee048b8cd00f7a66250cd7aa409752d0a3f5b6b1d9bcc9492",
+  "bytes": 545997,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61948/0",
+  "title": "Versión pública de sentencia 61948",
+  "kind": "pdf",
+  "source_id": "61948",
+  "publication_date": "21/10/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "0dd3cd85b9ff8cc705879dac",
+  "text_state": "unverified_snapshot",
+  "checksum": "3682a4679cbc2a651d8e27a9d0c83b71dddf85d049d994b02cd6b270cac6114a",
+  "bytes": 1996181,
+  "downloaded": true,
+  "pages": 156,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

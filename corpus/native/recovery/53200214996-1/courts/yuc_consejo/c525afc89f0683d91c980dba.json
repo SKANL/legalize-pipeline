@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58434/0",
+  "title": "Versión pública de sentencia 58434",
+  "kind": "pdf",
+  "source_id": "58434",
+  "publication_date": "28/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c525afc89f0683d91c980dba",
+  "text_state": "unverified_snapshot",
+  "checksum": "3331e983474ca618d4ba707660fcd911f4ce88a43c476830dcbc23215a3388b4",
+  "bytes": 245270,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

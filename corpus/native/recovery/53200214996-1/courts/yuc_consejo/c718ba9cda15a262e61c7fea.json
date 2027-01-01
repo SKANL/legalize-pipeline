@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58386/0",
+  "title": "Versión pública de sentencia 58386",
+  "kind": "pdf",
+  "source_id": "58386",
+  "publication_date": "29/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c718ba9cda15a262e61c7fea",
+  "text_state": "unverified_snapshot",
+  "checksum": "a52dfc341ef4f7f6cf2851f2b92f62a3e50c7f0abf46675143b57a9ac5412178",
+  "bytes": 489687,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

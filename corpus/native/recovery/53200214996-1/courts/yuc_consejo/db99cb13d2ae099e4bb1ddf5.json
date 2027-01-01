@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62416/0",
+  "title": "Versión pública de sentencia 62416",
+  "kind": "pdf",
+  "source_id": "62416",
+  "publication_date": "25/02/2026",
+  "court": "TRIBUNAL COLEGIADO 2° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "db99cb13d2ae099e4bb1ddf5",
+  "text_state": "unverified_snapshot",
+  "checksum": "4b88c8b731f1c8419c82376c16500fcad4b34940d7919ca2edbe9a974de5a255",
+  "bytes": 1091364,
+  "downloaded": true,
+  "pages": 41,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

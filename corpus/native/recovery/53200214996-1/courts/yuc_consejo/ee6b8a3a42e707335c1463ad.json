@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58443/0",
+  "title": "Versión pública de sentencia 58443",
+  "kind": "pdf",
+  "source_id": "58443",
+  "publication_date": "25/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ee6b8a3a42e707335c1463ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "622ca41aae6629f00531563017ea0ad82f68c48826c34a2ae7e0a830a2c96797",
+  "bytes": 244740,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

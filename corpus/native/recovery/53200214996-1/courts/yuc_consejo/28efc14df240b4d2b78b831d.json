@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59481/0",
+  "title": "Versión pública de sentencia 59481",
+  "kind": "pdf",
+  "source_id": "59481",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "28efc14df240b4d2b78b831d",
+  "text_state": "unverified_snapshot",
+  "checksum": "64d3c1198592203c3fbed6cbb9899810b4c2f58c4e493255e509903372cfa5d1",
+  "bytes": 623559,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

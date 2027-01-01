@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60196/0",
+  "title": "Versión pública de sentencia 60196",
+  "kind": "pdf",
+  "source_id": "60196",
+  "publication_date": "18/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "53f7429875827f694da4c523",
+  "text_state": "unverified_snapshot",
+  "checksum": "b38348214d09abda1e552ee49b73983fd0a5797c25f7533aae84779ba4823fbd",
+  "bytes": 457446,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

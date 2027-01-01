@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59556/0",
+  "title": "Versión pública de sentencia 59556",
+  "kind": "pdf",
+  "source_id": "59556",
+  "publication_date": "31/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "8ca39727d9514c64f8571aab",
+  "text_state": "unverified_snapshot",
+  "checksum": "43002e1823cea8a79653600c1ef87a73931bfc8fe7068d24d302f668c02c83c4",
+  "bytes": 499590,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

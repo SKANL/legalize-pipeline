@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59395/0",
+  "title": "Versión pública de sentencia 59395",
+  "kind": "pdf",
+  "source_id": "59395",
+  "publication_date": "11/08/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d7bfb508ee1101856c756f04",
+  "text_state": "unverified_snapshot",
+  "checksum": "ebb2baaa4e74e048e18862d909839368c4db8dd67d2afb79a060afb119988fba",
+  "bytes": 731487,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62319/0",
+  "title": "Versión pública de sentencia 62319",
+  "kind": "pdf",
+  "source_id": "62319",
+  "publication_date": "13/04/2026",
+  "court": "TRIBUNAL UNITARIO 5° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "e55819b2a4555178a0e70926",
+  "text_state": "unverified_snapshot",
+  "checksum": "309d5fcaed5eb5140233d26b2d40c0e541683f9027bfd5e2353412a643c5a668",
+  "bytes": 686105,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

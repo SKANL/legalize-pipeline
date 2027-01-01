@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62128/0",
+  "title": "Versión pública de sentencia 62128",
+  "kind": "pdf",
+  "source_id": "62128",
+  "publication_date": "06/11/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "1e53e941d1d0f6b7dad201b5",
+  "text_state": "unverified_snapshot",
+  "checksum": "1f8b1c4a211e616981167d454970037c7defd2354e2766163d4acdb139b5e676",
+  "bytes": 777102,
+  "downloaded": true,
+  "pages": 61,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    42
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

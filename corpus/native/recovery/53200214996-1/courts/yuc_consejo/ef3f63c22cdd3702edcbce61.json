@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59218/0",
+  "title": "Versión pública de sentencia 59218",
+  "kind": "pdf",
+  "source_id": "59218",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ef3f63c22cdd3702edcbce61",
+  "text_state": "unverified_snapshot",
+  "checksum": "73c08d9793312a52a6ee9677e18852468c9e8df624ff2eb98d7da9bc8def1d4c",
+  "bytes": 949128,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

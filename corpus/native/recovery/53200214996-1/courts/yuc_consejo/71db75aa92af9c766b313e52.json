@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62711/0",
+  "title": "Versión pública de sentencia 62711",
+  "kind": "pdf",
+  "source_id": "62711",
+  "publication_date": "15/05/2026",
+  "court": "TRIBUNAL COLEGIADO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "71db75aa92af9c766b313e52",
+  "text_state": "unverified_snapshot",
+  "checksum": "e23ad2e90babb97b07f12b92d8b3ed5d07c9b376dbd4d863ec42a5e0ccbc78f3",
+  "bytes": 564055,
+  "downloaded": true,
+  "pages": 67,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
