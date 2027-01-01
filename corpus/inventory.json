@@ -1,11 +1,11 @@
 {
-  "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. Legacy catalogues without source URL metadata are excluded. No historical completeness claim.",
+  "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. No historical completeness claim.",
   "sources": [
     {
       "source": "diputados",
-      "recorded_urls": 3,
-      "downloaded": 3,
-      "extracted": 3,
+      "recorded_urls": 321,
+      "downloaded": 321,
+      "extracted": 321,
       "coverage": "unverified"
     },
     {
@@ -47,7 +47,7 @@
       "source": "sat",
       "recorded_urls": 508,
       "downloaded": 507,
-      "extracted": 493,
+      "extracted": 507,
       "coverage": "unverified"
     },
     {
@@ -73,16 +73,16 @@
     },
     {
       "source": "yuc_codigos",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 9,
+      "downloaded": 9,
+      "extracted": 7,
       "coverage": "unverified"
     },
     {
       "source": "yuc_reglamentos",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 4,
+      "downloaded": 4,
+      "extracted": 4,
       "coverage": "unverified"
     },
     {
@@ -95,8 +95,8 @@
     {
       "source": "yuc_registro",
       "recorded_urls": 1067,
-      "downloaded": 1066,
-      "extracted": 1066,
+      "downloaded": 1067,
+      "extracted": 1067,
       "coverage": "unverified"
     },
     {
@@ -150,9 +150,9 @@
     },
     {
       "source": "cjf",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 1,
+      "downloaded": 1,
+      "extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -171,9 +171,9 @@
     },
     {
       "source": "platiica",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 31,
+      "downloaded": 31,
+      "extracted": 31,
       "coverage": "unverified"
     },
     {
@@ -213,16 +213,16 @@
     },
     {
       "source": "senado",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 1,
+      "downloaded": 1,
+      "extracted": 1,
       "coverage": "unverified"
     },
     {
       "source": "gaceta_diputados",
-      "recorded_urls": 0,
-      "downloaded": 0,
-      "extracted": 0,
+      "recorded_urls": 1,
+      "downloaded": 1,
+      "extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -234,9 +234,9 @@
     },
     {
       "source": "yuc_teey",
-      "recorded_urls": 604,
-      "downloaded": 604,
-      "extracted": 604,
+      "recorded_urls": 619,
+      "downloaded": 619,
+      "extracted": 619,
       "coverage": "unverified"
     },
     {
@@ -249,8 +249,8 @@
     {
       "source": "yuc_aafy",
       "recorded_urls": 306,
-      "downloaded": 302,
-      "extracted": 302,
+      "downloaded": 306,
+      "extracted": 306,
       "coverage": "unverified"
     },
     {
@@ -262,9 +262,9 @@
     },
     {
       "source": "merida_cabildo",
-      "recorded_urls": 1,
-      "downloaded": 1,
-      "extracted": 1,
+      "recorded_urls": 2,
+      "downloaded": 2,
+      "extracted": 2,
       "coverage": "unverified"
     }
   ],
