@@ -1,0 +1,13 @@
+{
+  "source": "yuc_diario",
+  "discovered": 6,
+  "attempted": 6,
+  "downloaded": 6,
+  "extracted": 6,
+  "statuses": {
+    "extracted": 6
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}

@@ -1,0 +1,16 @@
+{
+  "source": "yuc_reglamentos",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "Access challenge returned instead of source content"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0
+}
