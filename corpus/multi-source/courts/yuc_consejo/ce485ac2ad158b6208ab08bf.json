@@ -1,0 +1,12 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59933/0",
+  "title": "Versión pública de sentencia 59933",
+  "kind": "pdf",
+  "source_id": "59933",
+  "publication_date": "26/08/2026",
+  "court": "JUZG.2° FAM. PROC. ESCRIT Y ORALES  1°DJE-KANASÍN",
+  "id": "ce485ac2ad158b6208ab08bf",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "500 Server Error: Internal Server Error for url: https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59933/0"
+}
