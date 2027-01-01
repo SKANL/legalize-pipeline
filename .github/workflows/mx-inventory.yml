@@ -1,0 +1,40 @@
+name: Mexico persisted corpus inventory
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['src/legalize/fetcher/mx/inventory.py', '.github/workflows/mx-inventory.yml']
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Mexico native legal source collection, Mexico Yucatan public judgments]
+    types: [completed]
+    branches: [mx-all-sources]
+permissions:
+  contents: write
+concurrency:
+  group: mexico-corpus-inventory
+  cancel-in-progress: false
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mx-all-sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin mx-all-sources
+            python -m legalize.fetcher.mx.inventory --root corpus --out corpus/inventory.json
+            git add corpus/inventory.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Audit persisted Mexican source documents'
+            git push origin HEAD:mx-all-sources && exit 0
+            sleep 15
+          done
+          exit 1

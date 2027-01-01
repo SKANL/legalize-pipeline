@@ -28,7 +28,10 @@ PAGES = {
         "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
         "https://www.gob.mx/cnbv/acciones-y-programas/normatividad-103922",
     ),
-    "senado": ("https://www.senado.gob.mx/66/gaceta_del_senado",),
+    "senado": (
+        "https://www.senado.gob.mx/66/gaceta_del_senado",
+        "https://transparenciaparlamentaria.senado.gob.mx/transparencia_parlamentaria/?a=data&c=gaceta",
+    ),
     "gaceta_diputados": (
         "https://gaceta.diputados.gob.mx/gp_hoy.html",
         "https://gaceta.diputados.gob.mx/gp_indice.html",
@@ -47,7 +50,11 @@ PAGES = {
         "https://tcamm.gob.mx/es/acuerdo-gaceta-no-2006-8-12-2022/",
         "https://tcamm.gob.mx/es/",
     ),
-    "merida_cabildo": ("https://merida.gob.mx/gobierno/cabildo/actas-sesiones/actas-sesiones.php",),
+    "merida_cabildo": (
+        "https://merida.gob.mx/gobierno/cabildo/actas-sesiones/actas-sesiones.php",
+        "https://merida.gob.mx/gobierno/cabildo/historial/sesiones-2025.php",
+        "https://www.merida.gob.mx/municipio/portal/gobierno/cabildo/historial/sesiones-2025.php",
+    ),
 }
 
 # Official independently indexed documents; these are bounded seeds, not catalogues.
@@ -86,6 +93,11 @@ SEEDS = {
             "Convocatoria de Cabildo 3 septiembre 2026",
             "agenda",
         ),
+        (
+            "https://www.merida.gob.mx/filesystem/Cabildo/Cabildo_0223261771874484_742.pdf",
+            "Convocatoria de Cabildo 20 febrero 2026",
+            "agenda",
+        ),
     ),
 }
 
@@ -107,7 +119,7 @@ RULES = {
     "yuc_iepac": r"reglamento|lineamiento|/acuerdos/|normatividad|/leyes/|codigo-de-etica",
     "yuc_aafy": r"/legislaciones/",
     "merida_tcamm": r"circular.gaceta|sentencia|acuerdo|resoluci",
-    "merida_cabildo": r"/cabildo/(?:acta|ordendeldia)|acta.de.sesi",
+    "merida_cabildo": r"/cabildo/(?:acta|ordendeldia)|/filesystem/cabildo/|acta.de.sesi|orden.del.d[ií]a",
 }
 
 
@@ -154,6 +166,11 @@ def navigation(response, source):
             source == "banxico"
             and "/normativa-emitida-por-el-banco-de-mexico/" in path
             and path.endswith(".html")
+        ):
+            yield url
+        elif source == "merida_cabildo" and (
+            re.search(r"/cabildo/historial/sesiones-\d{4}\.php$", path)
+            or ("/cabildo/actas-sesiones/" in path and path.endswith(".php"))
         ):
             yield url
         elif source == "sre" and "/tratadosmexico/ver/" in path and "/archivo/" not in path:

@@ -20,16 +20,19 @@ jobs:
           python-version: '3.12'
       - run: pip install -e .
       - name: Collect public judgments published in 2026
-        timeout-minutes: 150
-        run: python -m scripts.mx_courts --out corpus/multi-source/courts --start 2026-01-01 --end 2026-12-31
+        run: legalize mx-collect --out corpus/multi-source/courts --source yuc_consejo --source yuc_tsj --end 2026-12-31 --days 365 --limit 0 --workers 2 --budget-seconds 7200
       - name: Save documents and records
         if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m legalize.fetcher.mx.publish --root corpus/multi-source/courts
           git add corpus/multi-source/courts
           if ! git diff --cached --quiet; then
             git commit -m 'Store Yucatan public court documents and records'
-            git pull --rebase origin mx-all-sources
-            git push origin HEAD:mx-all-sources
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin mx-all-sources && git push origin HEAD:mx-all-sources && exit 0
+              sleep 15
+            done
+            exit 1
           fi

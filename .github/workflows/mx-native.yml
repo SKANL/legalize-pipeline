@@ -43,7 +43,7 @@ jobs:
           SOURCES: ${{ matrix.sources }}
           GROUP: ${{ matrix.group }}
         run: |
-          legalize mx-collect --out "corpus/native/bulk/$GROUP" --end "$END" --days "$DAYS" --years 2026 --years 2025 --years 2024 --registry-pages 54 --limit 0 --pages 0 --workers 4 $SOURCES
+          legalize mx-collect --out "corpus/native/bulk/$GROUP" --end "$END" --days "$DAYS" --years 2026 --years 2025 --years 2024 --registry-pages 54 --limit 0 --pages 0 --workers 4 --budget-seconds 6300 $SOURCES
       - name: Commit available snapshots and audit
         if: always()
         env:
@@ -52,6 +52,7 @@ jobs:
           if [ ! -d "corpus/native/bulk/$GROUP" ]; then exit 1; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m legalize.fetcher.mx.publish --root "corpus/native/bulk/$GROUP"
           git add "corpus/native/bulk/$GROUP"
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Store Mexico native source snapshots: $GROUP"
