@@ -1,0 +1,18 @@
+{
+  "source": "dof",
+  "discovered": 325,
+  "attempted": 325,
+  "downloaded": 324,
+  "extracted": 323,
+  "statuses": {
+    "extracted": 323,
+    "downloaded_only": 1,
+    "failed": 1
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}
