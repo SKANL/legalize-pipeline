@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0072018-0t0j085l5c.pdf",
+  "title": "PES PES-007-2018 FRANCISCO ROSAS VILLAVICENCIO REPRESENTANTE DEL PARTIDO DEL TRABAJO PARTIDO ACCIÓN NACIONAL Y/O MAURICIO VILA DOSAL O QUIEN O QUIENES RESULTEN RESPONSABLES 14-03-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=12",
+  "id": "bfb9b5e555c00b931780c8ae",
+  "text_state": "unverified_snapshot",
+  "checksum": "5de08462f7b22cae188bc75a91509c46e6b4ca70dbaa1c703e666c8e91e97e22",
+  "bytes": 1130328,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "status": "extracted"
+}

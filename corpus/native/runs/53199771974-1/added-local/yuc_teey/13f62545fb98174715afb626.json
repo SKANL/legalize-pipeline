@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0172018-xw6c1xdt8m.pdf",
+  "title": "RIN RIN-017-2018 MORENA CONSEJO MUNICIPAL ELECTORAL DE YOBAÍN, YUCATÁN. 04-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=4",
+  "id": "13f62545fb98174715afb626",
+  "text_state": "unverified_snapshot",
+  "checksum": "9bda7fa3dd7195d5d12d52b8323a9651d38dbc2b939c1bede899db7b347df20c",
+  "bytes": 1015291,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "status": "extracted"
+}

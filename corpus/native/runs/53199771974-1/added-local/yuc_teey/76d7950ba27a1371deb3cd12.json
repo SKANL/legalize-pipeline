@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0342018-v2wbkxdtxh.pdf",
+  "title": "PES PES-034-2018 MARÍA EUGENIA NÚÑEZ ZAPATA, Y ALBERTO ARJONA ORDAZ. PARTIDOS ACCIÓN NACIONAL, MOVIMIENTO CIUDADANO Y FREDDY DE JESÚS RUZ GUZMÁN, PRESIDENTE MUNICIPAL DE UMÁN Y CANDIDATO AL MISMO CARGO POR LOS PARTIDOS DENUNCIADOS. 22-06-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=9",
+  "id": "76d7950ba27a1371deb3cd12",
+  "text_state": "unverified_snapshot",
+  "checksum": "70825119fb4441a1d84345b9b7c655a4190dbeb541e8cba99b94de26b793a28a",
+  "bytes": 1320429,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

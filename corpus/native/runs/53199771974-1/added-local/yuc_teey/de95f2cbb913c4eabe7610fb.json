@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0122018-3mjavhp3uo.pdf",
+  "title": "PES PES-012-2018 C. ÁNGEL EMILIO CANO BARRUETA MARKO ANTONIO CORTÉS MENDOZA, COORDINADOR DEL GRUPO PARLAMENTARIO DEL PARTIDO ACCIÓN NACIONAL EN LA CÁMARA DE DIPUTADOS; FERNANDO HERRERA ÁVILA, COORDINADOR DEL GRUPO PARLAMENTARIO DEL PARTIDO ACCIÓN NACIONAL EN LA CÁMARA DE SENADORES Y COMITÉ DIRE 26-04-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=11",
+  "id": "de95f2cbb913c4eabe7610fb",
+  "text_state": "unverified_snapshot",
+  "checksum": "c3229be766a124ba6695245a68216b7a3b86ed772c5bd5928948a6f8b074d091",
+  "bytes": 1743331,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 40,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    40
+  ],
+  "status": "extracted"
+}

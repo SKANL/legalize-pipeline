@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0182019-cgs7dkysw3.pdf",
+  "title": "JDC JDC-018-2019 HILDA MIRNA DÍAS CABALLERO PRESIDENTE DEL PARTIDO POLÍTICO MORENA EN YUCATÁN Y/O DEL COMITÉ EJECUTIVO ESTATAL DE MORENA EN YUCATÁN 18-10-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019",
+  "id": "2f3e65c8fed34f4b38208608",
+  "text_state": "unverified_snapshot",
+  "checksum": "b26b8f5abe4ee78ebcb0014a390a95f836f6131585eee6c0c98adbd37eb57d02",
+  "bytes": 308046,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "status": "extracted"
+}

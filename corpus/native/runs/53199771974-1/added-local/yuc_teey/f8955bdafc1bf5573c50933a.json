@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0152019-tf2k66s3dr.pdf",
+  "title": "JDC JDC-015-2019 HERBERT MANUEL VERA GAMBOA. PRESIDENTE DEL CONSEJO POLÍTICO ESTATAL DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL DE YUCATÁN 21-06-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019&results=10&search=&page=2",
+  "id": "f8955bdafc1bf5573c50933a",
+  "text_state": "unverified_snapshot",
+  "checksum": "22c07a5395c37cf19fc8753499b640ba14a1db86f672ded02728d4f379fcf487",
+  "bytes": 289747,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "status": "extracted"
+}

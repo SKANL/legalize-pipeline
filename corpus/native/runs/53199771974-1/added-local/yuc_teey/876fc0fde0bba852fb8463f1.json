@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0372018-oufbc858my.pdf",
+  "title": "PES PES-037-2018 CONRADO SÁNCHEZ BARRAGÁN, REPRESENTANTE PROPIETARIO DEL PARTIDO MOVIMIENTO CIUDADANO. PARTIDO REVOLUCIONARIO INSTITUCIONAL, MAURICIO SAHUÍ RIVERO. 29-06-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=8",
+  "id": "876fc0fde0bba852fb8463f1",
+  "text_state": "unverified_snapshot",
+  "checksum": "b1532914f3915fa6c6ea2ef151fc2203e2033ce864417a1ceec2a2d471f8ba2f",
+  "bytes": 2406794,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 38,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    38
+  ],
+  "status": "extracted"
+}

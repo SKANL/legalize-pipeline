@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0540550560572018-7vun6cp088.pdf",
+  "title": "RIN RIN-054-2018 PARTIDO VERDE ECOLOGISTA DE MÉXICO, PARTIDO REVOLUCIONARIO INSTITUCIONAL, PARTIDO NUEVA ALANZA Y PARTIDO POLÍTICO MORENA. CONSEJO DISTRITAL UNINOMINAL XV DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, CON SEDE EN IZAMAL, YUCATÁN. 08-08-2018 ACUMULADOS: RIN-055-2018, RIN-056-2018 Y RIN-057-2018 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "50007042067c83150686728d",
+  "text_state": "unverified_snapshot",
+  "checksum": "f76fb660556b49ed7f2e2e5c84a3f522c296c2d69380ce94648f81f7503161a0",
+  "bytes": 737338,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0332018-gm64k8ni.pdf",
+  "title": "PES PES-033-2018 MARIA EUGENIA NÚÑEZ ZAPATA, JUAN ELÍAS CHAlA SHAADI Y ALBERTO ARJONA ORDAZ. PARTIDO VERDE ECOLOGISTA DE MÉXICO Y JOSUÉ MANANCÉ COUOH TZEC, CANDIDATO A PRESIDENTE MUNICIPAL DE TEKAX YUCATÁN Y CANDIDATO AL MISMO CARGO POR EL PARTIDO DENUNCIADO. 20-06-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=9",
+  "id": "720448e2cb1e35c72e123387",
+  "text_state": "unverified_snapshot",
+  "checksum": "0f25a77b8ff6aef22fa8e346f619cd010152e9932d6c18d30ecd7c127c59e8f8",
+  "bytes": 1131209,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RRVPES0052024-umfhiqlbx.pdf",
+  "title": "RRV-PES RRV-PES-005-2024 C. ANGEL ALAIN GOMEZ CHUC. UNIDAD TECNICA DE LO CONTENCIOSO ELECTORAL DE LA SECRETARIA EJECUTIVA DEL INSTITUTO ELECTORAL Y DE PARTICIPACION CIUDADANA DE YUCATÁN. 11-05-2024 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2024&results=10&search=&page=8",
+  "id": "685cdfd879110739ad11be73",
+  "text_state": "unverified_snapshot",
+  "checksum": "448ed50d53bfb5cfb4079e39fbc01e8e2ebfcea89fcc1a7b43b233d2603d6148",
+  "bytes": 568987,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    14
+  ],
+  "status": "extracted"
+}

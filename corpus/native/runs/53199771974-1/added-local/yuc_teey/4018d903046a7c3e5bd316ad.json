@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN00620181-l3prxy3h1t.pdf",
+  "title": "RIN RIN-006-2018(1) JOVITA DEL CARMEN NOVELO ARANA, REPRESENTANTE SUPLENTE DEL PARTIDO ACCIÓN NACIONAL ANTE EL CONSEJO MUNICIPAL ELECTORAL DE HOCTÚN, YUCATÁN. CONSEJO MUNICIPAL ELECTORAL DE HOCTÚN, YUCATÁN. 05-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "4018d903046a7c3e5bd316ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "59a82c09c73bc6c7c08f4574aceb0b9742dc568b9627c787c3d1d6947ec43bf7",
+  "bytes": 873399,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 20,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    20
+  ],
+  "status": "extracted"
+}

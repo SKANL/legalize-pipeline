@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RRVPES0012018-nwzqq167km.pdf",
+  "title": "RRV-PES RRV-PES-001-2018 FRANCISCO ROSAS VILLAVICENCIO REPRESENTANTE DEL PARTIDO DEL TRABAJO CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 30-01-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=13",
+  "id": "d9f3ad0cfccb9af940d332af",
+  "text_state": "unverified_snapshot",
+  "checksum": "176b9ede54e9478520e890f176b775b76c6b6caddb8eee6fff95d2aab3843017",
+  "bytes": 1199963,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "status": "extracted"
+}
