@@ -1,0 +1,90 @@
+[
+  {
+    "archive": "01-federal.zip",
+    "sources": [
+      "diputados",
+      "dof",
+      "scjn",
+      "sjf",
+      "scjn_buscador",
+      "ojn_federal",
+      "sat",
+      "tfja",
+      "scjn_sentencias"
+    ],
+    "sha256": "f79625ad2c73ad21635d12233483a0a0a8debe0953c2bca7e2b298523c09696d",
+    "bytes": 2172810
+  },
+  {
+    "archive": "02-sjf-gaceta.zip",
+    "sources": [
+      "sjf_gaceta"
+    ],
+    "sha256": "f8574854ed4a102cc8829869605157d1c98802bde39f7df4f481fb25c6fca00f",
+    "bytes": 4388333
+  },
+  {
+    "archive": "03-yucatan.zip",
+    "sources": [
+      "yuc_constitucion",
+      "yuc_leyes",
+      "yuc_codigos",
+      "yuc_reglamentos",
+      "yuc_diario",
+      "yuc_registro",
+      "yuc_tsj",
+      "yuc_consejo"
+    ],
+    "sha256": "808bff7dcc2d7c0e9773c571cfa4629a565bee7be3be12b110557311f1388f8b",
+    "bytes": 883391
+  },
+  {
+    "archive": "04-merida.zip",
+    "sources": [
+      "merida_registro",
+      "merida_gaceta",
+      "merida_ojn"
+    ],
+    "sha256": "4a67cbb4f7d52cbd73b40c2e53598161333d78f549d53954e9488167eb1fa544",
+    "bytes": 271242
+  },
+  {
+    "archive": "05-new-federal.zip",
+    "sources": [
+      "cjf",
+      "tepjf",
+      "sre",
+      "platiica",
+      "agrarios",
+      "tfca",
+      "prodecon",
+      "banxico",
+      "cnbv",
+      "senado",
+      "gaceta_diputados"
+    ],
+    "sha256": "5794b0906f50870ed8a23346fc20a63a7295a79f4a7f89fbd16bc832ff95761f",
+    "bytes": 2722377
+  },
+  {
+    "archive": "06-new-local.zip",
+    "sources": [
+      "yuc_tja",
+      "yuc_teey",
+      "yuc_iepac",
+      "yuc_aafy",
+      "merida_tcamm",
+      "merida_cabildo"
+    ],
+    "sha256": "8e0695949832ad460317187f49d9db8c32d111df7d457227da48feb1f9cdaf0f",
+    "bytes": 1746122
+  },
+  {
+    "archive": "07-native-law-cache.zip",
+    "sources": [
+      "native current-catalogue fetch"
+    ],
+    "sha256": "8d292534e511589a10ccf3e01b9a648a9ca440fbc6e637479fb1447a26929991",
+    "bytes": 904399
+  }
+]

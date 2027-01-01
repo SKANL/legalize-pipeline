@@ -1,0 +1,610 @@
+[
+  {
+    "source": "diputados",
+    "discovered": 321,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "dof",
+    "discovered": 79,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "scjn",
+    "discovered": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "errors": [
+      {
+        "scope": "count",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+      },
+      {
+        "scope": "ids",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+      },
+      {
+        "scope": "count",
+        "error": "503 Server Error: Service Unavailable for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+      },
+      {
+        "scope": "ids",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+      }
+    ],
+    "coverage": "unverified",
+    "collections": [
+      {
+        "collection": "tesis",
+        "reported_total": null,
+        "discovered": 0,
+        "extracted": 0,
+        "errors": [
+          {
+            "scope": "count",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+          },
+          {
+            "scope": "ids",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+          }
+        ]
+      },
+      {
+        "collection": "engroses",
+        "reported_total": null,
+        "discovered": 0,
+        "extracted": 0,
+        "errors": [
+          {
+            "scope": "count",
+            "error": "503 Server Error: Service Unavailable for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+          },
+          {
+            "scope": "ids",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "scjn_buscador",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bj.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "ojn_federal",
+    "discovered": 437,
+    "attempted": 2,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "sat",
+    "discovered": 185,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "tfja",
+    "discovered": 58,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_constitucion",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_leyes",
+    "discovered": 1215,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_codigos",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_reglamentos",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_diario",
+    "discovered": 5,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_registro",
+    "discovered": 20,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_tsj",
+    "discovered": 1399,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_consejo",
+    "discovered": 5262,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "merida_registro",
+    "discovered": 5,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "merida_gaceta",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [
+      {
+        "scope": "official index",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "merida_ojn",
+    "discovered": 5,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 0,
+    "statuses": {
+      "downloaded_only": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "scjn_sentencias",
+    "discovered": 20,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "sjf_gaceta",
+    "discovered": 16,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "cjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "tepjf",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "sre",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 1
+    },
+    "errors": [
+      {
+        "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "platiica",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "agrarios",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 1
+    },
+    "errors": [
+      {
+        "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+        "error": "503 Server Error: Service Unavailable for url: https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "tfca",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "https://www.tfca.gob.mx/",
+        "error": "503 Server Error: Service Unavailable for url: https://www.tfca.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "prodecon",
+    "discovered": 2,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1,
+      "downloaded_only": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "banxico",
+    "discovered": 2,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [
+      {
+        "scope": "catalogue",
+        "error": "Page budget reached; 194 links not visited"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "cnbv",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+        "error": "503 Server Error: Service Unavailable for url: https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "senado",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "gaceta_diputados",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_tja",
+    "discovered": 8,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_teey",
+    "discovered": 20,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [
+      {
+        "scope": "catalogue",
+        "error": "Page budget reached; 18 links not visited"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_iepac",
+    "discovered": 17,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [
+      {
+        "scope": "catalogue",
+        "error": "Page budget reached; 1 links not visited"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "yuc_aafy",
+    "discovered": 306,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1,
+      "downloaded_only": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "merida_tcamm",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 0,
+    "statuses": {
+      "downloaded_only": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 2
+  },
+  {
+    "source": "merida_cabildo",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 0,
+    "statuses": {
+      "downloaded_only": 1
+    },
+    "errors": [
+      {
+        "scope": "https://merida.gob.mx/gobierno/cabildo/actas-sesiones/actas-sesiones.php",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 2
+  }
+]
