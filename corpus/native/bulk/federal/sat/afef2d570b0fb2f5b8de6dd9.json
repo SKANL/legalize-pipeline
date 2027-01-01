@@ -5,5 +5,5 @@
   "id": "afef2d570b0fb2f5b8de6dd9",
   "text_state": "unverified_snapshot",
   "status": "failed",
-  "error": "HTTPConnectionPool(host='10.85.0.9', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='10.85.0.9', port=80) at 0x7f802600f980>, 'Connection to 10.85.0.9 timed out. (connect timeout=12)'))"
+  "error": "HTTPConnectionPool(host='10.85.0.9', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='10.85.0.9', port=80) at 0x7ff8d581e390>, 'Connection to 10.85.0.9 timed out. (connect timeout=12)'))"
 }
