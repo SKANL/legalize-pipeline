@@ -14,13 +14,13 @@
     },
     {
       "source": "dof",
-      "recorded_urls": 363,
-      "downloaded": 361,
-      "extracted": 360,
+      "recorded_urls": 2593,
+      "downloaded": 2589,
+      "extracted": 2588,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
-      "catalogue_urls": 415,
-      "catalogue_not_extracted": 55,
+      "catalogue_urls": 2593,
+      "catalogue_not_extracted": 5,
       "coverage": "unverified"
     },
     {
@@ -135,12 +135,12 @@
     },
     {
       "source": "yuc_diario",
-      "recorded_urls": 8,
-      "downloaded": 8,
-      "extracted": 8,
+      "recorded_urls": 45,
+      "downloaded": 45,
+      "extracted": 45,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
-      "catalogue_urls": 8,
+      "catalogue_urls": 45,
       "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
@@ -192,11 +192,11 @@
       "source": "merida_gaceta",
       "recorded_urls": 1721,
       "downloaded": 893,
-      "extracted": 877,
+      "extracted": 884,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
-      "catalogue_urls": 1,
-      "catalogue_not_extracted": 0,
+      "catalogue_urls": 1721,
+      "catalogue_not_extracted": 837,
       "coverage": "unverified"
     },
     {
@@ -267,13 +267,13 @@
     },
     {
       "source": "platiica",
-      "recorded_urls": 1107,
-      "downloaded": 1097,
-      "extracted": 1076,
+      "recorded_urls": 1148,
+      "downloaded": 1137,
+      "extracted": 1116,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
       "catalogue_urls": 3959,
-      "catalogue_not_extracted": 2883,
+      "catalogue_not_extracted": 2843,
       "coverage": "unverified"
     },
     {
