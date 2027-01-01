@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/033-ener-2019.pdf",
+  "title": "NOM-033-ENER-2019 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47068",
+  "unit": "linked standard PDF",
+  "id": "5c4db3b73568323e1036845d",
+  "text_state": "unverified_snapshot",
+  "checksum": "85097651d0f80e1d138a208c65ab22c958d7dc1e1aecdbde17f7d239bcaf3cfc",
+  "bytes": 646959,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

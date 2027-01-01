@@ -1,0 +1,24 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-021-SSA2-1994_2024_ultima_revision.PDF",
+  "title": "NOM-021-SSA2-1994 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35652",
+  "unit": "linked standard PDF",
+  "id": "a3099a4e737bd3edfa4e7c8c",
+  "text_state": "unverified_snapshot",
+  "checksum": "8e3516888e3b40675734f4b9335532e1884987941d24a80cf0af51efe4d4387e",
+  "bytes": 10886584,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 28,
+  "ocr_unreadable_pages": [
+    2,
+    12,
+    26,
+    27,
+    28
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

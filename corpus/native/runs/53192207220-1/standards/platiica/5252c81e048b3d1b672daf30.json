@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/20-sct-2-2022.pdf",
+  "title": "NOM-020-SCT-2-2022 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47674",
+  "unit": "linked standard PDF",
+  "id": "5252c81e048b3d1b672daf30",
+  "text_state": "unverified_snapshot",
+  "checksum": "70b0dc3d1a6b875145e231a4bced6ccdd4b7427786721f46972cb129d42bf60d",
+  "bytes": 2050066,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    19
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-033-ENER-2019_2026_última revisión.pdf",
+  "title": "NOM-033-ENER-2019 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47068",
+  "unit": "linked standard PDF",
+  "id": "c50d1c825138e10803674362",
+  "text_state": "unverified_snapshot",
+  "checksum": "eab1023e5925949099da3af39e796289e88e98d4aabe01eb5ae5765c4bd63905",
+  "bytes": 4029232,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 18,
+  "ocr_unreadable_pages": [
+    2,
+    18
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

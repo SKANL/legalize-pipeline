@@ -1,0 +1,22 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-034-SSA3-2013_2024.pdf?_t=1772667072",
+  "title": "NOM-034-SSA3-2013 — Fecha de última revisión sistemática: 17 de diciembre de 2024 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35663",
+  "unit": "linked standard PDF",
+  "id": "5718cc3d7f3e713a22b942b0",
+  "text_state": "unverified_snapshot",
+  "checksum": "a6a892e8b6571a53256f59d9b489c59de53ac89fbb845f742eb90d7979f11175",
+  "bytes": 871655,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    14
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
