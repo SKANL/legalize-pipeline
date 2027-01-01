@@ -1,0 +1,35 @@
+name: Mexico Yucatan public judgments
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['scripts/mx_courts.py', '.github/workflows/mx-courts.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mexico-yucatan-judgments
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - name: Collect public judgments published in 2026
+        timeout-minutes: 150
+        run: python -m scripts.mx_courts --out corpus/multi-source/courts --start 2026-01-01 --end 2026-12-31
+      - name: Save documents and records
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add corpus/multi-source/courts
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store Yucatan public court documents and records'
+            git pull --rebase origin mx-all-sources
+            git push origin HEAD:mx-all-sources
+          fi
