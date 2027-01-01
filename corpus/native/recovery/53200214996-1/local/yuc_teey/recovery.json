@@ -1,0 +1,14 @@
+{
+  "source": "yuc_teey",
+  "catalogue_urls": 619,
+  "previously_extracted": 156,
+  "queued": 463,
+  "attempted": 37,
+  "statuses": {
+    "extracted": 16,
+    "partial": 21
+  },
+  "pending": 447,
+  "errors": [],
+  "coverage": "unverified"
+}

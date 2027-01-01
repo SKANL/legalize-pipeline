@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_2442014_Se_modifica_la_Ley_General_de_Hacienda_del_Estado_de_Yucatan.pdf",
+  "title": "Decreto 244/2014 Se modifica la Ley General de Hacienda del Estado de Yucatán",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "6a711b9cbd005be570c62d15",
+  "text_state": "unverified_snapshot",
+  "checksum": "60c8ffc269f0b069e25252167606ffaae815ef96a6ef87db5dfa073eeff04e82",
+  "bytes": 225782,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

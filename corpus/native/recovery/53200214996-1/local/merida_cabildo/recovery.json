@@ -1,0 +1,13 @@
+{
+  "source": "merida_cabildo",
+  "catalogue_urls": 2,
+  "previously_extracted": 0,
+  "queued": 2,
+  "attempted": 2,
+  "statuses": {
+    "extracted": 2
+  },
+  "pending": 0,
+  "errors": [],
+  "coverage": "unverified"
+}

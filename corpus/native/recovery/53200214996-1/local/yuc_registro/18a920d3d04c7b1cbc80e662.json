@@ -1,0 +1,18 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=sojpomt9",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "preserve_original": true,
+  "id": "18a920d3d04c7b1cbc80e662",
+  "text_state": "unverified_snapshot",
+  "document_url": "https://www.yucatan.gob.mx/docs/regulaciones/sojpomt9.pdf",
+  "checksum": "f250ccf09aa4ad625b9119afa98573932042fb73d986df650959cf4137539940",
+  "bytes": 618945,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

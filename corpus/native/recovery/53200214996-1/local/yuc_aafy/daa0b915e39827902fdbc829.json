@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/ACUERDO_AAFY_01_PUBLICADO_EN_EL_DOE_20130326.pdf",
+  "title": "Acuerdo AAFY 01/2013 Se emiten las reglas generales de operación de la AAFY para la aplicación del artículo tercero transitorio de Ley de Ingresos de la Federación para el Ejercicio Fiscal 2013",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "daa0b915e39827902fdbc829",
+  "text_state": "unverified_snapshot",
+  "checksum": "e16ced1e0c3cd0dd010aea593c93e3811c981f068a62e51de8b24dd653ba3395",
+  "bytes": 4859625,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 9,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

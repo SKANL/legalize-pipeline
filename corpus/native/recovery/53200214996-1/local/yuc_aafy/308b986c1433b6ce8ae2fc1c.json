@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Programa_Anual_Comunicacion_2026.pdf",
+  "title": "Programa Anual de Comunicación Social 2026",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "308b986c1433b6ce8ae2fc1c",
+  "text_state": "unverified_snapshot",
+  "checksum": "55a67b0788e87c28318b03d483d05fd72ca187f221f6f406c76d8c2675bd8b86",
+  "bytes": 830489,
+  "downloaded": true,
+  "pages": 1,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

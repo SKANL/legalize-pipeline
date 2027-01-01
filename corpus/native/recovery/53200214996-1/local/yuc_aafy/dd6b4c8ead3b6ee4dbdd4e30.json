@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Programa_Anual_de_Desarrollo_Archivistico_2025_AAFY.pdf",
+  "title": "Programa Anual de Desarrollo Archivístico 2025",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "dd6b4c8ead3b6ee4dbdd4e30",
+  "text_state": "unverified_snapshot",
+  "checksum": "a438ac10eeada3f5022463d809398919af097480fcb649670fd44c00db504704",
+  "bytes": 11467464,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

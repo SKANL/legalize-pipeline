@@ -1,0 +1,18 @@
+{
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/643d02b038ebca76683dc469594a7845_2023-08-25.pdf",
+  "title": "587 LEY DE HACIENDA DEL MUNICIPIO DE CHANKOM, YUCATÁN 2022-12-30 ABROGADA",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "dbc74f1a80589b5f8eba7859",
+  "text_state": "unverified_snapshot",
+  "checksum": "69b246d3911e46c9bf304d1fa638568b9b2df631fcdbc6372d33368495131fa7",
+  "bytes": 699193,
+  "downloaded": true,
+  "pages": 64,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

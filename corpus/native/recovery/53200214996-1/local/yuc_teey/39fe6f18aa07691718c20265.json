@@ -1,0 +1,22 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0012018-872ltmclr.pdf",
+  "title": "JDC JDC-001-2018 NELSON FELIPE CANUL LÓPEZ PRESIDENTE MUNICIPAL Y CABILDO DEL AYUNTAMIENTO DE TEKAX, YUCATÁN 15-05-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=10",
+  "preserve_original": true,
+  "id": "39fe6f18aa07691718c20265",
+  "text_state": "unverified_snapshot",
+  "checksum": "1e044412564f97b7117d1d4523262fe5dd7be1225f54232a711108546951f013",
+  "bytes": 1354099,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 28,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

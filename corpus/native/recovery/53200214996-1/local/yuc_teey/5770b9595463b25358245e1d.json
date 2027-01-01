@@ -1,0 +1,21 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0062021VE-6wfwfy62kk.pdf",
+  "title": "JDC JDC-006-2021 VE ALFREDO MORALES CANDIANI, HIRIAN ALONSO MOSHE BARRERA PÉREZ, JULIO JESÚS CEBALLOS ZAPATA Y MARIO LUIS RAMÍREZ BELTRÁN CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 23-03-2021 ACUMULADOS JDC-007-2021, JDC-008-2021 Y JDC-009-2021. VERSIÓN ESTENOGRÁFICA Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2021&results=10&search=&page=9",
+  "preserve_original": true,
+  "id": "5770b9595463b25358245e1d",
+  "text_state": "unverified_snapshot",
+  "checksum": "9f76d43969cf2b1777f51c9eb3f5d6c149376a6f2a08d95f9fb7c37e7d0fade2",
+  "bytes": 1538887,
+  "downloaded": true,
+  "pages": 46,
+  "empty_pages": 27,
+  "ocr_unreadable_pages": [
+    26,
+    46
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

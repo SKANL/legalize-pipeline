@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/CONVENIO_IMSS.pdf",
+  "title": "Covenio IMSS - AAFY",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "ccbf7b0957e8330a0f10f3fd",
+  "text_state": "unverified_snapshot",
+  "checksum": "ba9247199dc9cb978862dbc1357ce5e75f2e709392a8c2555857d24bfc4b8ce3",
+  "bytes": 1838643,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

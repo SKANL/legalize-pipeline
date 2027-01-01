@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_3252015_Modificacion_a_la_Ley_General_de_Hacienda_del_Estado_de_Yucatan.pdf",
+  "title": "Decreto 325/2015 Modificación a la Ley General de Hacienda del Estado de Yucatán",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "e6ff6be5ab2b8da8958eaeeb",
+  "text_state": "unverified_snapshot",
+  "checksum": "f2adba3cfa2b5ad55ceb6d6cd7bac8c5a64c6fdb94f9f5366a39e9ec917cca5b",
+  "bytes": 492880,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decretos_2572015_Se_modifica_el_Reglamento_de_la_AAFY.PDF",
+  "title": "Decretos 257/2015 Se modifica el Reglamento de la AAFY",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "1f146b47a56e4853c47b02b3",
+  "text_state": "unverified_snapshot",
+  "checksum": "45e72823482a73169764c8f034f9503f5ae142a8a3a04c5f6800bd36fe93160b",
+  "bytes": 2293810,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

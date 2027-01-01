@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Acuerdo_AAFY_042014_Disposiciones_administrativas_en_materia_fiscal_para_el_ejercicio_2014.pdf",
+  "title": "Acuerdo AAFY 04/2014 Disposiciones administrativas en materia fiscal para el ejercicio 2014",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "370450cbcb6fb93e3605ba1a",
+  "text_state": "unverified_snapshot",
+  "checksum": "b6bd27e6ab60418fd851d6406cd28dabe979d117e0186893176c8dca5e57cd27",
+  "bytes": 3785062,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

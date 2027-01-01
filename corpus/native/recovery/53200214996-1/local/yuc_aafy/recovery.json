@@ -1,0 +1,13 @@
+{
+  "source": "yuc_aafy",
+  "catalogue_urls": 306,
+  "previously_extracted": 239,
+  "queued": 67,
+  "attempted": 67,
+  "statuses": {
+    "extracted": 67
+  },
+  "pending": 0,
+  "errors": [],
+  "coverage": "unverified"
+}

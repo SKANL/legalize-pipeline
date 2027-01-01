@@ -1,0 +1,20 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0032021VE-9fkfmjhqe.pdf",
+  "title": "JDC JDC-003-2021 VE C. ADDA RUBIO G. CANTÓN PARTIDO POLÍTICO 09-03-2021 ACTO RECLAMADO: NO SER TOMADA EN CUENTA POR SU PARTIDO EN LAS ELECCIONES DE CANDIDATURAS. (VERSIÓN ESTENOGRÁFICA) Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2021&results=10&search=&page=10",
+  "preserve_original": true,
+  "id": "5400d5f1ec8e09cd4d79af3e",
+  "text_state": "unverified_snapshot",
+  "checksum": "c27e23ca039202f0eed9c0889b308e3ec7cb42e250efbcfb9fbefb629e95ba99",
+  "bytes": 928315,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 20,
+  "ocr_unreadable_pages": [
+    20
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

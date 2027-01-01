@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Acuerdo_AAFY_112014_Tarifas_y_tablas_actualizadas_para_calculo_de_Tenencia_y_vehiculos_2015.pdf",
+  "title": "Acuerdo AAFY 11/2014 Tarifas y tablas actualizadas para cálculo de Tenencia y vehículos 2015",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "dfebbc9e705088cc65ca9e65",
+  "text_state": "unverified_snapshot",
+  "checksum": "b75038d0a8e926517c957f7c8f10cbebcddbe34b121b6332434c69531cc7019c",
+  "bytes": 493889,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

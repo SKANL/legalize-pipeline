@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_573.pdf",
+  "title": "Decreto 573/2017 por el que se prorroga el plazo para concluir los trámites relacionados con la obtención de los estímulos fiscales establecidos en el Decreto 446/2016",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "803c1bde5635951b2227291e",
+  "text_state": "unverified_snapshot",
+  "checksum": "4d7b769cb61dfb452db7332dcc9ffaacfe707b73f39699c2610518dce45bfe4d",
+  "bytes": 745412,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

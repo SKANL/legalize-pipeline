@@ -1,0 +1,18 @@
+{
+  "url": "https://tcamm.gob.mx/es/wp-content/uploads/2022/12/Circular-Gaceta-Dias-Inhabiles-TCAMM.pdf",
+  "title": "Circular Gaceta DÃ­as Inhabiles TCAMM",
+  "kind": "pdf",
+  "catalogue_url": "https://tcamm.gob.mx/es/acuerdo-gaceta-no-2006-8-12-2022/",
+  "preserve_original": true,
+  "id": "5dfce12d5d99efbad06bbdfa",
+  "text_state": "unverified_snapshot",
+  "checksum": "b29b9908d80fb263d839b0d27690e6e2589caf14c0681d482b93461deec032af",
+  "bytes": 1052972,
+  "downloaded": true,
+  "pages": 1,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

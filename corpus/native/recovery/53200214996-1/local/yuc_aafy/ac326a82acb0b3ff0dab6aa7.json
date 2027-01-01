@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_5622017_por_el_que_se_modifican_la_Ley_General_de_Hacienda_del_Estado_de_Yucatan_y_la_Ley_de_Salud_del_Estado_de_Yucatan.pdf",
+  "title": "Decreto 562/2017 por el que se modifican la Ley General de Hacienda del Estado de Yucatán y la Ley de Salud del Estado de Yucatán",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "ac326a82acb0b3ff0dab6aa7",
+  "text_state": "unverified_snapshot",
+  "checksum": "cfd0a93e53fdce94f142682283b2610d1c03e73364c886e92995664e9de76bfe",
+  "bytes": 752821,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

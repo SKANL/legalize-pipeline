@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Acuerdo_AAFY_212017_por_el_que_se_establecen_disposiciones_administrativas_en_materia_fiscal_para_el_ejercicio_2017.pdf",
+  "title": "Acuerdo AAFY 21/2017 por el que se establecen disposiciones administrativas en materia fiscal para el ejercicio 2017",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "08bb40b53cf80e3a7cbb130f",
+  "text_state": "unverified_snapshot",
+  "checksum": "cd0b6cdbf76b8dc1f2dc3e14f849c5c2457a1e6320b77df4b37a66a3fb15909f",
+  "bytes": 3210276,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_236_Prorroga.pdf",
+  "title": "Decreto 239/2014 Se modifica el Decreto 228/2014",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "661af92511f6d89b13c45830",
+  "text_state": "unverified_snapshot",
+  "checksum": "896784819abece70a73c670c33b303f58f699ff12f196e83067c7c8edd69f289",
+  "bytes": 301630,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

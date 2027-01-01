@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Decreto_5632017_por_el_que_se_emite_la_Ley_de_Ingresos_del_Estado_de_Yucatan_para_el_Ejercicio_Fiscal_2018.pdf",
+  "title": "Decreto 563/2017 por el que se emite la Ley de Ingresos del Estado de Yucatán para el Ejercicio Fiscal 2018",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "1947c37cf9f8da2e2c7c345c",
+  "text_state": "unverified_snapshot",
+  "checksum": "8b0a68dc522b8240a796f8cf32443d60f06cca5424710f693531a8e31cde26e2",
+  "bytes": 751955,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

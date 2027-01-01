@@ -1,0 +1,18 @@
+{
+  "url": "https://www.merida.gob.mx/gobierno/cabildo/ordendeldia/2026/septiembre/03sep26.pdf",
+  "title": "Convocatoria de Cabildo 3 septiembre 2026",
+  "kind": "pdf",
+  "catalogue_url": "https://merida.gob.mx/gobierno/cabildo/actas-sesiones/actas-sesiones.php",
+  "preserve_original": true,
+  "id": "1ba5e6ae9b9d48938abdee5a",
+  "text_state": "unverified_snapshot",
+  "checksum": "e325dbc5e7bc083fa008622d1d7c5dc4d70de663aa2f18e54d08aac11e8e03bf",
+  "bytes": 50173,
+  "downloaded": true,
+  "pages": 1,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

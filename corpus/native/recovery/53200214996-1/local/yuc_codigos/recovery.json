@@ -1,0 +1,13 @@
+{
+  "source": "yuc_codigos",
+  "catalogue_urls": 9,
+  "previously_extracted": 7,
+  "queued": 2,
+  "attempted": 2,
+  "statuses": {
+    "partial": 2
+  },
+  "pending": 2,
+  "errors": [],
+  "coverage": "unverified"
+}

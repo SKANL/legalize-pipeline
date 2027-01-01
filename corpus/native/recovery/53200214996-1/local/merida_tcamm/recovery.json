@@ -1,0 +1,13 @@
+{
+  "source": "merida_tcamm",
+  "catalogue_urls": 1,
+  "previously_extracted": 0,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "pending": 0,
+  "errors": [],
+  "coverage": "unverified"
+}

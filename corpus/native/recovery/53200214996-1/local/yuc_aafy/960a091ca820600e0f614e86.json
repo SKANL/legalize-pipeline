@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Acuerdo_AAFY_242018_por_el_que_se_establecen_disposiciones_administrativas_en_materia_fiscal_para_el_ejercicio_fiscal_2018..pdf",
+  "title": "Acuerdo AAFY 24/2018 por el que se establecen disposiciones administrativas en materia fiscal para el ejercicio fiscal 2018.",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "960a091ca820600e0f614e86",
+  "text_state": "unverified_snapshot",
+  "checksum": "95674c270360eb4c194b3cbca0712995af2dd54ec42406fa27dbdbce988cd172",
+  "bytes": 3688728,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

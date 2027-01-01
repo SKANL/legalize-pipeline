@@ -1,0 +1,182 @@
+[
+  {
+    "source": "yuc_constitucion",
+    "catalogue_urls": 1,
+    "previously_extracted": 1,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_leyes",
+    "catalogue_urls": 1215,
+    "previously_extracted": 1207,
+    "queued": 8,
+    "attempted": 8,
+    "statuses": {
+      "partial": 5,
+      "extracted": 2,
+      "failed": 1
+    },
+    "pending": 6,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_codigos",
+    "catalogue_urls": 9,
+    "previously_extracted": 7,
+    "queued": 2,
+    "attempted": 2,
+    "statuses": {
+      "partial": 2
+    },
+    "pending": 2,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_reglamentos",
+    "catalogue_urls": 4,
+    "previously_extracted": 4,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_registro",
+    "catalogue_urls": 1067,
+    "previously_extracted": 970,
+    "queued": 97,
+    "attempted": 55,
+    "statuses": {
+      "extracted": 30,
+      "partial": 25
+    },
+    "pending": 67,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_registro",
+    "catalogue_urls": 5,
+    "previously_extracted": 5,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_gaceta",
+    "catalogue_urls": 1721,
+    "previously_extracted": 877,
+    "queued": 844,
+    "attempted": 212,
+    "statuses": {
+      "failed": 205,
+      "partial": 5,
+      "extracted": 2
+    },
+    "pending": 842,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_ojn",
+    "catalogue_urls": 5,
+    "previously_extracted": 5,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_tja",
+    "catalogue_urls": 8,
+    "previously_extracted": 8,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_teey",
+    "catalogue_urls": 619,
+    "previously_extracted": 156,
+    "queued": 463,
+    "attempted": 37,
+    "statuses": {
+      "extracted": 16,
+      "partial": 21
+    },
+    "pending": 447,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_iepac",
+    "catalogue_urls": 29,
+    "previously_extracted": 16,
+    "queued": 13,
+    "attempted": 13,
+    "statuses": {
+      "extracted": 7,
+      "partial": 4,
+      "failed": 2
+    },
+    "pending": 6,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_aafy",
+    "catalogue_urls": 306,
+    "previously_extracted": 239,
+    "queued": 67,
+    "attempted": 67,
+    "statuses": {
+      "extracted": 67
+    },
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_tcamm",
+    "catalogue_urls": 1,
+    "previously_extracted": 0,
+    "queued": 1,
+    "attempted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_cabildo",
+    "catalogue_urls": 2,
+    "previously_extracted": 0,
+    "queued": 2,
+    "attempted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

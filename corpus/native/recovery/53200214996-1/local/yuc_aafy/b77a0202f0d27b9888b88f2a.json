@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Acuerdo_AAFY_12._Por_el_que_se_establecen_disposiciones_administrativas_en_materia_fiscal_para_el_ejercicio_2015.pdf",
+  "title": "Acuerdo AAFY 12/2014 Disposiciones administrativas en materia fiscal para el ejercicio 2015",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "b77a0202f0d27b9888b88f2a",
+  "text_state": "unverified_snapshot",
+  "checksum": "ed6fbbb6e6b02a3c716c80f29bc71f87d1a733dd651aff763bd18420ab02661b",
+  "bytes": 1539685,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

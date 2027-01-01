@@ -1,0 +1,33 @@
+{
+  "url": "https://merida.gob.mx/municipio/portal/gobierno/gaceta/doc/2201-2300/gaceta_2224.pdf",
+  "title": "Gaceta Municipal 2224",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "46d842a0d834ecbf952c8d13",
+  "text_state": "unverified_snapshot",
+  "checksum": "70d933e61a8f7c843e8c968fb0ba6ca918903d5926bb13e76eddcc9a836cfd49",
+  "bytes": 7642666,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 40,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

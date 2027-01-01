@@ -1,0 +1,18 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Codigo_de_Conducta_AAFY_R03_21_Sep._23.pdf",
+  "title": "Código de Conducta de la Agencia de Administración Fiscal de Yucatán",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "preserve_original": true,
+  "id": "39469d629b68a5fc942edcdb",
+  "text_state": "unverified_snapshot",
+  "checksum": "965e4859fded2d7008698d98de157f1969ac8070f60ed9fa19bd2df3fce8cc08",
+  "bytes": 3124604,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 11,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

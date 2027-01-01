@@ -1,0 +1,18 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=qapuiau1",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "preserve_original": true,
+  "id": "8fa04eb5b6aa14111507c0ce",
+  "text_state": "unverified_snapshot",
+  "document_url": "https://www.yucatan.gob.mx/docs/regulaciones/qapuiau1.pdf",
+  "checksum": "e0363c68ab06f25281b53a6f943effc13e1586620d52a2d1c895e7b47e55aac8",
+  "bytes": 786403,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
