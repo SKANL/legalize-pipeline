@@ -1,11 +1,15 @@
 {
-  "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. No historical completeness claim.",
+  "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. Official alternatives are counted separately. Catalogue URLs are not an authoritative universe. No historical completeness claim.",
   "sources": [
     {
       "source": "diputados",
       "recorded_urls": 321,
       "downloaded": 321,
       "extracted": 321,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 321,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -13,6 +17,10 @@
       "recorded_urls": 325,
       "downloaded": 324,
       "extracted": 323,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 325,
+      "catalogue_not_extracted": 2,
       "coverage": "unverified"
     },
     {
@@ -20,6 +28,10 @@
       "recorded_urls": 0,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -27,6 +39,10 @@
       "recorded_urls": 0,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -34,6 +50,10 @@
       "recorded_urls": 0,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -41,6 +61,10 @@
       "recorded_urls": 480,
       "downloaded": 436,
       "extracted": 436,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 480,
+      "catalogue_not_extracted": 44,
       "coverage": "unverified"
     },
     {
@@ -48,6 +72,10 @@
       "recorded_urls": 508,
       "downloaded": 507,
       "extracted": 507,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 508,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -55,6 +83,10 @@
       "recorded_urls": 58,
       "downloaded": 58,
       "extracted": 58,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 58,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -62,6 +94,10 @@
       "recorded_urls": 1,
       "downloaded": 1,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -69,13 +105,21 @@
       "recorded_urls": 1215,
       "downloaded": 1214,
       "extracted": 1214,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1215,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
       "source": "yuc_codigos",
       "recorded_urls": 9,
       "downloaded": 9,
-      "extracted": 7,
+      "extracted": 9,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 9,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -83,6 +127,10 @@
       "recorded_urls": 4,
       "downloaded": 4,
       "extracted": 4,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 4,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -90,6 +138,10 @@
       "recorded_urls": 6,
       "downloaded": 6,
       "extracted": 6,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 6,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -97,20 +149,32 @@
       "recorded_urls": 1067,
       "downloaded": 1067,
       "extracted": 1067,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1067,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
       "source": "yuc_tsj",
-      "recorded_urls": 4,
-      "downloaded": 4,
-      "extracted": 4,
+      "recorded_urls": 1399,
+      "downloaded": 1379,
+      "extracted": 1379,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1399,
+      "catalogue_not_extracted": 20,
       "coverage": "unverified"
     },
     {
       "source": "yuc_consejo",
-      "recorded_urls": 2275,
-      "downloaded": 2273,
-      "extracted": 2273,
+      "recorded_urls": 3998,
+      "downloaded": 3996,
+      "extracted": 3996,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 5262,
+      "catalogue_not_extracted": 1266,
       "coverage": "unverified"
     },
     {
@@ -118,6 +182,10 @@
       "recorded_urls": 5,
       "downloaded": 5,
       "extracted": 5,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 5,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -125,6 +193,10 @@
       "recorded_urls": 1721,
       "downloaded": 893,
       "extracted": 877,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -132,6 +204,10 @@
       "recorded_urls": 5,
       "downloaded": 5,
       "extracted": 5,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 5,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -139,6 +215,10 @@
       "recorded_urls": 20,
       "downloaded": 20,
       "extracted": 20,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 20,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -146,6 +226,10 @@
       "recorded_urls": 16,
       "downloaded": 16,
       "extracted": 16,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 16,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -153,6 +237,10 @@
       "recorded_urls": 1,
       "downloaded": 1,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -160,6 +248,10 @@
       "recorded_urls": 1,
       "downloaded": 1,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -167,6 +259,10 @@
       "recorded_urls": 1,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -174,6 +270,10 @@
       "recorded_urls": 31,
       "downloaded": 31,
       "extracted": 31,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -181,13 +281,21 @@
       "recorded_urls": 1,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
       "source": "tfca",
-      "recorded_urls": 0,
+      "recorded_urls": 1,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -195,6 +303,10 @@
       "recorded_urls": 2,
       "downloaded": 2,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 2,
+      "catalogue_not_extracted": 1,
       "coverage": "unverified"
     },
     {
@@ -202,6 +314,10 @@
       "recorded_urls": 665,
       "downloaded": 665,
       "extracted": 665,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 665,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -209,6 +325,10 @@
       "recorded_urls": 0,
       "downloaded": 0,
       "extracted": 0,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -216,13 +336,21 @@
       "recorded_urls": 1,
       "downloaded": 1,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 0,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
       "source": "gaceta_diputados",
-      "recorded_urls": 1,
-      "downloaded": 1,
-      "extracted": 1,
+      "recorded_urls": 21,
+      "downloaded": 21,
+      "extracted": 21,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 21,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -230,6 +358,10 @@
       "recorded_urls": 8,
       "downloaded": 8,
       "extracted": 8,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 8,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -237,6 +369,10 @@
       "recorded_urls": 619,
       "downloaded": 619,
       "extracted": 619,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 619,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -244,6 +380,10 @@
       "recorded_urls": 29,
       "downloaded": 27,
       "extracted": 27,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 29,
+      "catalogue_not_extracted": 2,
       "coverage": "unverified"
     },
     {
@@ -251,6 +391,10 @@
       "recorded_urls": 306,
       "downloaded": 306,
       "extracted": 306,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 306,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -258,6 +402,10 @@
       "recorded_urls": 1,
       "downloaded": 1,
       "extracted": 1,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 1,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     },
     {
@@ -265,6 +413,10 @@
       "recorded_urls": 2,
       "downloaded": 2,
       "extracted": 2,
+      "alternative_extracted": 0,
+      "alternative_recorded_urls": 0,
+      "catalogue_urls": 2,
+      "catalogue_not_extracted": 0,
       "coverage": "unverified"
     }
   ],
