@@ -1,0 +1,198 @@
+{
+  "note": "Official alternatives, not primary catalogue completeness. Raw files larger than 2 MB excluded from these probe archives; original URL and metadata retained.",
+  "sources": {
+    "agrarios": {
+      "extracted_markdown": 1,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 1,
+        "attempted": 1,
+        "extracted": 1,
+        "pending": 0,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "agrarios-1.zip",
+          "bytes": 4903,
+          "sha256": "4c937c72f152086fa39a4893434bf6fd5f76239a03dee8e5eeecd5577a254137"
+        }
+      ]
+    },
+    "cnbv": {
+      "extracted_markdown": 1,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 1,
+        "attempted": 1,
+        "extracted": 1,
+        "pending": 0,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "cnbv-1.zip",
+          "bytes": 4086,
+          "sha256": "0ce8070561805e5715faec0829df06a0a23c43d5643e03da0ccdf24a5bb596d0"
+        }
+      ]
+    },
+    "scjn": {
+      "extracted_markdown": 2,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 2,
+        "attempted": 2,
+        "extracted": 2,
+        "pending": 0,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "scjn-1.zip",
+          "bytes": 46763,
+          "sha256": "221c2c3af6471f707a0dfd2c20a3e5107d86ae3605aad5a7cfca566ff547b40a"
+        }
+      ]
+    },
+    "scjn_buscador": {
+      "extracted_markdown": 3,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 20,
+        "attempted": 3,
+        "extracted": 3,
+        "pending": 17,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "scjn_buscador-1.zip",
+          "bytes": 607253,
+          "sha256": "719271f68bec0a7b4feef4d6da1061e075582db05c0c29a12c7b290631e9c1ae"
+        }
+      ]
+    },
+    "sjf": {
+      "extracted_markdown": 3,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 16,
+        "attempted": 3,
+        "extracted": 3,
+        "pending": 13,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "sjf-1.zip",
+          "bytes": 1800284,
+          "sha256": "858df004d2374e1d940c9e12d69cf2f91dc557c4acda49ddcadd6ec90a52138a"
+        },
+        {
+          "file": "sjf-2.zip",
+          "bytes": 2554738,
+          "sha256": "30ca4aed5dca26cf5f92f1f9e71aa2d113554c71f41f72724c97dd0a96863fbc"
+        },
+        {
+          "file": "sjf-3.zip",
+          "bytes": 2861517,
+          "sha256": "4273d8358248db522389e2dabcfd0d1f8fa86ea85e0e2d8bf999f0972d5ac790"
+        }
+      ]
+    },
+    "sre": {
+      "extracted_markdown": 11,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 17,
+        "attempted": 17,
+        "extracted": 11,
+        "pending": 0,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "sre-1.zip",
+          "bytes": 4595,
+          "sha256": "87d64de755c06b99a1075403eb269bb434613f96ed47fabd7b70dd4b8f291fd5"
+        },
+        {
+          "file": "sre-2.zip",
+          "bytes": 703598,
+          "sha256": "7787a209c9056bd74dd155c75189783936f6cd3e3764a3e946de30f275003751"
+        },
+        {
+          "file": "sre-3.zip",
+          "bytes": 3356,
+          "sha256": "fa45db50d745f550c0f74df4c9cfcc20c41235bc9c9e335f6b7d3c3679bf94e3"
+        },
+        {
+          "file": "sre-4.zip",
+          "bytes": 4168,
+          "sha256": "57018073334a9a75a74dc41f79261b2bd2392aa56aeaeba00771887670ba09e4"
+        },
+        {
+          "file": "sre-5.zip",
+          "bytes": 26726,
+          "sha256": "a445654f119026659644c609cebcec568652db3bf5dd382a42f2e092213ed374"
+        },
+        {
+          "file": "sre-6.zip",
+          "bytes": 7885,
+          "sha256": "893181d3fa00ed29a61c1029a2ddae653157f66bc4972582e54aed754209b99f"
+        },
+        {
+          "file": "sre-7.zip",
+          "bytes": 3226,
+          "sha256": "46ac8c801182c3b9dcb1616212978133e9c11162dfb95e75173ce2512b8ca223"
+        },
+        {
+          "file": "sre-8.zip",
+          "bytes": 805596,
+          "sha256": "8709d6ce17f82c75636bb7fd22bd2c70c90ac08ba46b95822f0e3c32df802a61"
+        },
+        {
+          "file": "sre-9.zip",
+          "bytes": 4468,
+          "sha256": "4414b49067f35febbe07f9915df3fe828354a5cd83565a259a8f0119d70f8be9"
+        },
+        {
+          "file": "sre-10.zip",
+          "bytes": 4269,
+          "sha256": "d76a7adafc9df20f9dcbfafd7d50d530b1adbb5845edbf68ca6e59cd982d3f10"
+        },
+        {
+          "file": "sre-11.zip",
+          "bytes": 8945,
+          "sha256": "43f13d72d70e059acb84b01c398e1067bb4ebe3e00779163ce495196e7ae7725"
+        }
+      ]
+    },
+    "tfca": {
+      "extracted_markdown": 1,
+      "summary": {
+        "channel": "official_alternative",
+        "discovered": 1,
+        "attempted": 1,
+        "extracted": 1,
+        "pending": 0,
+        "errors": [],
+        "coverage": "unverified"
+      },
+      "archives": [
+        {
+          "file": "tfca-1.zip",
+          "bytes": 35914,
+          "sha256": "f990a24fa437a30485343f348e1b9b48a50e8bb6c1ea97dbb6a8feefd831d75e"
+        }
+      ]
+    }
+  }
+}
