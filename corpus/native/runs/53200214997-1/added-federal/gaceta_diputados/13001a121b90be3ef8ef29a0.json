@@ -1,0 +1,15 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/65/2024/abr/20240408-A.pdf",
+  "title": "Gaceta Parlamentaria 8 abril 2024",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/gp_hoy.html",
+  "unit": "gazette issue",
+  "id": "13001a121b90be3ef8ef29a0",
+  "text_state": "unverified_snapshot",
+  "checksum": "642d2c0552376529e34371abee095e3b88b8c32af26619425fee7341944473c1",
+  "bytes": 589783,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 1,
+  "status": "extracted"
+}

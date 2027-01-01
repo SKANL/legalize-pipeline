@@ -1,0 +1,18 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/reglas-conjuntas-informacion-sobre-carteras-de-val/{446E3283-C087-1656-6AD1-0EB61B51F158}.pdf",
+  "title": "Reglas conjuntas Banco de México-CNBV (10-211)",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/reglas-conjuntas-informacion-sobre-carteras-de-val/informacion-carteras-operacio.html",
+  "id": "124848bc1aa450113c77dcc5",
+  "text_state": "unverified_snapshot",
+  "checksum": "1cd80fa88b6b0276c602004a888c44cea22e7e90c1fce4d3e5671871e20ef76f",
+  "bytes": 1123751,
+  "downloaded": true,
+  "pages": 62,
+  "empty_pages": 62,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    62
+  ],
+  "status": "extracted"
+}

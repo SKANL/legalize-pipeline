@@ -1,0 +1,14 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2024/sep/20240920-B.pdf",
+  "title": "Anexo B",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2024/sep/gp66_age1primero.html",
+  "id": "66ad48a29e936f6ecead6f04",
+  "text_state": "unverified_snapshot",
+  "checksum": "7e97185463fba00da49b406e5e5e7a873f2ded0848b71ccc65819125fa99afd1",
+  "bytes": 3866294,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 16,
+  "status": "extracted"
+}
