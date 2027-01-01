@@ -1,0 +1,98 @@
+name: Mexico durable recovery and historical backfill
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['.github/workflows/mx-recovery.yml']
+  workflow_dispatch:
+    inputs:
+      history_end:
+        description: Historical window end (YYYY-MM-DD)
+        default: '2025-12-31'
+      history_days:
+        description: Historical window size
+        default: '31'
+  schedule:
+    - cron: '15 7 * * *'
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [courts, federal, other, daily]
+    concurrency:
+      group: mx-durable-${{ matrix.group }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mx-all-sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e . playwright
+      - run: sudo apt-get update && sudo apt-get install -y antiword tesseract-ocr tesseract-ocr-spa
+      - if: matrix.group == 'other'
+        run: python -m playwright install --with-deps chromium
+      - name: Reconcile persistent catalogue and recover pending documents
+        env:
+          GROUP: ${{ matrix.group }}
+          END: ${{ inputs.history_end || '2025-12-31' }}
+          DAYS: ${{ inputs.history_days || '31' }}
+        run: |
+          TARGET="corpus/native/recovery/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/$GROUP"
+          case "$GROUP" in
+            courts) SOURCES="--source yuc_consejo --source yuc_tsj"; EXTRA="" ;;
+            federal) SOURCES="--source ojn_federal --source sat --source dof --source diputados"; EXTRA="" ;;
+            other) SOURCES="--source scjn --source sjf --source scjn_buscador --source sre --source agrarios --source tfca --source cnbv --source prodecon --source senado --source cjf --source tepjf --source platiica"; EXTRA="--browser" ;;
+            daily) SOURCES="--source yuc_diario --source dof"; EXTRA="--history-end $END --history-days $DAYS" ;;
+          esac
+          python -m legalize.fetcher.mx.recovery --root corpus --out "$TARGET" --budget 4200 $SOURCES $EXTRA
+      - name: Publish immutable recovery artifacts
+        if: always()
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          TARGET="corpus/native/recovery/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/$GROUP"
+          if [ ! -d "$TARGET" ]; then exit 1; fi
+          python -m legalize.fetcher.mx.publish --root "$TARGET"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$TARGET"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Store durable Mexico recovery: $GROUP"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin mx-all-sources && git push origin HEAD:mx-all-sources && exit 0
+            sleep 15
+          done
+          exit 1
+  audit:
+    needs: recover
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mx-all-sources
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin mx-all-sources
+            git reset --hard FETCH_HEAD
+            python -m legalize.fetcher.mx.coverage --root corpus --out corpus/coverage.json
+            python -m legalize.fetcher.mx.inventory --root corpus --out corpus/inventory.json
+            git add corpus/coverage.json corpus/inventory.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Audit durable Mexico recovery'
+            git push origin HEAD:mx-all-sources && exit 0
+            sleep 15
+          done
+          exit 1

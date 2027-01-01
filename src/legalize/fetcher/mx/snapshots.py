@@ -385,6 +385,8 @@ def extract(row, directory):
         meta["checksum"] = hashlib.sha256(data).hexdigest()
         meta["bytes"] = len(data)
         if data.startswith(b"%PDF-"):
+            if row.get("preserve_original"):
+                (directory / (key + ".pdf")).write_bytes(data)
             meta["downloaded"] = True
             try:
                 text, pages, missing = pdf_text(data)
@@ -405,6 +407,8 @@ def extract(row, directory):
             else:
                 meta["page_coverage"] = "all_pages_have_text"
         elif row["kind"] == "dof":
+            if row.get("preserve_original"):
+                (directory / (key + ".raw.json")).write_bytes(data)
             note = r.json()["Nota"]
             data = note.get("cadenaContenido", "")
             if not data:

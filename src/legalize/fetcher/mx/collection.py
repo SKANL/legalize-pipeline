@@ -180,7 +180,7 @@ def collect_source(source, args):
             emit("discovery", e)
         catalog = target / "catalog.json"
         reused = 0
-        if (interrupted or errors) and catalog.exists():
+        if catalog.exists():
             for row in json.loads(catalog.read_text(encoding="utf-8")):
                 if row["url"] not in rows:
                     rows[row["url"]] = row
