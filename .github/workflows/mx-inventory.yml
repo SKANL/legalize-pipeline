@@ -29,7 +29,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4 5; do
-            git pull --rebase origin mx-all-sources
+            git fetch origin mx-all-sources
+            git reset --hard FETCH_HEAD
             python -m legalize.fetcher.mx.inventory --root corpus --out corpus/inventory.json
             git add corpus/inventory.json
             if git diff --cached --quiet; then exit 0; fi

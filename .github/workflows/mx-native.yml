@@ -15,6 +15,9 @@ permissions:
   contents: write
 jobs:
   collect:
+    concurrency:
+      group: mexico-native-${{ matrix.group }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
@@ -35,6 +38,8 @@ jobs:
             sources: '--source yuc_tja --source yuc_teey --source yuc_iepac --source yuc_aafy --source merida_tcamm --source merida_cabildo'
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: mx-all-sources
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -47,17 +52,26 @@ jobs:
           SOURCES: ${{ matrix.sources }}
           GROUP: ${{ matrix.group }}
         run: |
-          legalize mx-collect --out "corpus/native/bulk/$GROUP" --end "$END" --days "$DAYS" --years 2026 --years 2025 --years 2024 --registry-pages 54 --limit 0 --pages 0 --workers 4 --budget-seconds 6300 $SOURCES
+          TARGET="corpus/native/runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/$GROUP"
+          mkdir -p "$TARGET"
+          PREVIOUS="$(find corpus/native/runs -mindepth 2 -maxdepth 2 -type d -name "$GROUP" 2>/dev/null | grep -Fxv "$TARGET" | sort -V | tail -1 || true)"
+          if [ -n "$PREVIOUS" ]; then
+            cp -a "$PREVIOUS/." "$TARGET/"
+          elif [ -d "corpus/native/bulk/$GROUP" ]; then
+            cp -a "corpus/native/bulk/$GROUP/." "$TARGET/"
+          fi
+          legalize mx-collect --out "$TARGET" --end "$END" --days "$DAYS" --years 2026 --years 2025 --years 2024 --registry-pages 54 --limit 0 --pages 0 --workers 4 --budget-seconds 6300 --official-alternatives $SOURCES
       - name: Commit available snapshots and audit
         if: always()
         env:
           GROUP: ${{ matrix.group }}
         run: |
-          if [ ! -d "corpus/native/bulk/$GROUP" ]; then exit 1; fi
+          TARGET="corpus/native/runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/$GROUP"
+          if [ ! -d "$TARGET" ]; then exit 1; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python -m legalize.fetcher.mx.publish --root "corpus/native/bulk/$GROUP"
-          git add "corpus/native/bulk/$GROUP"
+          python -m legalize.fetcher.mx.publish --root "$TARGET"
+          git add "$TARGET"
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Store Mexico native source snapshots: $GROUP"
           for attempt in 1 2 3 4 5; do
@@ -84,7 +98,8 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4 5; do
-            git pull --rebase origin mx-all-sources
+            git fetch origin mx-all-sources
+            git reset --hard FETCH_HEAD
             python -m legalize.fetcher.mx.inventory --root corpus --out corpus/inventory.json
             git add corpus/inventory.json
             if git diff --cached --quiet; then exit 0; fi

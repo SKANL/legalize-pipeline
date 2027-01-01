@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -62,18 +63,32 @@ PDF_LOCK = Lock()
 
 
 def request(url, **kwargs):
-    time.sleep(0.5)
-    r = requests.request(
-        kwargs.pop("method", "GET"),
-        url,
-        timeout=(12, 45),
-        headers={"User-Agent": "Legalize-MX research/0.2", "Accept": "application/json, */*;q=0.8"},
-        **kwargs,
-    )
-    r.raise_for_status()
-    if is_access_challenge(r):
-        raise ValueError("Access challenge returned instead of source content")
-    return r
+    method = kwargs.pop("method", "GET")
+    for attempt in range(3):
+        time.sleep(0.5 if attempt == 0 else 2**attempt)
+        try:
+            r = requests.request(
+                method,
+                url,
+                timeout=(12, 45),
+                headers={
+                    "User-Agent": "Legalize-MX research/0.2",
+                    "Accept": "application/json, */*;q=0.8",
+                },
+                **kwargs,
+            )
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as exc:
+            if isinstance(exc, requests.exceptions.SSLError) or method != "GET" or attempt == 2:
+                raise
+            continue
+        # Retry only transient safe GETs. Never retry a denial or TLS failure.
+        if r.status_code in (502, 503, 504) and method == "GET" and attempt < 2:
+            continue
+        r.raise_for_status()
+        if is_access_challenge(r):
+            raise ValueError("Access challenge returned instead of source content")
+        return r
+    raise RuntimeError("Exhausted source request retries")
 
 
 def is_access_challenge(response):
@@ -289,7 +304,7 @@ def pdf_text(data):
     )
 
 
-def ocr_pdf(data):
+def ocr_pdf(data, page_indices=None, max_pages=25):
     """OCR only when Spanish language data is installed; preserve the original."""
     executable = shutil.which("tesseract")
     if not executable:
@@ -301,7 +316,9 @@ def ocr_pdf(data):
     with tempfile.TemporaryDirectory() as temp:
         path = Path(temp) / "page.png"
         with PDF_LOCK, pdfium.PdfDocument(data) as document:
-            for index in range(len(document)):
+            indices = list(range(len(document))) if page_indices is None else page_indices
+            failed.extend(index + 1 for index in indices[max_pages:])
+            for index in indices[:max_pages]:
                 page = document[index]
                 bitmap = page.render(scale=2.5)
                 bitmap.to_pil().save(path)
@@ -323,6 +340,27 @@ def ocr_pdf(data):
                 except (subprocess.SubprocessError, OSError):
                     failed.append(index + 1)
     return "\n\n".join(pages), failed
+
+
+def fill_missing_pages(data, text, total):
+    """Merge selective OCR with digital text, preserving original page order."""
+
+    def sections(value):
+        chunks = re.split(r"(?m)^## (PDF|OCR) page (\d+)\s*\n", value)
+        return {
+            int(chunks[i + 1]): (chunks[i], chunks[i + 2].strip()) for i in range(1, len(chunks), 3)
+        }
+
+    found = sections(text)
+    missing = [n for n in range(total) if n + 1 not in found]
+    scanned, _ = ocr_pdf(data, missing)
+    recovered = sections(scanned)
+    found.update(recovered)
+    result = "\n\n".join(
+        f"## {kind} page {n}\n\n{body}" for n, (kind, body) in sorted(found.items()) if body
+    )
+    unreadable = [n for n in range(1, total + 1) if n not in found or not found[n][1]]
+    return result, unreadable, bool(recovered)
 
 
 def write_json(path, obj):
@@ -357,11 +395,15 @@ def extract(row, directory):
             if missing:
                 # Retain the original if pages are missing, even when some text is present.
                 (directory / (key + ".pdf")).write_bytes(data)
-            if not text.strip():
-                text, failed = ocr_pdf(data)
-                if text:
-                    meta.update(extraction_method="ocr_spa", ocr_unreadable_pages=failed)
+            if missing:
+                text, unreadable, used_ocr = fill_missing_pages(data, text, pages)
+                meta["ocr_unreadable_pages"] = unreadable
+                if used_ocr:
+                    meta["extraction_method"] = "mixed_ocr_spa" if missing < pages else "ocr_spa"
                     text = "OCR transcription; manually verify against the original PDF.\n\n" + text
+                meta["page_coverage"] = "partial" if unreadable else "all_pages_have_text"
+            else:
+                meta["page_coverage"] = "all_pages_have_text"
         elif row["kind"] == "dof":
             note = r.json()["Nota"]
             data = note.get("cadenaContenido", "")

@@ -19,6 +19,8 @@ import click
 from legalize.fetcher.mx import (
     courts,
     expanded,
+    hybrid,
+    imports,
     platiica,
     publications,
     scjn_export,
@@ -69,6 +71,51 @@ def collect_one(row, target):
     elif suffix.endswith(".doc"):
         row = {**row, "kind": "word"}
     return publications.collect(row, target)
+
+
+def collect_alternatives(source, args, target):
+    """Keep alternative coverage separate from the primary catalogue."""
+    target = target / "alternatives"
+    target.mkdir(parents=True, exist_ok=True)
+    errors = []
+    rows = {}
+
+    def emit(scope, error):
+        errors.append({"scope": str(scope), "error": str(error)})
+
+    deadline = getattr(args, "deadline", None)
+
+    def expired():
+        return deadline is not None and time.monotonic() >= deadline
+
+    catalog = target / "catalog.json"
+    if catalog.exists():
+        rows.update({row["url"]: row for row in json.loads(catalog.read_text())})
+    if not expired():
+        for row in hybrid.discover(source, args, emit):
+            rows[row["url"]] = row
+            if expired():
+                break
+    snapshots.write_json(catalog, list(rows.values()))
+    results = []
+    for row in list(rows.values())[: args.limit or None]:
+        if expired():
+            break
+        try:
+            results.append(collect_one(row, target))
+        except Exception as exc:
+            emit(row["url"], exc)
+    summary = {
+        "channel": "official_alternative",
+        "discovered": len(rows),
+        "attempted": len(results),
+        "extracted": sum(r["status"] == "extracted" for r in results),
+        "pending": len(rows) - len(results),
+        "errors": errors,
+        "coverage": "unverified",
+    }
+    snapshots.write_json(target / "summary.json", summary)
+    return summary
 
 
 def collect_source(source, args):
@@ -174,6 +221,8 @@ def collect_source(source, args):
             if len(results) % 25 == 0:
                 snapshots.write_json(target / "summary.json", checkpoint())
         summary = checkpoint()
+    if getattr(args, "official_alternatives", False) and source in hybrid.ALTERNATE_SOURCES:
+        summary["alternatives"] = collect_alternatives(source, args, target)
     snapshots.write_json(target / "summary.json", summary)
     return summary
 
@@ -198,10 +247,27 @@ def run(args, sources):
 @click.option("--limit", type=click.IntRange(min=0), default=3, show_default=True)
 @click.option("--workers", type=click.IntRange(1, 8), default=4, show_default=True)
 @click.option("--budget-seconds", type=click.IntRange(min=0), default=0, show_default=True)
+@click.option("--official-alternatives/--primary-only", default=True, show_default=True)
+@click.option(
+    "--import-manifest", type=click.Path(exists=True, dir_okay=False, path_type=Path), default=None
+)
 def mx_collect(
-    out, sources, end, days, years, registry_pages, pages, limit, workers, budget_seconds
+    out,
+    sources,
+    end,
+    days,
+    years,
+    registry_pages,
+    pages,
+    limit,
+    workers,
+    budget_seconds,
+    official_alternatives,
+    import_manifest,
 ):
     """Collect legal source snapshots; zero limit means every discovered document."""
+    if import_manifest:
+        imports.ingest(import_manifest, out, SOURCE_IDS)
     end_date = date(end.year, end.month, end.day)
     args = SimpleNamespace(
         out=out,
@@ -212,6 +278,7 @@ def mx_collect(
         pages=pages,
         limit=limit,
         workers=workers,
+        official_alternatives=official_alternatives,
         deadline=time.monotonic() + budget_seconds if budget_seconds else None,
     )
     for summary in run(args, sources or SOURCE_IDS):

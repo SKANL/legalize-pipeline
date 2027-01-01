@@ -22,12 +22,23 @@ def source_for(path):
 
 def inventory(root):
     records = defaultdict(dict)
+    alternatives = defaultdict(dict)
+    catalogues = defaultdict(set)
     errors = []
 
     def add(path, value, has_text, legacy=False):
+        source = source_for(path)
+        if isinstance(value, list) and path.name == "catalog.json" and source:
+            for row in value:
+                if (
+                    isinstance(row, dict)
+                    and row.get("url")
+                    and row.get("channel") != "official_alternative"
+                ):
+                    catalogues[source].add(row["url"].split("#", 1)[0])
+            return
         if not isinstance(value, dict):
             return
-        source = source_for(path)
         if source is None and legacy:
             catalogue = value.get("catalog", "")
             if catalogue == "https://www.diputados.gob.mx/LeyesBiblio/index.htm":
@@ -56,7 +67,8 @@ def inventory(root):
             if value.get("downloaded") or (legacy and value.get("pdf_bytes"))
             else 0
         )
-        records[source][key] = max(rank, records[source].get(key, 0))
+        table = alternatives if value.get("channel") == "official_alternative" else records
+        table[source][key] = max(rank, table[source].get(key, 0))
 
     for path in root.rglob("*.json"):
         legacy = "full" in path.relative_to(root).parts
@@ -88,13 +100,19 @@ def inventory(root):
             errors.append(f"{path}: {exc}")
     return {
         "method": "Deduplicated by source and document URL; extracted requires persisted Markdown. "
-        "Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. No historical completeness claim.",
+        "Legacy records with explicit authoritative catalogue URLs are included; unattributable records are excluded. Official alternatives are counted separately. Catalogue URLs are not an authoritative universe. No historical completeness claim.",
         "sources": [
             {
                 "source": source,
                 "recorded_urls": len(records[source]),
                 "downloaded": sum(rank >= 1 for rank in records[source].values()),
                 "extracted": sum(rank == 2 for rank in records[source].values()),
+                "alternative_extracted": sum(rank == 2 for rank in alternatives[source].values()),
+                "alternative_recorded_urls": len(alternatives[source]),
+                "catalogue_urls": len(catalogues[source]),
+                "catalogue_not_extracted": len(
+                    catalogues[source] - {url for url, rank in records[source].items() if rank == 2}
+                ),
                 "coverage": "unverified",
             }
             for source in SOURCE_IDS
