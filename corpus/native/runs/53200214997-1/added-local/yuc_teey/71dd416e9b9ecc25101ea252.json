@@ -1,0 +1,20 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC032015-w6sx8gpj24.pdf",
+  "title": "JDC JDC-03-2015 JUAN JOSE MUÑOZ MORENO PARTIDO DEL TRABAJO 22-04-2015 CONVOCATORIA CON FECHA 18/11/2014 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=9",
+  "id": "71dd416e9b9ecc25101ea252",
+  "text_state": "unverified_snapshot",
+  "checksum": "bc6cf320addd4bfb6e81bd05403b822c349499bd2e69aaf3375100e8b3ab9665",
+  "bytes": 848469,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    4,
+    8,
+    18
+  ],
+  "status": "extracted"
+}

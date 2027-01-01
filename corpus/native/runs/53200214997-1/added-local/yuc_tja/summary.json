@@ -1,0 +1,16 @@
+{
+  "source": "yuc_tja",
+  "discovered": 8,
+  "attempted": 8,
+  "downloaded": 8,
+  "extracted": 8,
+  "statuses": {
+    "extracted": 8
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

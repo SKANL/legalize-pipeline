@@ -1,0 +1,27 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC122015-c5u9iwe9m.pdf",
+  "title": "JDC JDC-12-2014 DIEGO D ESTRADA AGUILAR CONSEJO GENERAL IEPAC 04-12-2014 ACUERDO&nbsp;146/2014 CON FECHA&nbsp;11/11/2014 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2014",
+  "id": "cfcac4683499ba536d0bd647",
+  "text_state": "unverified_snapshot",
+  "checksum": "84040973d6285463b381a735580a9f1576e46b9a26298dd0d15bddc71760a520",
+  "bytes": 939644,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    4,
+    8,
+    10,
+    12,
+    14,
+    20,
+    22,
+    24,
+    28,
+    30
+  ],
+  "status": "extracted"
+}

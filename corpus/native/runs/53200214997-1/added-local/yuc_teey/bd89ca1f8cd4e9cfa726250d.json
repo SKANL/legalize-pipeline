@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0072018-2a8ifrz2dt.pdf",
+  "title": "JDC JDC-007-2018 ÁNGEL ALFONSO MEX CANUL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 04-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=4",
+  "id": "bd89ca1f8cd4e9cfa726250d",
+  "text_state": "unverified_snapshot",
+  "checksum": "c91b1ec8c03f8bee2932503dbd295dc0ca8c8a91bcabe79d7e4d27792f88446e",
+  "bytes": 658323,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    14
+  ],
+  "status": "extracted"
+}

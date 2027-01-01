@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0192019-v6bhszdai8.pdf",
+  "title": "JDC JDC-019-2019 REINA AURORA DORANTES GAMBOA PRESIDENTE DEL PARTIDO POLÍTICO MORENA EN YUCATÁN Y/O DEL COMITÉ EJECUTIVO ESTATAL DE MORENA EN YUCATÁN 18-10-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019",
+  "id": "9cb0b16ea2c41009791165b8",
+  "text_state": "unverified_snapshot",
+  "checksum": "b146b8dbd701dff7d6566281d30bcd405846a01b464fb3ec40f80376866545f8",
+  "bytes": 304892,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "status": "extracted"
+}

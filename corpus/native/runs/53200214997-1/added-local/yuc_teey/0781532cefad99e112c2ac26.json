@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0472018-1nlybry39o.pdf",
+  "title": "RIN RIN-047-2018 MTRO. GASPAR DANIEL ALEMAÑY ORTIZ, REPRESENTANTE PROPIETARIO DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL ANTE EL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 02-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=5",
+  "id": "0781532cefad99e112c2ac26",
+  "text_state": "unverified_snapshot",
+  "checksum": "0564d430a244813b16acb40685da684d4a7ab6764192fb385d44bca399c1310d",
+  "bytes": 2893539,
+  "downloaded": true,
+  "pages": 72,
+  "empty_pages": 72,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    72
+  ],
+  "status": "extracted"
+}

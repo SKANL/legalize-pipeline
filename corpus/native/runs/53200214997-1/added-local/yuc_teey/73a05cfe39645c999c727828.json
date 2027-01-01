@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0532018-8p8msmycun.pdf",
+  "title": "PES PES-053-2018 GASPAR DANIEL ALEMAÑY ORTIZ, REPRESENTANTE PROPIETARIO DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL, ANTE EL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN PARTIDO ACCIÓN NACIONAL, PARTIDO MOVIMIENTO CIUDADANO. DIVERSOS CANDIDATOS POSTULADOS POR LOS PARTIDOS MENCIONADOS, O QUIEN RESULTE RESPONSABLE. 14-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=2",
+  "id": "73a05cfe39645c999c727828",
+  "text_state": "unverified_snapshot",
+  "checksum": "565471222dce6ad86f47367f58a2f23ae4a5b0feddb725f9e3be1bae9cc6bd45",
+  "bytes": 1203238,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RA2020151OPT-e8bmsop6m7.pdf",
+  "title": "RA RA-20-2015 PARTIDO ACCIÓN NACIONAL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 27-10-2016 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2016",
+  "id": "2c7f40867cb3c7a5204259a5",
+  "text_state": "unverified_snapshot",
+  "checksum": "da98e9dc391471fc8c6024c446eca1f4e172144d25b2ffb3317aeb7bdc9a51b2",
+  "bytes": 2520445,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}
