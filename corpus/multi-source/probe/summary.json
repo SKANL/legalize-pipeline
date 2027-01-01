@@ -51,7 +51,7 @@
     "errors": [
       {
         "scope": "discovery",
-        "error": "Access challenge returned instead of source content"
+        "error": "403 Client Error: Forbidden for url: https://sjf2.scjn.gob.mx/"
       }
     ],
     "coverage": "unverified",
@@ -238,7 +238,7 @@
     "errors": [
       {
         "scope": "discovery",
-        "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /regulaciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7f6d006757f0>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
+        "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /regulaciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7f8d79a92180>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
       }
     ],
     "coverage": "unverified",
@@ -267,7 +267,7 @@
     "errors": [
       {
         "scope": "discovery",
-        "error": "HTTPSConnectionPool(host='compilacion.ordenjuridico.gob.mx', port=443): Max retries exceeded with url: /combomun.php?idEdo=31 (Caused by ConnectTimeoutError(<HTTPSConnection(host='compilacion.ordenjuridico.gob.mx', port=443) at 0x7f6cfeb7b3e0>, 'Connection to compilacion.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
+        "error": "HTTPSConnectionPool(host='compilacion.ordenjuridico.gob.mx', port=443): Max retries exceeded with url: /combomun.php?idEdo=31 (Caused by ConnectTimeoutError(<HTTPSConnection(host='compilacion.ordenjuridico.gob.mx', port=443) at 0x7f8d79a93890>, 'Connection to compilacion.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
       }
     ],
     "coverage": "unverified",
