@@ -13,7 +13,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "tepjf",
@@ -35,7 +38,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "sre",
@@ -53,7 +59,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "platiica",
@@ -69,7 +78,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "agrarios",
@@ -87,7 +99,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "tfca",
@@ -103,7 +118,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "prodecon",
@@ -121,7 +139,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "banxico",
@@ -134,7 +155,10 @@
     },
     "errors": [],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "cnbv",
@@ -150,7 +174,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "senado",
@@ -166,7 +193,10 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   },
   {
     "source": "gaceta_diputados",
@@ -182,6 +212,9 @@
       }
     ],
     "coverage": "unverified",
-    "limit": 0
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
   }
 ]
