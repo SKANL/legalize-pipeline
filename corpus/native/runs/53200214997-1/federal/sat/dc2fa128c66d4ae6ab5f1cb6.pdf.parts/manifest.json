@@ -1,0 +1,32 @@
+{
+  "file": "dc2fa128c66d4ae6ab5f1cb6.pdf",
+  "bytes": 170794211,
+  "sha256": "c4adbd79c2ee74665163f8a63a448a74470728c965150f455b1f2f45dfc3d320",
+  "parts": [
+    {
+      "name": "000001.part",
+      "bytes": 41943040,
+      "sha256": "691c3e66c2346d290aae51d9b10660f5fed6196c9c56948258363298902e15e5"
+    },
+    {
+      "name": "000002.part",
+      "bytes": 41943040,
+      "sha256": "1dc66523569cc7c70596a444b599067fac603683ccda939e7296b6b62549f75c"
+    },
+    {
+      "name": "000003.part",
+      "bytes": 41943040,
+      "sha256": "566d0b57e5bcf727446d52ad5934c7dc5252a8e8df65d588cfa914ddaf121457"
+    },
+    {
+      "name": "000004.part",
+      "bytes": 41943040,
+      "sha256": "382505954f8fef9c547c7ff0ef0725b5cdeb85083d6b032313af707ad35ad4d9"
+    },
+    {
+      "name": "000005.part",
+      "bytes": 3022051,
+      "sha256": "d98d886b1596c27146a5de0c90f7e93f4b71c538aa25ed31fde85b0f8c83f49d"
+    }
+  ]
+}

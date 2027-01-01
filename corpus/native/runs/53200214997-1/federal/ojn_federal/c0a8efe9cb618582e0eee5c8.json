@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo20.pdf",
+  "title": "Ley del Banco de México",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo20.doc",
+  "id": "c0a8efe9cb618582e0eee5c8",
+  "text_state": "unverified_snapshot",
+  "checksum": "d96cdb28ecd00ef66144a83c45deea1fd2791b722b4e89b2bdfa3b84eb23fabe",
+  "bytes": 356430,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 0,
+  "status": "extracted"
+}

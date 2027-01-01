@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo90880.pdf",
+  "title": "Ley Federal de Derechos",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo90880.doc",
+  "id": "ba7a7df76b24bd3213f7f05b",
+  "text_state": "unverified_snapshot",
+  "checksum": "a82ba1e92f2f80de882c35609321c610c63a1f91d74d476fe026ca114483878f",
+  "bytes": 4238148,
+  "downloaded": true,
+  "pages": 559,
+  "empty_pages": 0,
+  "status": "extracted"
+}

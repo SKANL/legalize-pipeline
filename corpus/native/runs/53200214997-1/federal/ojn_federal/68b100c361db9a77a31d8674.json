@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo11037.pdf",
+  "title": "Ley General de Salud",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo11037.doc",
+  "id": "68b100c361db9a77a31d8674",
+  "text_state": "unverified_snapshot",
+  "checksum": "22953b742234d87a6764ef2451604e9edf384dfc04f7426e171e47156fa7ce48",
+  "bytes": 2030709,
+  "downloaded": true,
+  "pages": 356,
+  "empty_pages": 0,
+  "status": "extracted"
+}
