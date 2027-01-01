@@ -1,0 +1,14 @@
+{
+  "source": "yuc_aafy",
+  "discovered": 306,
+  "attempted": 306,
+  "downloaded": 302,
+  "extracted": 302,
+  "statuses": {
+    "extracted": 302,
+    "failed": 4
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}

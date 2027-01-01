@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0172018-j6tkp4tf2.pdf",
+  "title": "JDC JDC-017-2018 C. IGNACIO LORENZO PUCH PUC CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 07-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "9e9df26f1c6520fb133665c6",
+  "text_state": "unverified_snapshot",
+  "checksum": "5cbf6c14cf38e2e02245a0c171a16db6e3e3ccdaafc446e581b918f3a43bbbfd",
+  "bytes": 1841706,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 34,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    34
+  ],
+  "status": "extracted"
+}

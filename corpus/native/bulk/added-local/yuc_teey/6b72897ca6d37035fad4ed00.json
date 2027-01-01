@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN152015CHICHIMILA-t9ca9o424.pdf",
+  "title": "RIN RIN-15-2015 ROMUALDO UC TUZ, REPRESENTANTE DEL PARTIDO ACCIÓN NACIONAL CONSEJO MUNICIPAL ELECTORAL DE CHICHIMILA, YUCATÁN 04-07-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=5",
+  "id": "6b72897ca6d37035fad4ed00",
+  "text_state": "unverified_snapshot",
+  "checksum": "4b342a366f91c039c3d0d00f680fca8256799f2e4e8c1e427255d81bcaf7bf3f",
+  "bytes": 1810610,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

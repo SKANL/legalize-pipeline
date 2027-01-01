@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0312019-szkf0na17v.pdf",
+  "title": "JDC JDC-031-2019 LINA FABIOLA NEGRÓN CACHÉ PRESIDENTE MUNICIPAL DEL H. AYUNTAMIENTO DE MUNA, YUCATÁN. 10-02-2020 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2020&results=10&search=&page=2",
+  "id": "4716a0cd21efa50eb07e9ff8",
+  "text_state": "unverified_snapshot",
+  "checksum": "e09017f57af65edb88722e964866adffdfc4ece977dc0f5e4c0f861e1e13ee11",
+  "bytes": 1029189,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 22,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "status": "extracted"
+}

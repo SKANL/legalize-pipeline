@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0112018-iq4r0rzxxk.pdf",
+  "title": "PES PES-011-2018 CONRADO SÁNCHEZ BARRAGÁN REPRESENTANTE DEL PARTIDO POLÍTICO MOVIMIENTO CIUDADANO ROLANDO ZAPATA BELLO, GOBERNADOR CONSTITUCIONAL DEL ESTADO DE YUCATÁN, MAURICIO SAHUÍ RIVERO Y EL PARTIDO REVOLUCIONARIO INSTITUCIONAL 16-04-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=11",
+  "id": "8cfb69f97450353fc9ccbdad",
+  "text_state": "unverified_snapshot",
+  "checksum": "968b3af13df3601aa53efcb0b4d39c47092752ceb420dcb7681547c707d6e61d",
+  "bytes": 3261517,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 38,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    38
+  ],
+  "status": "extracted"
+}

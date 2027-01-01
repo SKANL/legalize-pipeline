@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0452018-x699o65kk.pdf",
+  "title": "PES PES-045-2018 PARTIDO REVOLUCIONARIO INSTITUCIONAL PARTIDO ACCIÓN NACIONAL, PARTIDO MOVIMIENTO CIUDADANO Y EDGARDO LORENZO LIZAMA CAMACHO, ALIAS \"LERO\" 06-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=8",
+  "id": "5ddf730e14382c120402c250",
+  "text_state": "unverified_snapshot",
+  "checksum": "43b9e65a4706b1c055441c4fdf5f3dc51ce7b2baed84d3eac483afe57813f23e",
+  "bytes": 1325148,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

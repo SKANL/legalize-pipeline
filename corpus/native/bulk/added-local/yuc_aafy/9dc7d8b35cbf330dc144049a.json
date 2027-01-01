@@ -1,0 +1,12 @@
+{
+  "url": "https://aafy.yucatan.gob.mx/legislaciones/Ley_Del_Impuesto_Sobre_La_Renta.pdf",
+  "title": "Ley del Impuesto Sobre la Renta - DOF 11/diciembre/2013",
+  "kind": "pdf",
+  "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
+  "id": "9dc7d8b35cbf330dc144049a",
+  "text_state": "unverified_snapshot",
+  "checksum": "c00722ecf98a5ce9a867e4b900d08035f57f5c0e2ac1c02a5d350470cfa656db",
+  "bytes": 2525,
+  "status": "failed",
+  "error": "Unsupported document format or non-PDF response"
+}

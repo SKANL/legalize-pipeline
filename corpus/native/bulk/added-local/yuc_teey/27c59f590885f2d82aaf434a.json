@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0482018-a15deftlv2.pdf",
+  "title": "RIN RIN-048-2018 AMED ANTONIO BUDIP DÍAZ, REPRESENTANTE DEL PARTIDO POLÍTICO MORENA. CONSEJO MUNICIPAL ELECTORAL DE TIZIMÍN, DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. 26-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=6",
+  "id": "27c59f590885f2d82aaf434a",
+  "text_state": "unverified_snapshot",
+  "checksum": "881ea3d8f1fd9c050077d6f0b9cefc4a7393bbaa6f060b53a7d706cf357346cd",
+  "bytes": 350529,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN122015CHICXULUBPUEBLO-2a7n7zi3bg.pdf",
+  "title": "RIN RIN-12-2015 PARTIDO ACCIÓN NACIONAL CONSEJO MUNICIPAL ELECTORAL DE CHICXULUB PUEBLO 30-06-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=6",
+  "id": "6c82668cdd714656f243d6bf",
+  "text_state": "unverified_snapshot",
+  "checksum": "57742a984173081bf44fd79b7dc30c50dd4bea98f53981d8f7ea5c148394d953",
+  "bytes": 1643747,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "status": "extracted"
+}

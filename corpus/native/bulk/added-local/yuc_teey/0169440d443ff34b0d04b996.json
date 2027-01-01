@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0032024-fs9guxkvz.pdf",
+  "title": "PES PES-003-2024 MORENA GABRIELA DE JESÚS POOL CAMELO, PRESIDENTA MUNICIPAL DE SUCILÁ, YUCATÁN Y OTROS. 11-05-2024 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2024&results=10&search=&page=8",
+  "id": "0169440d443ff34b0d04b996",
+  "text_state": "unverified_snapshot",
+  "checksum": "6bc439e174e4887ab1743390eeb55732bae29d22975226c272f7fab42581c4d9",
+  "bytes": 789425,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0102018-oa4blwlh98.pdf",
+  "title": "RIN RIN-010-2018 MORENA CONSEJO MUNICIPAL ELECTORAL DE CHEMAX, DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. 06-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "495ba93a982549f218e903c8",
+  "text_state": "unverified_snapshot",
+  "checksum": "aacb29ed72f5031b87cb91496115c1fdd1c06ee27eaf9f625bb9e5b8127c50cb",
+  "bytes": 241012,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "status": "extracted"
+}

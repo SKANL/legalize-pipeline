@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0252019-6efzinirc7.pdf",
+  "title": "JDC JDC-025-2019 C. MARIA DEL SOCORRO PACHECO TEC. PRESIDENTE MUNICIPAL DEL H. AYUNTAMIENTO DE TECOH, YUCATÁN, Y H. CONGRESO DEL ESTADO DE YUCATÁN 31-10-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019",
+  "id": "0d67fe61e1a52f98ac639374",
+  "text_state": "unverified_snapshot",
+  "checksum": "f8192eefd86459cb11a982dcdbf2dd25803e9198c4886192800697ce52b7e940",
+  "bytes": 401612,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

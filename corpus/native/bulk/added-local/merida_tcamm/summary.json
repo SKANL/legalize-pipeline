@@ -1,0 +1,13 @@
+{
+  "source": "merida_tcamm",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 1,
+  "extracted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}
