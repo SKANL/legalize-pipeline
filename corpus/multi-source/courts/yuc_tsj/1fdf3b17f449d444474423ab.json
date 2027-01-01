@@ -1,0 +1,14 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55060/0",
+  "title": "Versión pública de sentencia 55060",
+  "kind": "pdf",
+  "source_id": "55060",
+  "publication_date": "25/03/2026",
+  "court": "SEGUNDA SALA COLEGIADA PENAL Y CIVIL DEL TSJ",
+  "id": "1fdf3b17f449d444474423ab",
+  "text_state": "unverified_snapshot",
+  "checksum": "d6f04f1b160c3b8766b918ac3cd47ec80b946e3d82f14caaf03485833be8b56f",
+  "bytes": 45,
+  "status": "failed",
+  "error": "Unsupported document format or non-PDF response"
+}

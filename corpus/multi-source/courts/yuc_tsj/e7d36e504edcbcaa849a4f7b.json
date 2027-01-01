@@ -1,0 +1,14 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55069/0",
+  "title": "Versión pública de sentencia 55069",
+  "kind": "pdf",
+  "source_id": "55069",
+  "publication_date": "11/02/2026",
+  "court": "SEGUNDA SALA COLEGIADA PENAL Y CIVIL DEL TSJ",
+  "id": "e7d36e504edcbcaa849a4f7b",
+  "text_state": "unverified_snapshot",
+  "checksum": "d6f04f1b160c3b8766b918ac3cd47ec80b946e3d82f14caaf03485833be8b56f",
+  "bytes": 45,
+  "status": "failed",
+  "error": "Unsupported document format or non-PDF response"
+}

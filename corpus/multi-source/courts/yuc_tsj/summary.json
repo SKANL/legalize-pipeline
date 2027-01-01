@@ -1,0 +1,17 @@
+{
+  "source": "yuc_tsj",
+  "discovered": 1399,
+  "attempted": 1399,
+  "downloaded": 1379,
+  "extracted": 1379,
+  "statuses": {
+    "extracted": 1379,
+    "failed": 20
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

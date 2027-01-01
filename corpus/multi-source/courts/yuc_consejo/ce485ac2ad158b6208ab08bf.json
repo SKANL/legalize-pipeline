@@ -7,6 +7,10 @@
   "court": "JUZG.2° FAM. PROC. ESCRIT Y ORALES  1°DJE-KANASÍN",
   "id": "ce485ac2ad158b6208ab08bf",
   "text_state": "unverified_snapshot",
-  "status": "failed",
-  "error": "500 Server Error: Internal Server Error for url: https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59933/0"
+  "checksum": "80aa94a122cad86c2d40b9126dcc8c21381ed19abd2035a3524461c30c6a5b7d",
+  "bytes": 349795,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "status": "extracted"
 }

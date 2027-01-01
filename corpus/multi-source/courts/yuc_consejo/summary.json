@@ -1,0 +1,17 @@
+{
+  "source": "yuc_consejo",
+  "discovered": 5262,
+  "attempted": 3998,
+  "downloaded": 3996,
+  "extracted": 3996,
+  "statuses": {
+    "extracted": 3996,
+    "failed": 2
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": true,
+  "pending": 1264
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "source": "yuc_consejo",
+    "discovered": 5262,
+    "attempted": 3998,
+    "downloaded": 3996,
+    "extracted": 3996,
+    "statuses": {
+      "extracted": 3996,
+      "failed": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": true,
+    "pending": 1264
+  },
+  {
+    "source": "yuc_tsj",
+    "discovered": 1399,
+    "attempted": 1399,
+    "downloaded": 1379,
+    "extracted": 1379,
+    "statuses": {
+      "extracted": 1379,
+      "failed": 20
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  }
+]
