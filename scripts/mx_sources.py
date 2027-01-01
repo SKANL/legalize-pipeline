@@ -125,8 +125,8 @@ def discover(source, args, emit):
         for i in range(args.days):
             d = args.end - timedelta(days=i)
             try:
-                r = request(DIARIO, params={"m": d.month, "a": d.year, "d": d.day})
-                yield from pdf_links(r, "/docs/diario_oficial/diarios/")
+                r = request(DIARIO, params={"f": f"{d.year}-{d.month}-{d.day}"})
+                yield from pdf_links(r, f"/docs/diario_oficial/diarios/{d.year}/{d.isoformat()}")
             except Exception as e:
                 emit(d.isoformat(), e)
     elif source == "yuc_registro":
@@ -251,6 +251,8 @@ def run_source(source, args):
     write_json(target / "catalog.json", list(rows.values()))
     selected = list(rows.values())[:args.limit or None]
     results = [extract(row,target) for row in selected]
+    if not rows and not errors:
+        emit("discovery", "No matching document links; source-specific discovery needs validation")
     summary = {"source": source, "discovered":len(rows), "attempted":len(results),
                "downloaded":sum(bool(x.get("downloaded")) for x in results),
                "extracted":sum(x["status"]=="extracted" for x in results),
