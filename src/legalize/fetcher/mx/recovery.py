@@ -13,7 +13,7 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path, PurePosixPath
 from types import SimpleNamespace
-from zipfile import ZipFile
+from zipfile import BadZipFile, ZipFile
 
 from legalize.fetcher.mx import collection, snapshots
 from legalize.fetcher.mx.inventory import source_for
@@ -50,7 +50,11 @@ def read_records(root):
         except (OSError, ValueError):
             continue
     for path in root.rglob("*.zip"):
-        with ZipFile(path) as archive:
+        try:
+            archive = ZipFile(path)
+        except (BadZipFile, OSError):
+            continue
+        with archive:
             names = set(archive.namelist())
             for name in names:
                 member = PurePosixPath(name)
@@ -74,7 +78,10 @@ def pending_rows(root, sources):
         if source not in catalogues:
             continue
         url = row["url"].split("#", 1)[0]
-        if extracted and row.get("page_coverage") != "partial" and not row.get("empty_pages"):
+        if extracted and (
+            row.get("page_coverage") == "all_pages_have_text"
+            or (row.get("page_coverage") != "partial" and not row.get("empty_pages"))
+        ):
             complete[source].add(url)
         if (
             row.get("status") in ("failed", "downloaded_only")
@@ -103,11 +110,16 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
     catalogues, complete, failures = pending_rows(root, sources)
     deadline = time.monotonic() + budget if budget else float("inf")
     summaries = []
-    for source in sources:
+    for index, source in enumerate(sources):
+        # Reserve a fair share of the remaining wall-clock budget for each source.
+        source_deadline = min(
+            deadline,
+            time.monotonic() + max(0, deadline - time.monotonic()) / (len(sources) - index),
+        )
         target = out / source
         target.mkdir(parents=True, exist_ok=True)
         errors = []
-        if history_days and time.monotonic() < deadline:
+        if history_days and time.monotonic() < source_deadline:
             args = SimpleNamespace(
                 end=history_end,
                 days=history_days,
@@ -129,14 +141,14 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
                     lambda u, e, errors=errors: errors.append({"scope": str(u), "error": str(e)}),
                 ):
                     catalogues[source][row["url"]] = row
-                    if time.monotonic() >= deadline:
+                    if time.monotonic() >= source_deadline:
                         errors.append(
                             {"scope": "history", "error": "Time budget exhausted during discovery"}
                         )
                         break
             except Exception as exc:
                 errors.append({"scope": "history", "error": str(exc)})
-        if browser and time.monotonic() < deadline:
+        if browser and time.monotonic() < source_deadline:
             from legalize.fetcher.mx.browser import discover
 
             try:
@@ -145,7 +157,7 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
                     lambda u, e, errors=errors: errors.append({"scope": str(u), "error": str(e)}),
                 ):
                     catalogues[source][row["url"]] = row
-                    if time.monotonic() >= deadline:
+                    if time.monotonic() >= source_deadline:
                         break
             except Exception as exc:
                 errors.append({"scope": "browser", "error": str(exc)})
@@ -174,7 +186,7 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
 
         snapshots.write_json(target / "recovery.json", checkpoint())
         for url in queue[: limit or None]:
-            if time.monotonic() >= deadline:
+            if time.monotonic() >= source_deadline:
                 break
             row = {**rows[url], "preserve_original": True}
             try:

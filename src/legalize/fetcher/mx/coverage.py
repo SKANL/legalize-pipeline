@@ -4,19 +4,94 @@ from __future__ import annotations
 
 import argparse
 import json
-from pathlib import Path
+import hashlib
+from collections import defaultdict
+from pathlib import Path, PurePosixPath
+from zipfile import BadZipFile, ZipFile
 
 from legalize.fetcher.mx.collection import SOURCE_IDS
-from legalize.fetcher.mx.inventory import inventory
+from legalize.fetcher.mx.inventory import inventory, source_for
 from legalize.fetcher.mx.snapshots import write_json
+
+
+def original_evidence(root):
+    """Verify preserved original bytes and track observed checksums, not legal versions."""
+    originals = defaultdict(set)
+    partial = defaultdict(set)
+    checksums = defaultdict(set)
+
+    def register(path, meta, get_raw):
+        source = source_for(path)
+        url = meta.get("url")
+        expected = meta.get("checksum")
+        if not source or not url or not expected or meta.get("channel") == "official_alternative":
+            return
+        checksums[source, url].add(expected)
+        if meta.get("page_coverage") == "partial":
+            partial[source].add(url)
+        for suffix in (".pdf", ".doc", ".docx", ".raw.json", ".html"):
+            raw = get_raw(path.with_suffix(suffix))
+            if raw is not None and hashlib.sha256(raw).hexdigest() == expected:
+                originals[source].add(url)
+                break
+
+    for path in root.rglob("*.json"):
+        if (
+            source_for(path) is None
+            or path.name in ("catalog.json", "summary.json", "recovery.json")
+            or path.name.endswith(".raw.json")
+        ):
+            continue
+        try:
+            meta = json.loads(path.read_text())
+            if isinstance(meta, dict):
+                register(path, meta, lambda p: p.read_bytes() if p.is_file() else None)
+        except (OSError, ValueError):
+            continue
+    for path in root.rglob("*.zip"):
+        try:
+            with ZipFile(path) as archive:
+                names = set(archive.namelist())
+                for name in names:
+                    member = PurePosixPath(name)
+                    if (
+                        member.suffix != ".json"
+                        or source_for(member) is None
+                        or member.name in ("catalog.json", "summary.json", "recovery.json")
+                        or name.endswith(".raw.json")
+                    ):
+                        continue
+                    try:
+                        meta = json.loads(archive.read(name))
+                        if isinstance(meta, dict):
+                            register(
+                                member,
+                                meta,
+                                lambda p, archive=archive, names=names: (
+                                    archive.read(str(p)) if str(p) in names else None
+                                ),
+                            )
+                    except (OSError, ValueError):
+                        continue
+        except (OSError, BadZipFile):
+            continue
+    versioned = defaultdict(int)
+    for (source, _), revisions in checksums.items():
+        if len(revisions) > 1:
+            versioned[source] += 1
+    return originals, partial, versioned
 
 
 def audit(root, authoritative=None):
     result = inventory(root)
     official = authoritative or {}
+    originals, partial, versioned = original_evidence(root)
     for row in result["sources"]:
         source = row["source"]
         evidence = official.get(source)
+        row["verified_original_urls"] = len(originals[source])
+        row["observed_partial_text_urls"] = len(partial[source])
+        row["observed_byte_revision_urls"] = versioned[source]
         row["authoritative_total"] = None
         row["authoritative_scope"] = None
         row["catalogue_percent"] = (

@@ -61,7 +61,11 @@ def collect_one(row, target):
     metadata = target / (key + ".json")
     if metadata.exists() and (target / (key + ".md")).exists():
         previous = json.loads(metadata.read_text(encoding="utf-8"))
-        if previous.get("status") == "extracted":
+        if (
+            previous.get("status") == "extracted"
+            and previous.get("page_coverage") != "partial"
+            and not row.get("preserve_original")
+        ):
             return previous
     # Recognize supported office file formats even when older catalogues named
     # them "html"; keep all incompatible formats explicitly failed.

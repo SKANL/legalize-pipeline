@@ -38,3 +38,27 @@ def test_browser_only_official_direct_pdf():
     assert [r["url"] for r in browser.rendered_links("sjf", response)] == [
         "https://sjf2.scjn.gob.mx/a.pdf"
     ]
+
+
+def test_coverage_verifies_original_and_never_claims_historical_completeness(tmp_path):
+    import hashlib
+
+    from legalize.fetcher.mx import coverage
+
+    target = tmp_path / "dof"
+    target.mkdir()
+    raw = b"original"
+    (target / "a.raw.json").write_bytes(raw)
+    (target / "a.md").write_text("text")
+    snapshots.write_json(
+        target / "a.json",
+        {
+            "url": "https://example.org/a",
+            "status": "extracted",
+            "checksum": hashlib.sha256(raw).hexdigest(),
+        },
+    )
+    result = coverage.audit(tmp_path)
+    row = next(row for row in result["sources"] if row["source"] == "dof")
+    assert row["verified_original_urls"] == 1
+    assert row["coverage"] == "unverified"
