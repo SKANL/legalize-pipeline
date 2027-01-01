@@ -171,6 +171,13 @@ def _no_baseline(monkeypatch, tmp_path):
     """Each test starts from the state it writes, not the corpus's real baseline."""
     monkeypatch.setattr(ie_daily, "BASELINE", tmp_path / "no-baseline.json")
 
+    class FixtureDate(date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 10, 19)
+
+    monkeypatch.setattr(ie_daily, "date", FixtureDate)
+
 
 def test_the_committed_baseline_describes_a_corpus():
     baseline = json.loads(Path(ie_daily.__file__).with_name("daily-baseline.json").read_text())

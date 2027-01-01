@@ -1,21 +1,28 @@
 """Mexico pilot boundaries and source identification."""
+
 import json
 from datetime import date
 
 import pytest
 
 from legalize.countries import get_client_class, get_metadata_parser
-from legalize.fetcher.mx.client import MexicoClient, PILOT_IDS, federal_catalog, merida_catalog, yucatan_catalog
+from legalize.fetcher.mx.client import (
+    MexicoClient,
+    PILOT_IDS,
+    federal_catalog,
+    merida_catalog,
+    yucatan_catalog,
+)
 from legalize.fetcher.mx.discovery import MexicoDiscovery
 from legalize.models import TextState
 
 
 def test_federal_catalog():
-    data = b'''<table>
+    data = b"""<table>
     <tr><td>2</td><td><a href="ref/ccf.htm">Codigo civil</a> DOF 26/05/1928</td>
     <td>DOF 14/11/2025</td><td><a href="pdf/CCF.pdf">PDF</a></td></tr>
     <tr><td>3</td><td><a href="ref/ccom.htm">Codigo comercio</a> DOF 07/10/1889</td>
-    <td>DOF 18/02/2026</td><td><a href="pdf/CCom.pdf">PDF</a></td></tr></table>'''
+    <td>DOF 18/02/2026</td><td><a href="pdf/CCom.pdf">PDF</a></td></tr></table>"""
     records = federal_catalog(data)
     meta = get_metadata_parser("mx").parse(json.dumps(records["MX-CCF"]).encode(), "MX-CCF")
     assert meta.publication_date == date(1928, 5, 26)
@@ -25,8 +32,8 @@ def test_federal_catalog():
 
 
 def test_yucatan_catalog():
-    data = '''<table><tr><td>622</td><td>CÓDIGO CIVIL</td><td>1993-12-31</td>
-    <td>2022-06-07</td><td><a href="/storage/codigo.pdf">PDF</a></td></tr></table>'''.encode()
+    data = """<table><tr><td>622</td><td>CÓDIGO CIVIL</td><td>1993-12-31</td>
+    <td>2022-06-07</td><td><a href="/storage/codigo.pdf">PDF</a></td></tr></table>""".encode()
     rec = yucatan_catalog(data)["MX-YUC-622"]
     assert rec["jurisdiction"] == "mx-yuc"
     assert rec["url"].endswith("/storage/codigo.pdf")

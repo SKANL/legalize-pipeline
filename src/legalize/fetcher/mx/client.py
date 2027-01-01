@@ -1,4 +1,5 @@
 """Official PDF connectors for the three jurisdictions in the Mexico pilot."""
+
 from __future__ import annotations
 
 import json
@@ -30,10 +31,18 @@ def federal_catalog(data: bytes) -> dict:
         title = clean(cells[1].xpath(".//a")[0])
         published = DATE.search(clean(cells[1])).group()
         modified = DATE.search(clean(cells[2])).group()
-        records[key] = dict(title=title, publication=published, modified=modified,
-                            url=urljoin(FEDERAL, anchor.get("href")), catalog=FEDERAL,
-                            jurisdiction="", department="Cámara de Diputados",
-                            rank="codigo", state="current", status_basis="official current-text catalogue")
+        records[key] = dict(
+            title=title,
+            publication=published,
+            modified=modified,
+            url=urljoin(FEDERAL, anchor.get("href")),
+            catalog=FEDERAL,
+            jurisdiction="",
+            department="Cámara de Diputados",
+            rank="codigo",
+            state="current",
+            status_basis="official current-text catalogue",
+        )
     return records
 
 
@@ -43,19 +52,40 @@ def yucatan_catalog(data: bytes) -> dict:
         cells = row.xpath("./td")
         if cells and clean(cells[0]) == "622":
             pdf = row.xpath('.//a[contains(@href,".pdf")]')[0]
-            return {"MX-YUC-622": dict(title=clean(cells[1]), publication=clean(cells[2]),
-                    modified=clean(cells[3]), url=urljoin(YUCATAN, pdf.get("href")),
-                    jurisdiction="mx-yuc", catalog=YUCATAN, department="Congreso del Estado de Yucatán",
-                    rank="codigo", state="current", status_basis="official codes catalogue", decree="622")}
+            return {
+                "MX-YUC-622": dict(
+                    title=clean(cells[1]),
+                    publication=clean(cells[2]),
+                    modified=clean(cells[3]),
+                    url=urljoin(YUCATAN, pdf.get("href")),
+                    jurisdiction="mx-yuc",
+                    catalog=YUCATAN,
+                    department="Congreso del Estado de Yucatán",
+                    rank="codigo",
+                    state="current",
+                    status_basis="official codes catalogue",
+                    decree="622",
+                )
+            }
     raise ValueError("Yucatan decree 622 not found")
 
 
 def merida_catalog() -> dict:
-    return {PILOT_IDS[-1]: dict(title="Reglamento de Construcciones del Municipio de Mérida",
-                publication="2018-01-05", modified="2018-01-05", url=MERIDA,
-                catalog=MERIDA, jurisdiction="mx-yuc-merida", department="Ayuntamiento de Mérida",
-                rank="reglamento", state="as_enacted", status_basis="original publication; current validity not verified",
-                gazette_issue="932")}
+    return {
+        PILOT_IDS[-1]: dict(
+            title="Reglamento de Construcciones del Municipio de Mérida",
+            publication="2018-01-05",
+            modified="2018-01-05",
+            url=MERIDA,
+            catalog=MERIDA,
+            jurisdiction="mx-yuc-merida",
+            department="Ayuntamiento de Mérida",
+            rank="reglamento",
+            state="as_enacted",
+            status_basis="original publication; current validity not verified",
+            gazette_issue="932",
+        )
+    }
 
 
 class MexicoClient(HttpClient):
@@ -64,8 +94,11 @@ class MexicoClient(HttpClient):
     @classmethod
     def create(cls, country_config):
         source = country_config.source
-        client = cls(request_timeout=source.get("request_timeout", 60),
-                     requests_per_second=source.get("requests_per_second", 1.0), max_retries=3)
+        client = cls(
+            request_timeout=source.get("request_timeout", 60),
+            requests_per_second=source.get("requests_per_second", 1.0),
+            max_retries=3,
+        )
         client.raw_dir = Path(country_config.data_dir) / "raw"
         return client
 
@@ -95,5 +128,11 @@ class MexicoClient(HttpClient):
 
         row = json.loads(meta_data)
         # A catalogue's last-reform date is not proof of the snapshot's publication.
-        return [Reform(date=parse_date(row["modified"]), norm_id=norm_id, affected_blocks=(),
-                       has_source_date=row["state"] == "as_enacted")]
+        return [
+            Reform(
+                date=parse_date(row["modified"]),
+                norm_id=norm_id,
+                affected_blocks=(),
+                has_source_date=row["state"] == "as_enacted",
+            )
+        ]

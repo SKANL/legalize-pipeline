@@ -1,10 +1,10 @@
 """Auditable public-source ingestion; snapshots, not legislative history."""
+
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
-import re
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -28,28 +28,58 @@ PJ = "https://www.pjyucatan.gob.mx/"
 GAC = "https://merida.gob.mx/municipio/portal/gobierno/gaceta/"
 MREG = "https://portalciudadano.merida.gob.mx/regulaciones"
 SOURCE_IDS = (
-    "diputados", "dof", "scjn", "sjf", "scjn_buscador", "ojn_federal", "sat", "tfja",
-    "yuc_constitucion", "yuc_leyes", "yuc_codigos", "yuc_reglamentos", "yuc_diario",
-    "yuc_registro", "yuc_tsj", "yuc_consejo", "merida_registro", "merida_gaceta",
+    "diputados",
+    "dof",
+    "scjn",
+    "sjf",
+    "scjn_buscador",
+    "ojn_federal",
+    "sat",
+    "tfja",
+    "yuc_constitucion",
+    "yuc_leyes",
+    "yuc_codigos",
+    "yuc_reglamentos",
+    "yuc_diario",
+    "yuc_registro",
+    "yuc_tsj",
+    "yuc_consejo",
+    "merida_registro",
+    "merida_gaceta",
     "merida_ojn",
 )
-CHALLENGE = (b"_incapsula_resource", b"request unsuccessful", b"cdn.perfdrive.com/aperture/aperture.js")
+CHALLENGE = (
+    b"_incapsula_resource",
+    b"request unsuccessful",
+    b"cdn.perfdrive.com/aperture/aperture.js",
+)
 PDF_LOCK = Lock()
 
 
 def request(url, **kwargs):
     time.sleep(0.5)
-    r = requests.request(kwargs.pop("method", "GET"), url, timeout=(12, 45),
-                         headers={"User-Agent": "Legalize-MX research/0.2",
-                                  "Accept": "application/json, */*;q=0.8"}, **kwargs)
+    r = requests.request(
+        kwargs.pop("method", "GET"),
+        url,
+        timeout=(12, 45),
+        headers={"User-Agent": "Legalize-MX research/0.2", "Accept": "application/json, */*;q=0.8"},
+        **kwargs,
+    )
     r.raise_for_status()
-    if not r.content.startswith(b"%PDF-") and any(m in r.content[:30000].lower() for m in CHALLENGE):
+    if not r.content.startswith(b"%PDF-") and any(
+        m in r.content[:30000].lower() for m in CHALLENGE
+    ):
         raise ValueError("Access challenge returned instead of source content")
     return r
 
 
 def tree(r):
-    return html.fromstring(r.content, parser=html.HTMLParser(encoding=r.encoding if r.encoding and r.encoding.lower() != 'iso-8859-1' else 'utf-8'))
+    return html.fromstring(
+        r.content,
+        parser=html.HTMLParser(
+            encoding=r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else "utf-8"
+        ),
+    )
 
 
 def clean(s):
@@ -57,8 +87,12 @@ def clean(s):
 
 
 def record(url, title, kind="pdf", **extra):
-    return {"url": url, "title": clean(title) or Path(urlsplit(url).path).name,
-            "kind": kind, **extra}
+    return {
+        "url": url,
+        "title": clean(title) or Path(urlsplit(url).path).name,
+        "kind": kind,
+        **extra,
+    }
 
 
 def links(r, predicate=lambda u: True):
@@ -71,13 +105,17 @@ def links(r, predicate=lambda u: True):
 
 
 def pdf_links(r, contains=""):
-    return links(r, lambda u: urlsplit(u).path.lower().endswith(".pdf") and contains.lower() in u.lower())
+    return links(
+        r, lambda u: urlsplit(u).path.lower().endswith(".pdf") and contains.lower() in u.lower()
+    )
 
 
 def discover(source, args, emit):
     # Every source runs independently; no failure suppresses another source.
     if source == "diputados":
-        yield from pdf_links(request("https://www.diputados.gob.mx/LeyesBiblio/index.htm"), "/LeyesBiblio/pdf/")
+        yield from pdf_links(
+            request("https://www.diputados.gob.mx/LeyesBiblio/index.htm"), "/LeyesBiblio/pdf/"
+        )
     elif source == "dof":
         day = args.end
         for i in range(args.days):
@@ -87,15 +125,26 @@ def discover(source, args, emit):
                 for key, rows in j.items():
                     if key.startswith("Notas") and isinstance(rows, list):
                         for row in rows:
-                            if row.get("titulo") and row.get("codNota") and row.get("existeHtml") == "S":
-                                yield record(BASE + "notas/nota/" + str(row["codNota"]), row["titulo"],
-                                             "dof", publication_date=d, source_id=row["codNota"])
+                            if (
+                                row.get("titulo")
+                                and row.get("codNota")
+                                and row.get("existeHtml") == "S"
+                            ):
+                                yield record(
+                                    BASE + "notas/nota/" + str(row["codNota"]),
+                                    row["titulo"],
+                                    "dof",
+                                    publication_date=d,
+                                    source_id=row["codNota"],
+                                )
             except Exception as e:
                 emit(d, e)
     elif source == "scjn":
         # Public open-data export portal; no guessed API credentials or challenge bypass.
         r = request("https://bicentenario.scjn.gob.mx/repositorio-scjn")
-        yield from links(r, lambda u: urlsplit(u).path.lower().endswith((".pdf", ".csv", ".zip", ".json")))
+        yield from links(
+            r, lambda u: urlsplit(u).path.lower().endswith((".pdf", ".csv", ".zip", ".json"))
+        )
     elif source == "sjf":
         r = request("https://sjf2.scjn.gob.mx/")
         yield from links(r, lambda u: "/tesis/" in u or urlsplit(u).path.lower().endswith(".pdf"))
@@ -107,16 +156,24 @@ def discover(source, args, emit):
     elif source == "sat":
         for year in args.years:
             try:
-                yield from links(request(SAT + f"normatividad_rmf_rgce{year}.html"),
-                                 lambda u: f"documentos{year}/" in u.lower() and
-                                 urlsplit(u).path.lower().endswith((".pdf", ".doc", ".docx", ".xls", ".xlsx")))
+                yield from links(
+                    request(SAT + f"normatividad_rmf_rgce{year}.html"),
+                    lambda u, year=year: (
+                        f"documentos{year}/" in u.lower()
+                        and urlsplit(u)
+                        .path.lower()
+                        .endswith((".pdf", ".doc", ".docx", ".xls", ".xlsx"))
+                    ),
+                )
             except Exception as e:
                 emit(str(year), e)
     elif source == "tfja":
         yield from pdf_links(request(TFJA), "rev")
     elif source == "yuc_constitucion":
-        yield record("https://www.congresoyucatan.gob.mx/storage/documentos/constitucion.pdf",
-                     "Constitución Política del Estado de Yucatán")
+        yield record(
+            "https://www.congresoyucatan.gob.mx/storage/documentos/constitucion.pdf",
+            "Constitución Política del Estado de Yucatán",
+        )
     elif source in ("yuc_leyes", "yuc_codigos", "yuc_reglamentos"):
         section = source[4:]
         yield from pdf_links(request(YUC + section), f"/storage/legislacion/{section}/")
@@ -134,8 +191,10 @@ def discover(source, args, emit):
         for p in range(1, args.registry_pages + 1):
             if p > 1:
                 try:
-                    r = request(REG + "busqueda_regulaciones.php",
-                                params={"b":"","c":0,"t":0,"o":0,"a":0,"p":p})
+                    r = request(
+                        REG + "busqueda_regulaciones.php",
+                        params={"b": "", "c": 0, "t": 0, "o": 0, "a": 0, "p": p},
+                    )
                 except Exception as e:
                     emit(str(p), e)
                     continue
@@ -145,9 +204,17 @@ def discover(source, args, emit):
     elif source in ("yuc_tsj", "yuc_consejo"):
         ref = "sentencias_publicas_tsj" if source == "yuc_tsj" else "sentencias_publicas"
         r = request(PJ + "secciones/php/consulta_de_listados/" + ref)
-        r = request(PJ + "paginas/cargar", method="POST",
-                    data={"ruta":"paginas","seccion":"consulta_de_listados","idReferencia":ref,"breadcrumbs":""},
-                    cookies=r.cookies)
+        r = request(
+            PJ + "paginas/cargar",
+            method="POST",
+            data={
+                "ruta": "paginas",
+                "seccion": "consulta_de_listados",
+                "idReferencia": ref,
+                "breadcrumbs": "",
+            },
+            cookies=r.cookies,
+        )
         # Only explicit public-judgment paths, never navigation or case listings.
         yield from links(r, lambda u: "sentencia" in u.lower() and u.lower().endswith(".pdf"))
     elif source == "merida_registro":
@@ -163,7 +230,7 @@ def discover(source, args, emit):
         except Exception as e:
             emit("official index", e)
     elif source == "merida_ojn":
-        r = request("https://compilacion.ordenjuridico.gob.mx/combomun.php", params={"idEdo":31})
+        r = request("https://compilacion.ordenjuridico.gob.mx/combomun.php", params={"idEdo": 31})
         yield from pdf_links(r, "merida")
 
 
@@ -184,7 +251,11 @@ def pdf_text(data):
             tp.close()
             page.close()
             pages.append(text)
-    return "\n\n".join(f"## PDF page {i+1}\n\n{p}" for i,p in enumerate(pages) if p), len(pages), sum(not p for p in pages)
+    return (
+        "\n\n".join(f"## PDF page {i + 1}\n\n{p}" for i, p in enumerate(pages) if p),
+        len(pages),
+        sum(not p for p in pages),
+    )
 
 
 def write_json(path, obj):
@@ -198,7 +269,9 @@ def extract(row, directory):
         r = request(row["url"])
         if row["kind"] == "regulation":
             # Follow the actual published norm, not its descriptive record.
-            candidates = list(links(r, lambda u: "/docs/regulaciones/" in u and u.lower().endswith(".pdf")))
+            candidates = list(
+                links(r, lambda u: "/docs/regulaciones/" in u and u.lower().endswith(".pdf"))
+            )
             if not candidates:
                 raise ValueError("Regulation record has no supported direct norm PDF")
             meta["document_url"] = candidates[0]["url"]
@@ -225,10 +298,16 @@ def extract(row, directory):
         if not text.strip():
             raise ValueError("No extractable text")
         (directory / (key + ".md")).write_text(
-            "# " + row["title"].replace("\n"," ") + "\n\n"
-            + "Source: " + row["url"] + "\n\n"
-            + "Unverified source snapshot; not a statement of current law.\n\n" + text,
-            encoding="utf-8")
+            "# "
+            + row["title"].replace("\n", " ")
+            + "\n\n"
+            + "Source: "
+            + row["url"]
+            + "\n\n"
+            + "Unverified source snapshot; not a statement of current law.\n\n"
+            + text,
+            encoding="utf-8",
+        )
         meta["status"] = "extracted"
     except Exception as e:
         meta.update(status="downloaded_only" if meta.get("downloaded") else "failed", error=str(e))
@@ -240,8 +319,10 @@ def run_source(source, args):
     target = args.out / source
     target.mkdir(parents=True, exist_ok=True)
     errors = []
+
     def emit(scope, exc):
-        errors.append({"scope":scope,"error":str(exc)})
+        errors.append({"scope": scope, "error": str(exc)})
+
     rows = {}
     try:
         for r in discover(source, args, emit):
@@ -249,34 +330,42 @@ def run_source(source, args):
     except Exception as e:
         emit("discovery", e)
     write_json(target / "catalog.json", list(rows.values()))
-    selected = list(rows.values())[:args.limit or None]
-    results = [extract(row,target) for row in selected]
+    selected = list(rows.values())[: args.limit or None]
+    results = [extract(row, target) for row in selected]
     if not rows and not errors:
         emit("discovery", "No matching document links; source-specific discovery needs validation")
-    summary = {"source": source, "discovered":len(rows), "attempted":len(results),
-               "downloaded":sum(bool(x.get("downloaded")) for x in results),
-               "extracted":sum(x["status"]=="extracted" for x in results),
-               "statuses":dict(Counter(x["status"] for x in results)), "errors":errors,
-               "coverage":"unverified", "limit":args.limit}
-    write_json(target / "summary.json",summary)
-    print(json.dumps(summary,ensure_ascii=False),flush=True)
+    summary = {
+        "source": source,
+        "discovered": len(rows),
+        "attempted": len(results),
+        "downloaded": sum(bool(x.get("downloaded")) for x in results),
+        "extracted": sum(x["status"] == "extracted" for x in results),
+        "statuses": dict(Counter(x["status"] for x in results)),
+        "errors": errors,
+        "coverage": "unverified",
+        "limit": args.limit,
+    }
+    write_json(target / "summary.json", summary)
+    print(json.dumps(summary, ensure_ascii=False), flush=True)
     return summary
 
 
 def main():
-    p=argparse.ArgumentParser()
-    p.add_argument("--out",type=Path,required=True)
-    p.add_argument("--end",type=date.fromisoformat,required=True)
-    p.add_argument("--days",type=int,default=1)
-    p.add_argument("--years",type=int,nargs="+",default=[2026])
-    p.add_argument("--registry-pages",type=int,default=1)
-    p.add_argument("--limit",type=int,default=5,help="Max documents per source; zero for all discovered")
-    p.add_argument("--sources",nargs="+",choices=SOURCE_IDS,default=SOURCE_IDS)
-    args=p.parse_args()
-    args.out.mkdir(parents=True,exist_ok=True)
+    p = argparse.ArgumentParser()
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--end", type=date.fromisoformat, required=True)
+    p.add_argument("--days", type=int, default=1)
+    p.add_argument("--years", type=int, nargs="+", default=[2026])
+    p.add_argument("--registry-pages", type=int, default=1)
+    p.add_argument(
+        "--limit", type=int, default=5, help="Max documents per source; zero for all discovered"
+    )
+    p.add_argument("--sources", nargs="+", choices=SOURCE_IDS, default=SOURCE_IDS)
+    args = p.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        summaries=list(pool.map(lambda s:run_source(s,args),args.sources))
-    write_json(args.out / "summary.json",summaries)
+        summaries = list(pool.map(lambda s: run_source(s, args), args.sources))
+    write_json(args.out / "summary.json", summaries)
 
 
 if __name__ == "__main__":

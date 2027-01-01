@@ -5,13 +5,19 @@ from scripts import mx_sources as mx
 
 
 def test_dof_records_only_titled_public_notes():
-    response = SimpleNamespace(json=lambda: {"NotasMatutinas": [
-        {"codNota": 12, "titulo": "Decreto", "existeHtml": "S"},
-        {"codNota": 13, "existeHtml": "S"},
-        {"codNota": 14, "titulo": "No text", "existeHtml": "N"},
-    ]})
+    response = SimpleNamespace(
+        json=lambda: {
+            "NotasMatutinas": [
+                {"codNota": 12, "titulo": "Decreto", "existeHtml": "S"},
+                {"codNota": 13, "existeHtml": "S"},
+                {"codNota": 14, "titulo": "No text", "existeHtml": "N"},
+            ]
+        }
+    )
     with patch.object(mx, "request", return_value=response):
-        rows = list(mx.discover("dof", SimpleNamespace(end=mx.date(2026, 12, 31), days=1), lambda *_: None))
+        rows = list(
+            mx.discover("dof", SimpleNamespace(end=mx.date(2026, 12, 31), days=1), lambda *_: None)
+        )
     assert len(rows) == 1
     assert rows[0]["source_id"] == 12
 
