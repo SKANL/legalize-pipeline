@@ -9,6 +9,15 @@ git:
   push: false
 
 countries:
+  # Experimental sample only. Not a production corpus.
+  mx:
+    repo_path: "../countries/mx-pilot"
+    data_dir: "../countries/data-mx-pilot"
+    max_workers: 1
+    source:
+      request_timeout: 60
+      requests_per_second: 1.0
+
   ad:
     repo_path: "../countries/ad"
     data_dir: "../countries/data-ad"

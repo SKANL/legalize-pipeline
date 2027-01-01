@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MX-CCF",
+    "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
+    "pages": 370,
+    "pages_without_text": [],
+    "pdf_sha256": "4d4090f60137ce0d82bf321c24c962f698c407910fc94ebeb34b49d0a4236a76",
+    "markdown_bytes": 1063947,
+    "text_state": "current",
+    "commits": 1
+  },
+  {
+    "id": "MX-CCOM",
+    "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCom.pdf",
+    "pages": 291,
+    "pages_without_text": [],
+    "pdf_sha256": "b99bbf981434011b6351ef308922fea90f6f0f8777b113183cf1737840c5bbef",
+    "markdown_bytes": 773709,
+    "text_state": "current",
+    "commits": 1
+  },
+  {
+    "id": "MX-YUC-622",
+    "source": "https://www.congresoyucatan.gob.mx/storage/legislacion/codigos/ca9da342d9e6c5faf13d9e39e9ec6591_2022-06-10.pdf",
+    "pages": 449,
+    "pages_without_text": [],
+    "pdf_sha256": "7d0f56fe14a83eb6a9b151d6cad17cfe9ff357c9ef05a9210cf9eccbd40d708a",
+    "markdown_bytes": 703981,
+    "text_state": "current",
+    "commits": 1
+  },
+  {
+    "id": "MX-YUC-MERIDA-G932-CONSTRUCCIONES",
+    "source": "https://www.merida.gob.mx/municipio/portal/norma/contenido/pdfs/archivos2015-2018/reg_construcciones.pdf",
+    "pages": 274,
+    "pages_without_text": [],
+    "pdf_sha256": "e670f0523f9a5d18805fd22d5177c557c8940c0440c5503c5706dabaf3e887bf",
+    "markdown_bytes": 537735,
+    "text_state": "as_enacted",
+    "commits": 1
+  }
+]

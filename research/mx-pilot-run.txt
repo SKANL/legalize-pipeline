@@ -1,0 +1,24 @@
+  Processing MX-CCF...
+  ✓ CÓDIGO Civil Federal: 370 blocks, 1 versions
+  CÓDIGO Civil Federal: 370 blocks, 1 versions
+    ✓ 2025-11-14 —  CÓDIGO Civil Federal — original version 2025
+PASS MX-CCF | 370 pages | 1063947 Markdown bytes | 1 commit
+  Processing MX-CCOM...
+  ✓ CÓDIGO de Comercio: 291 blocks, 1 versions
+  CÓDIGO de Comercio: 291 blocks, 1 versions
+    ✓ 2026-02-18 —  CÓDIGO de Comercio — original version 2026
+PASS MX-CCOM | 291 pages | 773709 Markdown bytes | 1 commit
+  Processing MX-YUC-622...
+  ✓ CÓDIGO CIVIL DEL ESTADO DE YUCATÁN: 449 blocks, 1 versions
+  CÓDIGO CIVIL DEL ESTADO DE YUCATÁN: 449 blocks, 1 versions
+    ✓ 2022-06-07 —  CÓDIGO CIVIL DEL ESTADO DE YUCATÁN — original version 2022
+PASS MX-YUC-622 | 449 pages | 703981 Markdown bytes | 1 commit
+  Processing MX-YUC-MERIDA-G932-CONSTRUCCIONES...
+  ✓ Reglamento de Construcciones del Municipio de Mérida: 274 blocks, 1 versions
+  Reglamento de Construcciones del Municipio de Mérida: 274 blocks, 1 versions
+    ✓ 2018-01-05 —  Reglamento de Construcciones del Municipio de Mérida — original version 2018
+PASS MX-YUC-MERIDA-G932-CONSTRUCCIONES | 274 pages | 537735 Markdown bytes | 1 commit
+PIPELINE PILOT PASS: 4/4 documents, 4 commits, 1384 PDF pages
+Extraction only; historical versions, legal validity and fidelity are not certified.
+
+Targeted checks: 46 passed (test_mx_pilot.py and test_layout.py).

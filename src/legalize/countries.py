@@ -41,6 +41,7 @@ if TYPE_CHECKING:
 # declared here in the same PR that registers its fetcher, never before.
 
 TEXT_STATE: dict[str, TextState] = {
+    "mx": TextState.CURRENT,  # Experimental current PDF snapshots; municipal act overrides.
     "ad": TextState.AS_ENACTED,  # BOPA publishes acts, never a consolidated text
     "de": TextState.CURRENT,  # gesetze-im-internet: current text, undated standangabe
     "dk": TextState.AS_ENACTED,  # Retsinformation: each act is its own document
@@ -146,6 +147,12 @@ def article_heading_for(country_code: str) -> re.Pattern[str] | None:
 
 
 REGISTRY: dict[str, dict[str, tuple[str, str]]] = {
+    "mx": {
+        "client": ("legalize.fetcher.mx.client", "MexicoClient"),
+        "discovery": ("legalize.fetcher.mx.discovery", "MexicoDiscovery"),
+        "text_parser": ("legalize.fetcher.mx.parser", "MexicoTextParser"),
+        "metadata_parser": ("legalize.fetcher.mx.parser", "MexicoMetadataParser"),
+    },
     "ad": {
         "client": ("legalize.fetcher.ad.client", "BOPAClient"),
         "discovery": ("legalize.fetcher.ad.discovery", "BOPADiscovery"),
