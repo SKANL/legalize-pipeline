@@ -1,0 +1,47 @@
+[
+  {
+    "source": "ojn_federal",
+    "discovered": 437,
+    "attempted": 437,
+    "downloaded": 436,
+    "extracted": 436,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_ojn",
+    "discovered": 5,
+    "attempted": 5,
+    "downloaded": 5,
+    "extracted": 5,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "merida_registro",
+    "discovered": 5,
+    "attempted": 5,
+    "downloaded": 5,
+    "extracted": 5,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sjf_gaceta",
+    "discovered": 16,
+    "attempted": 16,
+    "downloaded": 16,
+    "extracted": 16,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "scjn_sentencias",
+    "discovered": 20,
+    "attempted": 20,
+    "downloaded": 20,
+    "extracted": 20,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo32.pdf",
+  "title": "Ley Federal de los Derechos del Contribuyente",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo32.doc",
+  "id": "d9c487b93fbe9477e4ed00b4",
+  "text_state": "unverified_snapshot",
+  "checksum": "397cfa8b7c8c75075b32bfb5db88d10186d9e3158cac36fc86344999ad7419f6",
+  "bytes": 117858,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "status": "extracted"
+}
