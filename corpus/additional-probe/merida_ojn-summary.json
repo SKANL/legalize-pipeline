@@ -1,0 +1,11 @@
+{
+  "source": "merida_ojn",
+  "discovered": 4,
+  "attempted": 4,
+  "downloaded": 3,
+  "extracted": 0,
+  "errors": [
+    "Ficha 107368: 503 Server Error: Service Unavailable for url: https://www.ordenjuridico.gob.mx/fichaOrdenamiento.php?ambito=&idArchivo=107368"
+  ],
+  "coverage": "unverified"
+}
