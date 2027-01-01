@@ -168,13 +168,13 @@
     },
     {
       "source": "yuc_consejo",
-      "recorded_urls": 3998,
-      "downloaded": 3996,
-      "extracted": 3996,
+      "recorded_urls": 4852,
+      "downloaded": 4850,
+      "extracted": 4850,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
       "catalogue_urls": 5262,
-      "catalogue_not_extracted": 1266,
+      "catalogue_not_extracted": 412,
       "coverage": "unverified"
     },
     {
