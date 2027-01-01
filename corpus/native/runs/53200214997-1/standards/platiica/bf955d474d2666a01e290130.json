@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-007-STPS-2000_2021_ultima_revision.pdf",
+  "title": "NOM-007-STPS-2000 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35257",
+  "unit": "linked standard PDF",
+  "id": "bf955d474d2666a01e290130",
+  "text_state": "unverified_snapshot",
+  "checksum": "1b1386d0801cafb63f2eeb3669bcedadf3cc692c9356559dab2ef2f5820e4b4d",
+  "bytes": 219225,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

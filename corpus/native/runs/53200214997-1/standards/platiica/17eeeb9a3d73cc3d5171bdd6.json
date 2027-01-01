@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-026-ENER-2015_2026_ultima_revision.pdf",
+  "title": "NOM-026-ENER-2015 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47638",
+  "unit": "linked standard PDF",
+  "id": "17eeeb9a3d73cc3d5171bdd6",
+  "text_state": "unverified_snapshot",
+  "checksum": "8aa9dec1c0e2e79e07a4599b0f019f31257422b98672d631bd9993834d048eeb",
+  "bytes": 5208607,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

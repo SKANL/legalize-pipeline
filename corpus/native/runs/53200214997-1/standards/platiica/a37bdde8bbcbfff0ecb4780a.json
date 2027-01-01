@@ -1,0 +1,28 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-014-ENER-2004_2025_ultima_revision.pdf",
+  "title": "NOM-014-ENER-2004 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35341",
+  "unit": "linked standard PDF",
+  "id": "a37bdde8bbcbfff0ecb4780a",
+  "text_state": "unverified_snapshot",
+  "checksum": "b923f38e9ad80d30606126562ed36cea2d7dbc09898553f0d9dca09b8d3d351b",
+  "bytes": 9132474,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 34,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

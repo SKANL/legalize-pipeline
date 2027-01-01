@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/012-SCT-2-2017.pdf",
+  "title": "NOM-012-SCT-2-2017 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/46575",
+  "unit": "linked standard PDF",
+  "id": "d8b96e34a85ab2987d1e61a2",
+  "text_state": "unverified_snapshot",
+  "checksum": "1b8cc1e2e16e1c785b7b0ee02fdfe8494eaffb8f6d11c0ac1f900ef91370f22b",
+  "bytes": 1627151,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-023-STPS-2012_2023_ultima_revision.PDF",
+  "title": "NOM-023-STPS-2012 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35238",
+  "unit": "linked standard PDF",
+  "id": "a7b11aca098a8a97f351b756",
+  "text_state": "unverified_snapshot",
+  "checksum": "778af6ce3ba33d43cf14d72d75c5f421f10929f2c35debead8b6c330e003380e",
+  "bytes": 1105652,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 19,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

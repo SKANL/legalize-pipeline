@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-007-SESH-2010 _2021_ultima_revision.pdf",
+  "title": "NOM-007-SESH-2010 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35363",
+  "unit": "linked standard PDF",
+  "id": "b221ff63a4ef91a217e01f58",
+  "text_state": "unverified_snapshot",
+  "checksum": "8ff951856a4c3d32ac70de006d03b80e3e8184027af3f048ac107bf9f72fa670",
+  "bytes": 403183,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

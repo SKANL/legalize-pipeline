@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-034-STPS-2016_2026_ultima_revision.pdf",
+  "title": "NOM-034-STPS-2016 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45413",
+  "unit": "linked standard PDF",
+  "id": "63fe834ae4fc7c8fac9352a7",
+  "text_state": "unverified_snapshot",
+  "checksum": "45d9ce678452f4e1548ea7c44918bfe921715cddeef5cc2e88bc1db8189bdf29",
+  "bytes": 1076863,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 17,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
