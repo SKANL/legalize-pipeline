@@ -2,7 +2,7 @@ name: Mexico persisted corpus inventory
 on:
   push:
     branches: [mx-all-sources]
-    paths: ['src/legalize/fetcher/mx/inventory.py', '.github/workflows/mx-inventory.yml']
+    paths: ['corpus/native/recovery-probe/**', 'src/legalize/fetcher/mx/inventory.py', '.github/workflows/mx-inventory.yml']
   workflow_dispatch:
   workflow_run:
     workflows: [Mexico native legal source collection, Mexico Yucatan public judgments]

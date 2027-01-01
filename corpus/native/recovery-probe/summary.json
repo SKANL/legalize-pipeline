@@ -1,0 +1,30 @@
+[
+  {
+    "source": "dof",
+    "catalogue_urls": 90,
+    "previously_extracted": 0,
+    "queued": 90,
+    "attempted": 38,
+    "statuses": {
+      "extracted": 37,
+      "failed": 1
+    },
+    "pending": 53,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_diario",
+    "catalogue_urls": 2,
+    "previously_extracted": 0,
+    "queued": 2,
+    "attempted": 2,
+    "statuses": {
+      "extracted": 1,
+      "partial": 1
+    },
+    "pending": 1,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]
