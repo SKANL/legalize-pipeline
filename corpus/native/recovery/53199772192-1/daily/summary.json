@@ -1,0 +1,30 @@
+[
+  {
+    "source": "yuc_diario",
+    "catalogue_urls": 45,
+    "previously_extracted": 6,
+    "queued": 39,
+    "attempted": 39,
+    "statuses": {
+      "extracted": 39
+    },
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "dof",
+    "catalogue_urls": 2593,
+    "previously_extracted": 323,
+    "queued": 2270,
+    "attempted": 2270,
+    "statuses": {
+      "extracted": 2265,
+      "failed": 4,
+      "downloaded_only": 1
+    },
+    "pending": 5,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

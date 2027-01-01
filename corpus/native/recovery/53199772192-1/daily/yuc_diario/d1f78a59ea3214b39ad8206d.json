@@ -1,0 +1,17 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2025/2025-12-29_4.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "d1f78a59ea3214b39ad8206d",
+  "text_state": "unverified_snapshot",
+  "checksum": "4fe33dddd79d8a2e975050aeb029d3666fad021e005a42da2ef9d36507d4f296",
+  "bytes": 9140899,
+  "downloaded": true,
+  "pages": 532,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

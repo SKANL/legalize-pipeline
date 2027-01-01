@@ -1,0 +1,17 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2025/2025-12-29_3.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "8a9aaf17a9d4c333e0397bc3",
+  "text_state": "unverified_snapshot",
+  "checksum": "ed4df18da9b7010b6987a53123f93227a95dac1c0de232689f92ebf37f376d36",
+  "bytes": 4192265,
+  "downloaded": true,
+  "pages": 178,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

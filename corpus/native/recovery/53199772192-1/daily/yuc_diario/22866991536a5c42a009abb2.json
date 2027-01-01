@@ -1,0 +1,17 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2025/2025-12-15_2.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "22866991536a5c42a009abb2",
+  "text_state": "unverified_snapshot",
+  "checksum": "d63f2130b2174deab2f686638f34d13fc1c2c16d72b3dcc0b97acda0fbb6464e",
+  "bytes": 1293383,
+  "downloaded": true,
+  "pages": 46,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

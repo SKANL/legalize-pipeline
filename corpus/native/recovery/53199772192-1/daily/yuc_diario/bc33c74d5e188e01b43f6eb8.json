@@ -1,0 +1,17 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2025/2025-12-29_8.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "bc33c74d5e188e01b43f6eb8",
+  "text_state": "unverified_snapshot",
+  "checksum": "ef512405335a27ce273e6e442cd37a3d88b8e30514338e713ae421911ccb1a69",
+  "bytes": 12080391,
+  "downloaded": true,
+  "pages": 1290,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
