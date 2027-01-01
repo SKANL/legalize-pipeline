@@ -1,0 +1,54 @@
+name: Mexico multi-source collection
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['scripts/mx_sources.py', '.github/workflows/mx-sources.yml']
+  workflow_dispatch:
+    inputs:
+      end:
+        description: Last calendar date
+        default: '2026-12-31'
+      days:
+        description: Number of calendar days to discover
+        default: '7'
+      limit:
+        description: Maximum documents per source (0 = all discovered)
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: mx-all-sources
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - name: Run all source probes
+        run: |
+          python scripts/mx_sources.py --out corpus/multi-source/probe --end "${{ inputs.end || '2026-12-31' }}" --limit 3
+      - name: Commit probe documents and source summaries
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add corpus/multi-source/probe
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store Mexico source probe documents and audit'
+            git push origin HEAD:mx-all-sources
+          fi
+      - name: Collect pending sources
+        run: |
+          python scripts/mx_sources.py --out corpus/multi-source/bulk --end "${{ inputs.end || '2026-12-31' }}" --days "${{ inputs.days || '7' }}" --years 2027 2026 2025 2024 2023 --registry-pages 54 --limit "${{ inputs.limit || '0' }}" --sources dof scjn sjf scjn_buscador ojn_federal sat tfja yuc_reglamentos yuc_diario yuc_registro yuc_tsj yuc_consejo merida_registro merida_gaceta merida_ojn
+      - name: Commit bulk documents and audit
+        if: always()
+        run: |
+          git add corpus/multi-source/bulk
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store Mexico multi-source collection and audit'
+            git push origin HEAD:mx-all-sources
+          fi
