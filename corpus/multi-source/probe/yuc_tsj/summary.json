@@ -1,0 +1,16 @@
+{
+  "source": "yuc_tsj",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "No matching document links; source-specific discovery needs validation"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 3
+}

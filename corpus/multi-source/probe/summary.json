@@ -1,0 +1,276 @@
+[
+  {
+    "source": "diputados",
+    "discovered": 321,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "dof",
+    "discovered": 79,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "scjn",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "sjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "scjn_buscador",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bj.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "ojn_federal",
+    "discovered": 43,
+    "attempted": 3,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "sat",
+    "discovered": 185,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "tfja",
+    "discovered": 58,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_constitucion",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_leyes",
+    "discovered": 1215,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_codigos",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_reglamentos",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_diario",
+    "discovered": 5,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_registro",
+    "discovered": 20,
+    "attempted": 3,
+    "downloaded": 3,
+    "extracted": 3,
+    "statuses": {
+      "extracted": 3
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_tsj",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No matching document links; source-specific discovery needs validation"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "yuc_consejo",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No matching document links; source-specific discovery needs validation"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "merida_registro",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /regulaciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7f6d006757f0>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "merida_gaceta",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 3
+  },
+  {
+    "source": "merida_ojn",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "HTTPSConnectionPool(host='compilacion.ordenjuridico.gob.mx', port=443): Max retries exceeded with url: /combomun.php?idEdo=31 (Caused by ConnectTimeoutError(<HTTPSConnection(host='compilacion.ordenjuridico.gob.mx', port=443) at 0x7f6cfeb7b3e0>, 'Connection to compilacion.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 3
+  }
+]

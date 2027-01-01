@@ -1,0 +1,16 @@
+{
+  "source": "merida_registro",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /regulaciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7f6d006757f0>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 3
+}

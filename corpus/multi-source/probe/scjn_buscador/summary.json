@@ -1,0 +1,16 @@
+{
+  "source": "scjn_buscador",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "403 Client Error: Forbidden for url: https://bj.scjn.gob.mx/"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 3
+}

@@ -1,0 +1,13 @@
+{
+  "source": "diputados",
+  "discovered": 321,
+  "attempted": 3,
+  "downloaded": 3,
+  "extracted": 3,
+  "statuses": {
+    "extracted": 3
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 3
+}
