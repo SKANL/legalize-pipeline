@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/09/Rev_TFJA_Sep_2022.pdf",
+  "title": "Septiembre de 2022 No. 9",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "04fdad70b97f9fb55edb9860",
+  "text_state": "unverified_snapshot",
+  "checksum": "26c6a03d77a996138bcd21dfe12a2459ebdd229f0653e5bd07986333b0b22fa8",
+  "bytes": 2717428,
+  "downloaded": true,
+  "pages": 590,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

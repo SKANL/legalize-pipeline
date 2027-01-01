@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/06/Rev_TFJA_Jun_2024.pdf",
+  "title": "Junio de 2024 No. 30",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "d8cf984bf5f637eff73f7b92",
+  "text_state": "unverified_snapshot",
+  "checksum": "74ea6fc71fd28d007f45499ec68b35246c191fa50fceca916d30bbcbc011531b",
+  "bytes": 1476809,
+  "downloaded": true,
+  "pages": 273,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

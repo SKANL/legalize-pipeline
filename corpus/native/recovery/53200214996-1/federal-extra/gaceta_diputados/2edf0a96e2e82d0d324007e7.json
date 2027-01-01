@@ -1,0 +1,20 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2024/sep/20240918-C.pdf",
+  "title": "Anexo C",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2024/sep/gp66_age1primero.html",
+  "preserve_original": true,
+  "id": "2edf0a96e2e82d0d324007e7",
+  "text_state": "unverified_snapshot",
+  "checksum": "5fd218608e44b7ca14b9de689c2745047f44b200bcfcccc61bdc12086987ba6f",
+  "bytes": 906728,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 6,
+  "ocr_unreadable_pages": [
+    7
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

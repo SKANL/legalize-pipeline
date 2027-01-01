@@ -1,0 +1,68 @@
+[
+  {
+    "source": "tfja",
+    "catalogue_urls": 58,
+    "previously_extracted": 0,
+    "queued": 58,
+    "attempted": 58,
+    "statuses": {
+      "partial": 47,
+      "extracted": 11
+    },
+    "pending": 47,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "scjn_sentencias",
+    "catalogue_urls": 20,
+    "previously_extracted": 20,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sjf_gaceta",
+    "catalogue_urls": 16,
+    "previously_extracted": 0,
+    "queued": 16,
+    "attempted": 16,
+    "statuses": {
+      "partial": 16
+    },
+    "pending": 16,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "banxico",
+    "catalogue_urls": 665,
+    "previously_extracted": 631,
+    "queued": 34,
+    "attempted": 34,
+    "statuses": {
+      "extracted": 26,
+      "partial": 8
+    },
+    "pending": 8,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "gaceta_diputados",
+    "catalogue_urls": 21,
+    "previously_extracted": 0,
+    "queued": 21,
+    "attempted": 21,
+    "statuses": {
+      "partial": 18,
+      "extracted": 3
+    },
+    "pending": 18,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

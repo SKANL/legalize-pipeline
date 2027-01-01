@@ -1,0 +1,18 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1839-78/{F8D5CAEA-38E6-E6D2-DF9F-C5A9DE08B00A}.pdf",
+  "title": "Circular 1839/78",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1839-78/emision-nuevo-billete-1000-di.html",
+  "preserve_original": true,
+  "id": "6ef6df109b2383ef6f3f3088",
+  "text_state": "unverified_snapshot",
+  "checksum": "58bcc7378eb931ef08c6f204551dbd96e8c23e5d8c327c330b57beae78b5e8fc",
+  "bytes": 675408,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 7,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

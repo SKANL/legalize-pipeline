@@ -1,0 +1,18 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1847-79/{7C8CA9F3-04E6-8172-7B00-36E23291E109}.pdf",
+  "title": "Circular 1847/79",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1847-79/emision-nuevo-billete-500-dis.html",
+  "preserve_original": true,
+  "id": "41e1119a9a479e9d304cf7ec",
+  "text_state": "unverified_snapshot",
+  "checksum": "34df84325b6c76310c8cc216efc32ba88b9f151d6fea7fc3676aa0acba3c8f27",
+  "bytes": 635319,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 7,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2023/12/Rev_TFJA_Dic_2023.pdf",
+  "title": "Diciembre de 2023 No. 24",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "fd2f2407e07a09e226f15f36",
+  "text_state": "unverified_snapshot",
+  "checksum": "2f4feebab9c8d62ad39f1432cc380b46ffc6a3d6cf5cb88607fdabb2b47a859b",
+  "bytes": 1949392,
+  "downloaded": true,
+  "pages": 430,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

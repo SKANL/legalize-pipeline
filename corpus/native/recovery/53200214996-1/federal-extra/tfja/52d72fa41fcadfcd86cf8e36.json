@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/08/Rev_TFJA_Ago_2026.pdf",
+  "title": "Agosto de 2026 No. 54",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "52d72fa41fcadfcd86cf8e36",
+  "text_state": "unverified_snapshot",
+  "checksum": "381adfc48f1e086678ff3dfff75fb83af15d5e7167773affcc40bd4d1425bed7",
+  "bytes": 7839931,
+  "downloaded": true,
+  "pages": 97,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1932-85/{8C4B3A40-57EB-B4B9-D067-AE0C8211F669}.pdf",
+  "title": "Circular 1932/85",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1932-85/nuevo-billete-20-000-pesos-en.html",
+  "preserve_original": true,
+  "id": "4d089573970ac92a63e99c0f",
+  "text_state": "unverified_snapshot",
+  "checksum": "5b04dcee5058586c880ba77ac4a6a336480e14473b56a40ab908008f02bd9e4e",
+  "bytes": 565480,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 6,
+  "ocr_unreadable_pages": [
+    7
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

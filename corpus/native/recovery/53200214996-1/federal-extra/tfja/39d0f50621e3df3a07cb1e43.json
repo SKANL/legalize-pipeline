@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2023/09/Rev_TFJA_Sep_2023.pdf",
+  "title": "Septiembre de 2023 No. 21",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "39d0f50621e3df3a07cb1e43",
+  "text_state": "unverified_snapshot",
+  "checksum": "bfc6dae94d756ac01875cedd9fa2e92cb9642cf99bed12af9901b6102c6c80de",
+  "bytes": 1711334,
+  "downloaded": true,
+  "pages": 453,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

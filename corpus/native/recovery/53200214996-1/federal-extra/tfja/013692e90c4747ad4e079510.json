@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/10/Rev_TFJA_Oct_2026.pdf",
+  "title": "Octubre de 2026 No. 56",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "013692e90c4747ad4e079510",
+  "text_state": "unverified_snapshot",
+  "checksum": "108218c7807e6135dbc2bef80c3401aba8fc54bb6c36ae787da0adbf252dc772",
+  "bytes": 11044366,
+  "downloaded": true,
+  "pages": 174,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

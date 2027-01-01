@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/rev_tfja_202612.pdf",
+  "title": "Diciembre de 2026 No. 58",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "a6fc9ab714ff34dcfade19a4",
+  "text_state": "unverified_snapshot",
+  "checksum": "42d34c68cb1a12579fe45045661157ed32eedc5433210a4a69c9996eb412d53e",
+  "bytes": 8980132,
+  "downloaded": true,
+  "pages": 339,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

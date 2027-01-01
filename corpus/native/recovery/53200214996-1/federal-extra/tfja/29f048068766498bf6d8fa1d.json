@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/07/Rev_TFJA_Jul_2026.pdf",
+  "title": "Julio de 2026 No. 53",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "29f048068766498bf6d8fa1d",
+  "text_state": "unverified_snapshot",
+  "checksum": "ee96580ead2f44859b97017caf80f1ba67c2db8718dc553ddcdca5593d59a702",
+  "bytes": 8443909,
+  "downloaded": true,
+  "pages": 170,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

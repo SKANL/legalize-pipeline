@@ -1,0 +1,13 @@
+{
+  "source": "sjf_gaceta",
+  "catalogue_urls": 16,
+  "previously_extracted": 0,
+  "queued": 16,
+  "attempted": 16,
+  "statuses": {
+    "partial": 16
+  },
+  "pending": 16,
+  "errors": [],
+  "coverage": "unverified"
+}

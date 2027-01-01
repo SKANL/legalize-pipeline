@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/06/Rev_TFJA_Jun_Jul_2025.pdf",
+  "title": "Junio–julio de 2025 No. 42",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "847a7eadb0c777509f7c1148",
+  "text_state": "unverified_snapshot",
+  "checksum": "b0c76caeb9d5a9299d92796bc1d3cbf476e3e818f07e3a95cd820404aa3b70ff",
+  "bytes": 4685705,
+  "downloaded": true,
+  "pages": 680,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

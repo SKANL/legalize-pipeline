@@ -1,0 +1,17 @@
+{
+  "file": "2524dec0ca14c7086009297d.pdf",
+  "bytes": 43040960,
+  "sha256": "c2a2c66be708cf797bb23000d33dd47ef22b95030e97d12959ba9a98b0f2a94b",
+  "parts": [
+    {
+      "name": "000001.part",
+      "bytes": 41943040,
+      "sha256": "1730da72bf77358760611eb7d3ff863a43b49e03d55665f90d0e80359e7200cf"
+    },
+    {
+      "name": "000002.part",
+      "bytes": 1097920,
+      "sha256": "ae0261eca0c41b4b80ff461473f8d94e6a9fc65463ca58a1a780fe0dae7833fa"
+    }
+  ]
+}

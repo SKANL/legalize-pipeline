@@ -1,0 +1,18 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2024/sep/20240906-D.pdf",
+  "title": "Anexo D",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2024/sep/DoctosConstLXVI.html",
+  "preserve_original": true,
+  "id": "a136919e26bfa5d37c0409b9",
+  "text_state": "unverified_snapshot",
+  "checksum": "a1a62ed3466af77d5672f1e5d951f5d63f737f77e9060082da899fded580aab1",
+  "bytes": 988950,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

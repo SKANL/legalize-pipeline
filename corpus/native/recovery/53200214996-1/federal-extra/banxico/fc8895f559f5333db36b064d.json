@@ -1,0 +1,18 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1995-92/{482D33D0-C6D4-1200-E103-AE7FE3051EAD}.pdf",
+  "title": "Circular 1995/92",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-1995-92/emision-nuevos-billetes-dispo.html",
+  "preserve_original": true,
+  "id": "fc8895f559f5333db36b064d",
+  "text_state": "unverified_snapshot",
+  "checksum": "c16a4ec17bd25fbbeb5353f02c4e246bfc8da399daffcd2cd8505c4ace68a00e",
+  "bytes": 401630,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

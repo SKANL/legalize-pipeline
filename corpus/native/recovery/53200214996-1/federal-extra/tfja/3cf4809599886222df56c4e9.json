@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/04/Rev_TFJA_Abr_2026.pdf",
+  "title": "Abril de 2026 No. 50",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "3cf4809599886222df56c4e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "ae0b0d2eb8265af50ef5ef4ef1718f446839fa1ed619c9165584eef3d494da6f",
+  "bytes": 2299123,
+  "downloaded": true,
+  "pages": 337,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

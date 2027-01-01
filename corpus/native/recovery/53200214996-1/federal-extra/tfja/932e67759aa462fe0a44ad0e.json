@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/06/Rev_TFJA_Jun_2022.pdf",
+  "title": "Junio de 2022 No. 6",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "932e67759aa462fe0a44ad0e",
+  "text_state": "unverified_snapshot",
+  "checksum": "faae75a5b4c60ca11363d17ea7f895694dec0217d1fcd2ba9400171aa3b76aa6",
+  "bytes": 3539866,
+  "downloaded": true,
+  "pages": 554,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2023/01/Rev_TFJA_Ene_2023.pdf",
+  "title": "Enero de 2023 No. 13",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "2524dec0ca14c7086009297d",
+  "text_state": "unverified_snapshot",
+  "checksum": "c2a2c66be708cf797bb23000d33dd47ef22b95030e97d12959ba9a98b0f2a94b",
+  "bytes": 43040960,
+  "downloaded": true,
+  "pages": 665,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

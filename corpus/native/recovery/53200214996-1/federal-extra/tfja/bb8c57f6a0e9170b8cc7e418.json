@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/02/Rev_TFJA_Feb_2024.pdf",
+  "title": "Febrero de 2024 No. 26",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "bb8c57f6a0e9170b8cc7e418",
+  "text_state": "unverified_snapshot",
+  "checksum": "aed5d489708fb8d76fdbfc45439f7c1a7272dad0593fa68615028633a398adfa",
+  "bytes": 2620399,
+  "downloaded": true,
+  "pages": 567,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

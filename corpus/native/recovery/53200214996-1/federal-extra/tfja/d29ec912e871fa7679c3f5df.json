@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/09/Rev_TFJA_Sep_2026.pdf",
+  "title": "Septiembre de 2026 No. 55",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "d29ec912e871fa7679c3f5df",
+  "text_state": "unverified_snapshot",
+  "checksum": "303d95632a1dd4c64a5bb04e3b354eebde4726f594b3ea1f5d44727feaf763a7",
+  "bytes": 10023388,
+  "downloaded": true,
+  "pages": 249,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "banxico",
+  "catalogue_urls": 665,
+  "previously_extracted": 631,
+  "queued": 34,
+  "attempted": 34,
+  "statuses": {
+    "extracted": 26,
+    "partial": 8
+  },
+  "pending": 8,
+  "errors": [],
+  "coverage": "unverified"
+}

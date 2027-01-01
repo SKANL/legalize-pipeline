@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/05/Rev_TFJA_May_2026.pdf",
+  "title": "Mayo de 2026 No. 51",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "e9e1e2b439da4dcefb3973ff",
+  "text_state": "unverified_snapshot",
+  "checksum": "a60bf09950676664bd56bdc15a4eb512d36bf6d036ed2e97160ad73afb2d6869",
+  "bytes": 8413752,
+  "downloaded": true,
+  "pages": 214,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

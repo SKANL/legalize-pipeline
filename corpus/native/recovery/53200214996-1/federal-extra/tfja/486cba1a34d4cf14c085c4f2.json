@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/05/Rev_TFJA_May_2022.pdf",
+  "title": "Mayo de 2022 No. 5",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "486cba1a34d4cf14c085c4f2",
+  "text_state": "unverified_snapshot",
+  "checksum": "4d0c3555b847d7ed08e86b5d6efd8f6f280aa84aed52a613e3cfad9b6caca7d9",
+  "bytes": 3594448,
+  "downloaded": true,
+  "pages": 621,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

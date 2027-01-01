@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/10/Rev_TFJA_Oct_2024.pdf",
+  "title": "Octubre de 2024 No. 34",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "536b76c694111b418efd4c3b",
+  "text_state": "unverified_snapshot",
+  "checksum": "18d7c66e92e79d799ab304a065554aadd801b880b08d8538cbeaff455f48ad79",
+  "bytes": 4542197,
+  "downloaded": true,
+  "pages": 821,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

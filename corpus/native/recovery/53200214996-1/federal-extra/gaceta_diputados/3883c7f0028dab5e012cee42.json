@@ -1,0 +1,20 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2024/sep/20240902-E.pdf",
+  "title": "Anexo E",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2024/sep/gp66_age1primero.html",
+  "preserve_original": true,
+  "id": "3883c7f0028dab5e012cee42",
+  "text_state": "unverified_snapshot",
+  "checksum": "3d6f5652880ed31475e5af02bef5a4186107d5eb919e4059c86142b62b2d70eb",
+  "bytes": 5545075,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 22,
+  "ocr_unreadable_pages": [
+    23
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

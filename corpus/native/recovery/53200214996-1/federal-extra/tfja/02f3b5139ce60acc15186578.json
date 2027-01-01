@@ -1,0 +1,17 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2026/11/Rev_TFJA_Nov_2026.pdf",
+  "title": "Noviembre de 2026 No. 57",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "02f3b5139ce60acc15186578",
+  "text_state": "unverified_snapshot",
+  "checksum": "90a726ae3d3b9c28566c3d8cfc3a135d82bc1c8692d994d8d4d2f62759321260",
+  "bytes": 11853496,
+  "downloaded": true,
+  "pages": 395,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

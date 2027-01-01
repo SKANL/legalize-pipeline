@@ -1,0 +1,22 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2025/sep/20250923-F.pdf",
+  "title": "Anexo F",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2025/sep/gp66_age2primero.html",
+  "preserve_original": true,
+  "id": "752e2e0709bac71c7c1de327",
+  "text_state": "unverified_snapshot",
+  "checksum": "031cd20a4d447083a62dbeff28e0c0f6a4c83472e5c7c69e171bce6dc7d05f61",
+  "bytes": 6929530,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 28,
+  "ocr_unreadable_pages": [
+    27,
+    28,
+    29
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
