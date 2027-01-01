@@ -1,0 +1,14 @@
+{
+  "source": "dof",
+  "catalogue_urls": 325,
+  "previously_extracted": 323,
+  "queued": 2,
+  "attempted": 2,
+  "statuses": {
+    "failed": 1,
+    "downloaded_only": 1
+  },
+  "pending": 2,
+  "errors": [],
+  "coverage": "unverified"
+}

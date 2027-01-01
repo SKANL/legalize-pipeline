@@ -1,0 +1,15 @@
+{
+  "source": "sat",
+  "catalogue_urls": 508,
+  "previously_extracted": 489,
+  "queued": 19,
+  "attempted": 19,
+  "statuses": {
+    "partial": 10,
+    "extracted": 8,
+    "failed": 1
+  },
+  "pending": 11,
+  "errors": [],
+  "coverage": "unverified"
+}

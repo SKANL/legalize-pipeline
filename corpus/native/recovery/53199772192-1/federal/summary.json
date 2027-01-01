@@ -1,0 +1,55 @@
+[
+  {
+    "source": "ojn_federal",
+    "catalogue_urls": 480,
+    "previously_extracted": 436,
+    "queued": 44,
+    "attempted": 44,
+    "statuses": {
+      "failed": 44
+    },
+    "pending": 44,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sat",
+    "catalogue_urls": 508,
+    "previously_extracted": 489,
+    "queued": 19,
+    "attempted": 19,
+    "statuses": {
+      "partial": 10,
+      "extracted": 8,
+      "failed": 1
+    },
+    "pending": 11,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "dof",
+    "catalogue_urls": 325,
+    "previously_extracted": 323,
+    "queued": 2,
+    "attempted": 2,
+    "statuses": {
+      "failed": 1,
+      "downloaded_only": 1
+    },
+    "pending": 2,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "diputados",
+    "catalogue_urls": 321,
+    "previously_extracted": 321,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]
