@@ -267,13 +267,13 @@
     },
     {
       "source": "platiica",
-      "recorded_urls": 31,
-      "downloaded": 31,
-      "extracted": 31,
+      "recorded_urls": 1107,
+      "downloaded": 1097,
+      "extracted": 1076,
       "alternative_extracted": 0,
       "alternative_recorded_urls": 0,
-      "catalogue_urls": 31,
-      "catalogue_not_extracted": 0,
+      "catalogue_urls": 3959,
+      "catalogue_not_extracted": 2883,
       "coverage": "unverified"
     },
     {
