@@ -404,6 +404,27 @@
       "attribution": "> Font: Butlletí Oficial del Principat d'Andorra (BOPA) — Govern del Principat d'Andorra i Consell General (https://www.bopa.ad/). Els textos oficials estan exclosos de la protecció del dret d'autor segons l'article 4.2 de la Llei sobre drets d'autor i drets veïns (1999). Aquest repositori és un mirall **no oficial**; el BOPA continua sent l'única font autèntica de la legislació andorrana.",
       "notes": "## Limitacions conegudes\n\n- L'API `GetDocumentsByBOPA` està limitada a 132 resultats per butlletí independentment del total real; els organismes objectiu (02. Consell General, 03. Govern) ocupen els primers llocs de l'ordre, de manera que rarament queden truncats.\n- Coexisteixen dos formats HTML d'origen: el modern (InDesign, ≈2015 endavant) amb classes CSS semàntiques i alta fidelitat, i el llegat (1989–≈2014) en text pla amb només salts de línia, de fidelitat inferior (la Constitució de 1993 és en format llegat).\n- El BOPA no publica textos consolidats: cada document publicat és una unitat legal autònoma. Per tant, cada modificació es publica com a norma independent i no com a refosa del text original."
     },
+    "mx": {
+      "code": "mx",
+      "name": "México",
+      "language": "es",
+      "source_name": "Cámara de Diputados, Congreso de Yucatán y Ayuntamiento de Mérida",
+      "source_urls": [
+        "Leyes federales: https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+        "Congreso de Yucatán: https://www.congresoyucatan.gob.mx/legislacion/leyes",
+        "Gaceta de Mérida: https://www.merida.gob.mx/gaceta/"
+      ],
+      "data_license": "Textos legislativos oficiales: artículo 14, fracción VIII, de la Ley Federal del Derecho de Autor. Otros materiales y derechos de terceros deben evaluarse por fuente; no se concede una licencia general sobre ellos.",
+      "scope": "Piloto de extracción de capas de texto de documentos oficiales federales, estatales y municipales; cobertura, fidelidad y vigencia no certificadas.",
+      "norm_types": [
+        {
+          "label": "Leyes, códigos y reglamentos",
+          "note": "Instantáneas de documentos oficiales, no reconstrucción histórica."
+        }
+      ],
+      "attribution": "Fuente oficial de cada documento indicada en sus metadatos.",
+      "notes": "Los textos as-enacted no incorporan reformas posteriores. Consultar siempre el documento oficial."
+    },
     "ar": {
       "code": "ar",
       "name": "Argentina",
