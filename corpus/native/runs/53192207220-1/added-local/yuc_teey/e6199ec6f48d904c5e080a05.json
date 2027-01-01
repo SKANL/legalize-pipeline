@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0022018-xsb2etub17.pdf",
+  "title": "JDC JDC-002-2018 DANIEL GREGORIO CAMPOS ORTEGA COMISIÓN DE JUSTICIA DEL PARTIDO ACCIÓN NACIONAL 13-04-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=12",
+  "id": "e6199ec6f48d904c5e080a05",
+  "text_state": "unverified_snapshot",
+  "checksum": "74be0b88e84ad98bd979ba52c045cfeb2a4f665906ca1f0ebacebf2c2cfeccd2",
+  "bytes": 593681,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "status": "extracted"
+}

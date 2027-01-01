@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0162018-kttk2kwbw.pdf",
+  "title": "JDC JDC-016-2018 GAS PAR MELCHOR BAL TAZAR PENICHE HERRERA CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. 09-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=2",
+  "id": "23560331c02fd2fd80724d88",
+  "text_state": "unverified_snapshot",
+  "checksum": "d0e54e6f5172a666cab88200eaac6b65edf39dd7372b749b11e0645919ad4911",
+  "bytes": 1088716,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 22,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "status": "extracted"
+}

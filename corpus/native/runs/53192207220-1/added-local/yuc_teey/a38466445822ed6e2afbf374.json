@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES172015-bphfrcj8a.pdf",
+  "title": "PES PES-17-2015 ALDO ISMAEL DÍAZ NOVELO, REPRESENTANTE PROPIETARIO DEL PARTIDO ACCIÓN NACIONAL PARTIDO REVOLUCIONARIO INSTITUCIONAL Y EL C. JORGE LUIS ESQUIVEL MILLET 29-05-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=8",
+  "id": "a38466445822ed6e2afbf374",
+  "text_state": "unverified_snapshot",
+  "checksum": "e797e3a591a92118053defa700da027fc9fed481bffcaf80794de94c9d838968",
+  "bytes": 757562,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "status": "extracted"
+}

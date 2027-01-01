@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0092019-v1r6l79kle.pdf",
+  "title": "JDC JDC-009-2019 BRENDA GUADALUPE MOGUEL AGUILAR. COMISIÓN NACIONAL DE JUSTICIA PARTIDARIA DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL 23-05-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019&results=10&search=&page=3",
+  "id": "fbca24229a81375933bd9560",
+  "text_state": "unverified_snapshot",
+  "checksum": "223c3180e2594207e84026bd0b1dd22236f5c71d6516c481d8a8c63f89567dca",
+  "bytes": 450530,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

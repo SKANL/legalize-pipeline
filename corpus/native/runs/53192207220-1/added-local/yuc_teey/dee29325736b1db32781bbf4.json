@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN522015YACUMULADOS-oij08kntl.pdf",
+  "title": "RIN RIN-52-2015 PARTIDO ACCIÓN NACIONAL Y OTROS CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 24-07-2015 Y ACUMULADOS: JDC-17-2015, JDC-13-2015, JDC-12-2015, JDC-16-2015 Y JDC-15-2015 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=2",
+  "id": "dee29325736b1db32781bbf4",
+  "text_state": "unverified_snapshot",
+  "checksum": "39b931e4e3dccf8efdead5bb36e4cc6a19c2ff4406b41a92fbd69004a150a670",
+  "bytes": 2060841,
+  "downloaded": true,
+  "pages": 42,
+  "empty_pages": 42,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    42
+  ],
+  "status": "extracted"
+}

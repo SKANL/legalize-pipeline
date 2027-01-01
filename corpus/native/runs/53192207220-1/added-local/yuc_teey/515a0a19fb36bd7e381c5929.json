@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0052018-ie09izxb3k.pdf",
+  "title": "RIN RIN-005-2018 PARTIDO ACCIÓN NACIONAL CONSEJO MUNICIPAL ELECTORAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, DEL MUNICIPIO DE TIXKOKOB, YUCATÁN. 08-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=2",
+  "id": "515a0a19fb36bd7e381c5929",
+  "text_state": "unverified_snapshot",
+  "checksum": "649c08722a374763ef5442036b5f79cda5860a4e074ad823f77c7a77e15da7cc",
+  "bytes": 1031971,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "status": "extracted"
+}

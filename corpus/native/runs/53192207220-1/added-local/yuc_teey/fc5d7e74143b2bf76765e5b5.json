@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES132015-v6sngs0yt8.pdf",
+  "title": "PES PES-13-2015 ALDO ISMAEL DÍAZ NOVELO, REPRESENTANTE PROPIETARIO DEL PARTIDO ACCIÓN NACIONAL, ANTE EL ÓRGANO ELECTORAL PARTIDO REVOLUCIONARIO INSTITUCIONAL Y JESSICA SAIDEN QUIROZ 21-05-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=8",
+  "id": "fc5d7e74143b2bf76765e5b5",
+  "text_state": "unverified_snapshot",
+  "checksum": "79c817624d3bcb4148d945e07d36cf48dec19655be0f58fad1d3b7941bf261ca",
+  "bytes": 818709,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "status": "extracted"
+}

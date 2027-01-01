@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0322018-fp2mr4nf7p.pdf",
+  "title": "PES PES-032-2018 RITA DE LA CRUZ FARJAT VÁZQUEZ. MARÍA EUGENIA NUÑEZ ZAPATA, JUAN EllAS CHAlA SHAADI Y ALBERTO ARJONA ORDAZ. PARTIDO ACCION NACIONAL, PARTIDO MOVIMIENTO CIUDADANO, JORGE ENRIQUE PÉREZ PARRA, PRESIDENTE MUNICIPAL DE CONKAL, YUCATÁN. 22-06-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=8",
+  "id": "edd2fdcf64ccd65a1fe1a2ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "c50e8063a787ed35261fbda999d0536dccc1dc409de0b97c96e835bb0a40f0f6",
+  "bytes": 2124820,
+  "downloaded": true,
+  "pages": 52,
+  "empty_pages": 52,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    52
+  ],
+  "status": "extracted"
+}

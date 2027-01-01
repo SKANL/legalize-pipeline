@@ -1,0 +1,25 @@
+{
+  "source": "yuc_tja",
+  "discovered": 8,
+  "attempted": 8,
+  "downloaded": 8,
+  "extracted": 8,
+  "statuses": {
+    "extracted": 8
+  },
+  "errors": [
+    {
+      "scope": "https://tjay.org.mx/acuerdos-del-tribunal/",
+      "error": "403 Client Error: Forbidden for url: https://tjay.org.mx/acuerdos-del-tribunal/"
+    },
+    {
+      "scope": "https://tjay.org.mx/consulta-boletin/",
+      "error": "403 Client Error: Forbidden for url: https://tjay.org.mx/consulta-boletin/"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 8,
+  "interrupted": false,
+  "pending": 0
+}

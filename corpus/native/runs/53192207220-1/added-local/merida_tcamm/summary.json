@@ -1,0 +1,25 @@
+{
+  "source": "merida_tcamm",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 1,
+  "extracted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "errors": [
+    {
+      "scope": "https://tcamm.gob.mx/es/acuerdo-gaceta-no-2006-8-12-2022/",
+      "error": "403 Client Error: Forbidden for url: https://tcamm.gob.mx/es/acuerdo-gaceta-no-2006-8-12-2022/"
+    },
+    {
+      "scope": "https://tcamm.gob.mx/es/",
+      "error": "403 Client Error: Forbidden for url: https://tcamm.gob.mx/es/"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 1,
+  "interrupted": false,
+  "pending": 0
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN222015SENTENCIAKINCHIL-ubr0z487tv.pdf",
+  "title": "RIN RIN-22-2015 PAN Consejo Municipal del IEPAC (Kinchil) 30-06-2015 Nulidad del cómputo municipal de Kinchil , Yuc. Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=6",
+  "id": "27d3ecc8ad3f89afefef5121",
+  "text_state": "unverified_snapshot",
+  "checksum": "ccbb8abd9c81cd34d2d4ea5999ce8343ae6ee462b5775b35a8e069a58f3729c3",
+  "bytes": 872302,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 40,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    18,
+    20,
+    36
+  ],
+  "status": "extracted"
+}
