@@ -1,0 +1,16 @@
+{
+  "source": "senado",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+      "error": "403 Client Error: Forbidden for url: https://www.senado.gob.mx/66/gaceta_del_senado"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0
+}

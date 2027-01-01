@@ -1,0 +1,16 @@
+{
+  "source": "tfca",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "https://www.tfca.gob.mx/",
+      "error": "HTTPSConnectionPool(host='www.tfca.gob.mx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tfca.gob.mx'. (_ssl.c:1011)\")))"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0
+}

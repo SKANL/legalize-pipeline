@@ -1,0 +1,187 @@
+[
+  {
+    "source": "cjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "tepjf",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [
+      {
+        "scope": "https://www.te.gob.mx/buscador/",
+        "error": "Access challenge returned instead of source content"
+      },
+      {
+        "scope": "https://www.te.gob.mx/JusticiaElectoralDigital/",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "sre",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 1
+    },
+    "errors": [
+      {
+        "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "platiica",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "agrarios",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 1
+    },
+    "errors": [
+      {
+        "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+        "error": "HTTPSConnectionPool(host='www.tribunalesagrarios.gob.mx', port=443): Max retries exceeded with url: /ta/?page_id=1027 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "tfca",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "https://www.tfca.gob.mx/",
+        "error": "HTTPSConnectionPool(host='www.tfca.gob.mx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tfca.gob.mx'. (_ssl.c:1011)\")))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "prodecon",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 1
+    },
+    "errors": [
+      {
+        "scope": "https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",
+        "error": "403 Client Error: Forbidden for url: https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "banxico",
+    "discovered": 665,
+    "attempted": 665,
+    "downloaded": 665,
+    "extracted": 665,
+    "statuses": {
+      "extracted": 665
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "cnbv",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+        "error": "HTTPSConnectionPool(host='cnbv.gob.mx', port=443): Max retries exceeded with url: /Paginas/NORMATIVIDAD.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "senado",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+        "error": "403 Client Error: Forbidden for url: https://www.senado.gob.mx/66/gaceta_del_senado"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "gaceta_diputados",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No verified document links; interactive catalogue or parser pending"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  }
+]

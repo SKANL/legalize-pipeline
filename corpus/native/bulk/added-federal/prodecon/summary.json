@@ -1,0 +1,18 @@
+{
+  "source": "prodecon",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {
+    "failed": 1
+  },
+  "errors": [
+    {
+      "scope": "https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",
+      "error": "403 Client Error: Forbidden for url: https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0
+}

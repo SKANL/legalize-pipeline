@@ -1,0 +1,13 @@
+{
+  "source": "banxico",
+  "discovered": 665,
+  "attempted": 665,
+  "downloaded": 665,
+  "extracted": 665,
+  "statuses": {
+    "extracted": 665
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}
