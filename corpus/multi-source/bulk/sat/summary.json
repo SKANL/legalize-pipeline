@@ -1,0 +1,15 @@
+{
+  "source": "sat",
+  "discovered": 508,
+  "attempted": 508,
+  "downloaded": 507,
+  "extracted": 493,
+  "statuses": {
+    "extracted": 493,
+    "failed": 1,
+    "downloaded_only": 14
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}

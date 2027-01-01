@@ -1,0 +1,9 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=qz32hj7r",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "id": "c7150119e0acd0b2dcc078bd",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.yucatan.gob.mx', port=443): Read timed out. (read timeout=45)"
+}

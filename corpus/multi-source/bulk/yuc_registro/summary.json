@@ -1,0 +1,15 @@
+{
+  "source": "yuc_registro",
+  "discovered": 1067,
+  "attempted": 1067,
+  "downloaded": 1045,
+  "extracted": 996,
+  "statuses": {
+    "extracted": 996,
+    "failed": 22,
+    "downloaded_only": 49
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0
+}

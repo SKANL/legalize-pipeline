@@ -1,0 +1,232 @@
+[
+  {
+    "source": "dof",
+    "discovered": 325,
+    "attempted": 325,
+    "downloaded": 324,
+    "extracted": 323,
+    "statuses": {
+      "extracted": 323,
+      "downloaded_only": 1,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "scjn",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "sjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://sjf2.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "scjn_buscador",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bj.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "ojn_federal",
+    "discovered": 43,
+    "attempted": 43,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {
+      "failed": 43
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "sat",
+    "discovered": 508,
+    "attempted": 508,
+    "downloaded": 507,
+    "extracted": 493,
+    "statuses": {
+      "extracted": 493,
+      "failed": 1,
+      "downloaded_only": 14
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "tfja",
+    "discovered": 58,
+    "attempted": 58,
+    "downloaded": 58,
+    "extracted": 58,
+    "statuses": {
+      "extracted": 58
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "yuc_reglamentos",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "yuc_diario",
+    "discovered": 6,
+    "attempted": 6,
+    "downloaded": 6,
+    "extracted": 6,
+    "statuses": {
+      "extracted": 6
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "yuc_registro",
+    "discovered": 1067,
+    "attempted": 1067,
+    "downloaded": 1045,
+    "extracted": 996,
+    "statuses": {
+      "extracted": 996,
+      "failed": 22,
+      "downloaded_only": 49
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "yuc_tsj",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No matching document links; source-specific discovery needs validation"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "yuc_consejo",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "No matching document links; source-specific discovery needs validation"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "merida_registro",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /regulaciones (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7f689ca195b0>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "merida_gaceta",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [
+      {
+        "scope": "official index",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  },
+  {
+    "source": "merida_ojn",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "HTTPSConnectionPool(host='compilacion.ordenjuridico.gob.mx', port=443): Max retries exceeded with url: /combomun.php?idEdo=31 (Caused by ConnectTimeoutError(<HTTPSConnection(host='compilacion.ordenjuridico.gob.mx', port=443) at 0x7f689fbcefc0>, 'Connection to compilacion.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0
+  }
+]

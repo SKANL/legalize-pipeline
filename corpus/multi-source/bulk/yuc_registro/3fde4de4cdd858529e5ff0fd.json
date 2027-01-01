@@ -1,0 +1,15 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=ecaaf37b",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "id": "3fde4de4cdd858529e5ff0fd",
+  "text_state": "unverified_snapshot",
+  "document_url": "https://www.yucatan.gob.mx/docs/regulaciones/ecaaf37b.pdf",
+  "checksum": "acc837c103348ec78e5dc03839975203fb1add41a38d1fd3f5ad7e97609fd853",
+  "bytes": 1224208,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 13,
+  "status": "downloaded_only",
+  "error": "No extractable text"
+}

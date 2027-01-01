@@ -1,0 +1,18 @@
+{
+  "source": "merida_gaceta",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 1,
+  "extracted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "errors": [
+    {
+      "scope": "official index",
+      "error": "Access challenge returned instead of source content"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0
+}

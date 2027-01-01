@@ -1,0 +1,9 @@
+{
+  "url": "http://www.ordenjuridico.gob.mx/Federal/Combo/L-59.pdf",
+  "title": "Ley de Protección al Ahorro Bancario",
+  "kind": "pdf",
+  "id": "bed453cd0189770865507582",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPConnectionPool(host='www.ordenjuridico.gob.mx', port=80): Max retries exceeded with url: /Federal/Combo/L-59.pdf (Caused by ConnectTimeoutError(<HTTPConnection(host='www.ordenjuridico.gob.mx', port=80) at 0x7f689fbceff0>, 'Connection to www.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
+}
