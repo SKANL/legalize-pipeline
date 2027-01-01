@@ -1,0 +1,34 @@
+name: Mexico Merida gazette archive
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['scripts/mx_gaceta.py', '.github/workflows/mx-gaceta.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mexico-merida-gazette
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - name: Collect numbered gazettes, most recent first
+        run: python -m scripts.mx_gaceta --out corpus/multi-source/merida-gazette --start 1 --end 2938 --include-bis --budget-seconds 5400
+      - name: Save documents and audit
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add corpus/multi-source/merida-gazette
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store Merida official gazette PDFs as text snapshots'
+            git pull --rebase origin mx-all-sources
+            git push origin HEAD:mx-all-sources
+          fi
