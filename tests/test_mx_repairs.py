@@ -46,3 +46,22 @@ def test_platiica_pagination(monkeypatch):
     assert list(platiica.discover(lambda *args: errors.append(args), 2)) == []
     assert calls == [1, 2]
     assert "1 pages not visited" in errors[0][1]
+
+
+def test_senado_official_issue_and_attachment():
+    from legalize.fetcher.mx import senado
+
+    issue = "https://www.senado.gob.mx/66/gaceta_del_senado/2025_12_22/3754"
+    doc = "https://www.senado.gob.mx/66/gaceta_comision_permanente/documento/155917"
+    response = Mock(
+        encoding="utf-8",
+        url=issue,
+        content=f'<a href="{doc}">Convocatoria</a><a href="{doc}">Duplicado</a>'.encode(),
+    )
+    assert senado.valid_senate_link(issue, senado.ISSUE)
+    assert list(senado.issue_documents(response)) == [(doc, "Convocatoria")]
+    response.url = doc
+    response.content = b'<a href="https://infosen.senado.gob.mx/sgsp/gaceta/a.pdf">PDF</a><a href="https://example.org/a.pdf">Outside</a>'
+    result = list(senado.attachments(response, issue, "Convocatoria"))
+    assert len(result) == 1
+    assert result[0]["catalogue_url"] == issue

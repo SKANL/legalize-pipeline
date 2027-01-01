@@ -1,0 +1,10 @@
+{
+  "archive": "followup.zip",
+  "extracted": {
+    "platiica": 15,
+    "senado": 1
+  },
+  "sha256": "a2c30dc7d4307bc8a630a3c7ecd2e59226ef0e7e2ebeeb64699ba98afd848d75",
+  "bytes": 913303,
+  "scope": "Additional live snapshots, not whole-source coverage"
+}

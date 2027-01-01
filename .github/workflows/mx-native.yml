@@ -26,7 +26,9 @@ jobs:
           - group: state-municipal
             sources: '--source yuc_constitucion --source yuc_leyes --source yuc_codigos --source yuc_reglamentos --source yuc_diario --source yuc_registro --source yuc_tsj --source yuc_consejo --source merida_registro --source merida_gaceta --source merida_ojn'
           - group: added-federal
-            sources: '--source cjf --source tepjf --source sre --source agrarios --source tfca --source prodecon --source banxico --source cnbv --source senado --source gaceta_diputados'
+            sources: '--source cjf --source tepjf --source sre --source agrarios --source tfca --source prodecon --source banxico --source cnbv --source gaceta_diputados'
+          - group: senate
+            sources: '--source senado'
           - group: standards
             sources: '--source platiica'
           - group: added-local

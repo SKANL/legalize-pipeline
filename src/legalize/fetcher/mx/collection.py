@@ -16,7 +16,15 @@ from types import SimpleNamespace
 
 import click
 
-from legalize.fetcher.mx import courts, expanded, platiica, publications, scjn_export, snapshots
+from legalize.fetcher.mx import (
+    courts,
+    expanded,
+    platiica,
+    publications,
+    scjn_export,
+    senado,
+    snapshots,
+)
 
 SOURCE_IDS = (*snapshots.SOURCE_IDS, "scjn_sentencias", "sjf_gaceta", *expanded.PAGES)
 PUBLICATIONS = {"ojn_federal", "merida_ojn", "merida_registro", "scjn_sentencias", "sjf_gaceta"}
@@ -25,6 +33,8 @@ PUBLICATIONS = {"ojn_federal", "merida_ojn", "merida_registro", "scjn_sentencias
 def discover(source, args, emit):
     if source == "platiica":
         yield from platiica.discover(emit, args.pages)
+    elif source == "senado":
+        yield from senado.discover(emit, args.pages)
     elif source in expanded.PAGES:
         yield from expanded.discover(source, emit, args.pages)
     elif source in PUBLICATIONS:
@@ -103,11 +113,21 @@ def collect_source(source, args):
     else:
         rows = {}
         interrupted = False
+        # Reserve time for actual downloads when discovery itself is large.
+        discovery_cutoff = None
+        if deadline is not None and source in ("senado", "platiica"):
+            now = time.monotonic()
+            discovery_cutoff = now + max(0, deadline - now) * 0.4
         try:
             for row in discover(source, args, emit):
                 rows.setdefault(row["url"], row)
-                if expired():
+                if expired() or (
+                    discovery_cutoff is not None and time.monotonic() >= discovery_cutoff
+                ):
                     interrupted = True
+                    emit(
+                        "catalogue", "Discovery time budget reached; reserving time for extraction"
+                    )
                     break
         except Exception as e:
             emit("discovery", e)
