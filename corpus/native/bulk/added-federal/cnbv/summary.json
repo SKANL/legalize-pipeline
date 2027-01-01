@@ -7,6 +7,10 @@
   "statuses": {},
   "errors": [
     {
+      "scope": "https://www.cnbv.gob.mx/Paginas/Normatividad.aspx?op=2",
+      "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Paginas/Normatividad.aspx?op=2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    },
+    {
       "scope": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
       "error": "HTTPSConnectionPool(host='cnbv.gob.mx', port=443): Max retries exceeded with url: /Paginas/NORMATIVIDAD.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     }

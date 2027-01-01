@@ -1,17 +1,14 @@
 [
   {
     "source": "cjf",
-    "discovered": 0,
-    "attempted": 0,
-    "downloaded": 0,
-    "extracted": 0,
-    "statuses": {},
-    "errors": [
-      {
-        "scope": "discovery",
-        "error": "No verified document links; interactive catalogue or parser pending"
-      }
-    ],
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
     "coverage": "unverified",
     "limit": 0,
     "catalogue_reused": 0,
@@ -56,25 +53,10 @@
       {
         "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
         "error": "Access challenge returned instead of source content"
-      }
-    ],
-    "coverage": "unverified",
-    "limit": 0,
-    "catalogue_reused": 0,
-    "interrupted": false,
-    "pending": 0
-  },
-  {
-    "source": "platiica",
-    "discovered": 0,
-    "attempted": 0,
-    "downloaded": 0,
-    "extracted": 0,
-    "statuses": {},
-    "errors": [
+      },
       {
-        "scope": "discovery",
-        "error": "No verified document links; interactive catalogue or parser pending"
+        "scope": "https://cja.sre.gob.mx/tratadosmexico/index.php",
+        "error": "Access challenge returned instead of source content"
       }
     ],
     "coverage": "unverified",
@@ -106,12 +88,18 @@
   },
   {
     "source": "tfca",
-    "discovered": 0,
-    "attempted": 0,
+    "discovered": 1,
+    "attempted": 1,
     "downloaded": 0,
     "extracted": 0,
-    "statuses": {},
+    "statuses": {
+      "failed": 1
+    },
     "errors": [
+      {
+        "scope": "https://tfca.gob.mx/",
+        "error": "HTTPSConnectionPool(host='tfca.gob.mx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tfca.gob.mx'. (_ssl.c:1011)\")))"
+      },
       {
         "scope": "https://www.tfca.gob.mx/",
         "error": "HTTPSConnectionPool(host='www.tfca.gob.mx', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tfca.gob.mx'. (_ssl.c:1011)\")))"
@@ -169,6 +157,10 @@
     "statuses": {},
     "errors": [
       {
+        "scope": "https://www.cnbv.gob.mx/Paginas/Normatividad.aspx?op=2",
+        "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Paginas/Normatividad.aspx?op=2 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      },
+      {
         "scope": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
         "error": "HTTPSConnectionPool(host='cnbv.gob.mx', port=443): Max retries exceeded with url: /Paginas/NORMATIVIDAD.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
       }
@@ -200,17 +192,14 @@
   },
   {
     "source": "gaceta_diputados",
-    "discovered": 0,
-    "attempted": 0,
-    "downloaded": 0,
-    "extracted": 0,
-    "statuses": {},
-    "errors": [
-      {
-        "scope": "discovery",
-        "error": "No verified document links; interactive catalogue or parser pending"
-      }
-    ],
+    "discovered": 21,
+    "attempted": 21,
+    "downloaded": 21,
+    "extracted": 21,
+    "statuses": {
+      "extracted": 21
+    },
+    "errors": [],
     "coverage": "unverified",
     "limit": 0,
     "catalogue_reused": 0,

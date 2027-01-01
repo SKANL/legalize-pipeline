@@ -1,16 +1,13 @@
 {
   "source": "gaceta_diputados",
-  "discovered": 0,
-  "attempted": 0,
-  "downloaded": 0,
-  "extracted": 0,
-  "statuses": {},
-  "errors": [
-    {
-      "scope": "discovery",
-      "error": "No verified document links; interactive catalogue or parser pending"
-    }
-  ],
+  "discovered": 21,
+  "attempted": 21,
+  "downloaded": 21,
+  "extracted": 21,
+  "statuses": {
+    "extracted": 21
+  },
+  "errors": [],
   "coverage": "unverified",
   "limit": 0,
   "catalogue_reused": 0,

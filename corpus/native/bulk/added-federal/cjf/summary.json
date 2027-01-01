@@ -1,16 +1,13 @@
 {
   "source": "cjf",
-  "discovered": 0,
-  "attempted": 0,
-  "downloaded": 0,
-  "extracted": 0,
-  "statuses": {},
-  "errors": [
-    {
-      "scope": "discovery",
-      "error": "No verified document links; interactive catalogue or parser pending"
-    }
-  ],
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 1,
+  "extracted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "errors": [],
   "coverage": "unverified",
   "limit": 0,
   "catalogue_reused": 0,

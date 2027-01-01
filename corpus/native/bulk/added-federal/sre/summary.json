@@ -11,6 +11,10 @@
     {
       "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
       "error": "Access challenge returned instead of source content"
+    },
+    {
+      "scope": "https://cja.sre.gob.mx/tratadosmexico/index.php",
+      "error": "Access challenge returned instead of source content"
     }
   ],
   "coverage": "unverified",
