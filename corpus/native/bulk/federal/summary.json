@@ -1,0 +1,215 @@
+[
+  {
+    "source": "diputados",
+    "discovered": 321,
+    "attempted": 321,
+    "downloaded": 321,
+    "extracted": 321,
+    "statuses": {
+      "extracted": 321
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "dof",
+    "discovered": 325,
+    "attempted": 325,
+    "downloaded": 324,
+    "extracted": 323,
+    "statuses": {
+      "extracted": 323,
+      "downloaded_only": 1,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "scjn",
+    "discovered": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "errors": [
+      {
+        "scope": "count",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+      },
+      {
+        "scope": "ids",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+      },
+      {
+        "scope": "count",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+      },
+      {
+        "scope": "ids",
+        "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+      }
+    ],
+    "coverage": "unverified",
+    "collections": [
+      {
+        "collection": "tesis",
+        "reported_total": null,
+        "discovered": 0,
+        "extracted": 0,
+        "errors": [
+          {
+            "scope": "count",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+          },
+          {
+            "scope": "ids",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+          }
+        ]
+      },
+      {
+        "collection": "engroses",
+        "reported_total": null,
+        "discovered": 0,
+        "extracted": 0,
+        "errors": [
+          {
+            "scope": "count",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+          },
+          {
+            "scope": "ids",
+            "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "source": "sjf",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://sjf2.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "scjn_buscador",
+    "discovered": 0,
+    "attempted": 0,
+    "downloaded": 0,
+    "extracted": 0,
+    "statuses": {},
+    "errors": [
+      {
+        "scope": "discovery",
+        "error": "403 Client Error: Forbidden for url: https://bj.scjn.gob.mx/"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "ojn_federal",
+    "discovered": 437,
+    "attempted": 437,
+    "downloaded": 436,
+    "extracted": 436,
+    "statuses": {
+      "extracted": 436,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "sat",
+    "discovered": 493,
+    "attempted": 493,
+    "downloaded": 492,
+    "extracted": 492,
+    "statuses": {
+      "extracted": 492,
+      "failed": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "tfja",
+    "discovered": 58,
+    "attempted": 58,
+    "downloaded": 58,
+    "extracted": 58,
+    "statuses": {
+      "extracted": 58
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "scjn_sentencias",
+    "discovered": 20,
+    "attempted": 20,
+    "downloaded": 20,
+    "extracted": 20,
+    "statuses": {
+      "extracted": 20
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "sjf_gaceta",
+    "discovered": 16,
+    "attempted": 16,
+    "downloaded": 16,
+    "extracted": 16,
+    "statuses": {
+      "extracted": 16
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  }
+]

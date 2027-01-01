@@ -1,0 +1,16 @@
+{
+  "collection": "tesis",
+  "reported_total": null,
+  "discovered": 0,
+  "extracted": 0,
+  "errors": [
+    {
+      "scope": "count",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+    },
+    {
+      "scope": "ids",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+    }
+  ]
+}

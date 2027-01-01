@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo25.pdf",
+  "title": "Ley del Impuesto sobre la Renta",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo25.doc",
+  "id": "85c775102992204d55edf3e2",
+  "text_state": "unverified_snapshot",
+  "checksum": "35a73423616c9f590e3764c41d01d11bffb90f2fa1594a48c8dde4506ddb89b2",
+  "bytes": 2669648,
+  "downloaded": true,
+  "pages": 316,
+  "empty_pages": 0,
+  "status": "extracted"
+}
