@@ -46,7 +46,11 @@ class MexicoMetadataParser(MetadataParser):
             pdf_url=row["url"],
             jurisdiction=row["jurisdiction"] or None,
             text_state=TextState(row["state"]),
-            extra=extra + (("pilot_only", "true"), ("status_verified", "false")),
+            extra=extra
+            + (
+                ("pilot_only", "false" if row.get("scope") == "current_catalogue" else "true"),
+                ("status_verified", "false"),
+            ),
         )
 
 

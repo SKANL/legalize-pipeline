@@ -1,0 +1,149 @@
+"""Native Legalize snapshot collection for Mexico's public legal sources.
+
+Snapshots are not legislative history. No publication date, status or fictional
+amendment is inferred from a download date.
+"""
+
+from __future__ import annotations
+
+import json
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
+from pathlib import Path
+from types import SimpleNamespace
+
+import click
+
+from legalize.fetcher.mx import courts, expanded, publications, scjn_export, snapshots
+
+SOURCE_IDS = (*snapshots.SOURCE_IDS, "scjn_sentencias", "sjf_gaceta", *expanded.PAGES)
+PUBLICATIONS = {"ojn_federal", "merida_ojn", "merida_registro", "scjn_sentencias", "sjf_gaceta"}
+
+
+def discover(source, args, emit):
+    if source in expanded.PAGES:
+        yield from expanded.discover(source, emit, args.pages)
+    elif source in PUBLICATIONS:
+        yield from publications.discover(source, lambda err: emit("catalogue", err))
+    elif source in ("yuc_tsj", "yuc_consejo"):
+        start = args.end - timedelta(days=args.days - 1)
+        instance = 2 if source == "yuc_tsj" else 1
+        for matter in range(1, 9):
+            try:
+                yield from courts.discover(instance, matter, start, args.end)
+            except Exception as e:
+                emit(f"matter {matter}", e)
+    else:
+        yield from snapshots.discover(source, args, emit)
+
+
+def collect_one(row, target):
+    """Idempotent extraction: do not discard previously verified snapshots."""
+    import hashlib
+
+    key = hashlib.sha256(row["url"].encode()).hexdigest()[:24]
+    metadata = target / (key + ".json")
+    if metadata.exists() and (target / (key + ".md")).exists():
+        previous = json.loads(metadata.read_text(encoding="utf-8"))
+        if previous.get("status") == "extracted":
+            return previous
+    # Recognize supported office file formats even when older catalogues named
+    # them "html"; keep all incompatible formats explicitly failed.
+    suffix = row["url"].lower().split("?", 1)[0]
+    if suffix.endswith(".docx"):
+        row = {**row, "kind": "docx"}
+    elif suffix.endswith(".doc"):
+        row = {**row, "kind": "word"}
+    return publications.collect(row, target)
+
+
+def collect_source(source, args):
+    target = args.out / source
+    target.mkdir(parents=True, exist_ok=True)
+    errors = []
+
+    def emit(scope, error):
+        errors.append({"scope": str(scope), "error": str(error)})
+
+    if source == "scjn":
+        # The open repository is not the individual SJF search interface.
+        collections = [
+            scjn_export.collect(c, target / c, args.pages or 100, args.limit)
+            for c in ("tesis", "engroses")
+        ]
+        summary = {
+            "source": source,
+            "discovered": sum(c["discovered"] for c in collections),
+            "downloaded": sum(c["extracted"] for c in collections),
+            "extracted": sum(c["extracted"] for c in collections),
+            "errors": [e for c in collections for e in c["errors"]],
+            "coverage": "unverified",
+            "collections": collections,
+        }
+    else:
+        rows = {}
+        try:
+            for row in discover(source, args, emit):
+                rows.setdefault(row["url"], row)
+        except Exception as e:
+            emit("discovery", e)
+        snapshots.write_json(target / "catalog.json", list(rows.values()))
+        if not rows and not errors:
+            emit("discovery", "No verified document links; interactive catalogue or parser pending")
+        results = []
+        # Do not run competing bursts against a single host.
+        for row in list(rows.values())[: args.limit or None]:
+            try:
+                results.append(collect_one(row, target))
+            except Exception as e:
+                emit(row["url"], e)
+        summary = {
+            "source": source,
+            "discovered": len(rows),
+            "attempted": len(results),
+            "downloaded": sum(bool(x.get("downloaded")) for x in results),
+            "extracted": sum(x["status"] == "extracted" for x in results),
+            "statuses": dict(Counter(x["status"] for x in results)),
+            "errors": errors,
+            "coverage": "unverified",
+            "limit": args.limit,
+        }
+    snapshots.write_json(target / "summary.json", summary)
+    return summary
+
+
+def run(args, sources):
+    args.out.mkdir(parents=True, exist_ok=True)
+    # Persist each source independently; interrupted runs retain their evidence.
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        summaries = list(pool.map(lambda s: collect_source(s, args), sources))
+    snapshots.write_json(args.out / "summary.json", summaries)
+    return summaries
+
+
+@click.command("mx-collect")
+@click.option("--out", type=click.Path(path_type=Path), required=True)
+@click.option("--source", "sources", multiple=True, type=click.Choice(SOURCE_IDS))
+@click.option("--end", type=click.DateTime(formats=["%Y-%m-%d"]), required=True)
+@click.option("--days", type=click.IntRange(min=1), default=1, show_default=True)
+@click.option("--years", type=int, multiple=True)
+@click.option("--registry-pages", type=click.IntRange(min=1), default=1, show_default=True)
+@click.option("--pages", type=click.IntRange(min=0), default=5, show_default=True)
+@click.option("--limit", type=click.IntRange(min=0), default=3, show_default=True)
+@click.option("--workers", type=click.IntRange(1, 8), default=4, show_default=True)
+def mx_collect(out, sources, end, days, years, registry_pages, pages, limit, workers):
+    """Collect legal source snapshots; zero limit means every discovered document."""
+    end_date = date(end.year, end.month, end.day)
+    args = SimpleNamespace(
+        out=out,
+        end=end_date,
+        days=days,
+        years=years or (end_date.year,),
+        registry_pages=registry_pages,
+        pages=pages,
+        limit=limit,
+        workers=workers,
+    )
+    for summary in run(args, sources or SOURCE_IDS):
+        click.echo(json.dumps(summary, ensure_ascii=False))

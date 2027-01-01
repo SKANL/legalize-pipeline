@@ -1,0 +1,62 @@
+name: Mexico native legal source collection
+on:
+  push:
+    branches: [mx-all-sources]
+    paths: ['src/legalize/fetcher/mx/**', '.github/workflows/mx-native.yml']
+  workflow_dispatch:
+    inputs:
+      end:
+        description: End of public calendar window (YYYY-MM-DD)
+        default: '2026-12-31'
+      days:
+        description: Number of calendar days to query
+        default: '7'
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: federal
+            sources: '--source diputados --source dof --source scjn --source sjf --source scjn_buscador --source ojn_federal --source sat --source tfja --source scjn_sentencias --source sjf_gaceta'
+          - group: state-municipal
+            sources: '--source yuc_constitucion --source yuc_leyes --source yuc_codigos --source yuc_reglamentos --source yuc_diario --source yuc_registro --source yuc_tsj --source yuc_consejo --source merida_registro --source merida_gaceta --source merida_ojn'
+          - group: added-federal
+            sources: '--source cjf --source tepjf --source sre --source platiica --source agrarios --source tfca --source prodecon --source banxico --source cnbv --source senado --source gaceta_diputados'
+          - group: added-local
+            sources: '--source yuc_tja --source yuc_teey --source yuc_iepac --source yuc_aafy --source merida_tcamm --source merida_cabildo'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e .
+      - run: sudo apt-get update && sudo apt-get install -y antiword tesseract-ocr tesseract-ocr-spa
+      - name: Collect every discovered document in the configured window
+        env:
+          END: ${{ inputs.end || '2026-12-31' }}
+          DAYS: ${{ inputs.days || '7' }}
+          SOURCES: ${{ matrix.sources }}
+          GROUP: ${{ matrix.group }}
+        run: |
+          legalize mx-collect --out "corpus/native/bulk/$GROUP" --end "$END" --days "$DAYS" --years 2026 --years 2025 --years 2024 --registry-pages 54 --limit 0 --pages 0 --workers 4 $SOURCES
+      - name: Commit available snapshots and audit
+        if: always()
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          if [ ! -d "corpus/native/bulk/$GROUP" ]; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "corpus/native/bulk/$GROUP"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Store Mexico native source snapshots: $GROUP"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin mx-all-sources && git push origin HEAD:mx-all-sources && exit 0
+            sleep 15
+          done
+          exit 1

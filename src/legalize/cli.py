@@ -1492,3 +1492,9 @@ def status(ctx: click.Context) -> None:
             console.print(f"\n  [bold]{code.upper()}[/bold]")
             console.print(f"    Downloaded norms: {count}")
             console.print(f"    Last summary: {state.last_summary_date or '[dim]none[/dim]'}")
+
+
+# Snapshot collection is intentionally separate from legislative-history commits.
+from legalize.fetcher.mx.collection import mx_collect  # noqa: E402
+
+cli.add_command(mx_collect)
