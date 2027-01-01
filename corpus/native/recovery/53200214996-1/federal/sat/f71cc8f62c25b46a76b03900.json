@@ -1,0 +1,22 @@
+{
+  "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2024/rgce/anticipadas/1raversion_anticipada_2daRMRGCE_2024.pdf",
+  "title": "1ra Versión Anticipada 2daRMRGCE 2024",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "f71cc8f62c25b46a76b03900",
+  "text_state": "unverified_snapshot",
+  "checksum": "d77f8babbce0fa0c769e2d798e5ef8dd559c979c12467088f1788d73ae4336a1",
+  "bytes": 5656506,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 29,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

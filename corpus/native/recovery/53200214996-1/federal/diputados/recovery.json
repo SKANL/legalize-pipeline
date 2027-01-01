@@ -1,0 +1,11 @@
+{
+  "source": "diputados",
+  "catalogue_urls": 321,
+  "previously_extracted": 321,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [],
+  "coverage": "unverified"
+}

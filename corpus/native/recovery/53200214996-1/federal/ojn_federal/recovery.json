@@ -1,0 +1,13 @@
+{
+  "source": "ojn_federal",
+  "catalogue_urls": 480,
+  "previously_extracted": 436,
+  "queued": 44,
+  "attempted": 44,
+  "statuses": {
+    "failed": 44
+  },
+  "pending": 44,
+  "errors": [],
+  "coverage": "unverified"
+}
