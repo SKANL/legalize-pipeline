@@ -1,0 +1,22 @@
+{
+  "source": "sre",
+  "catalogue_urls": 1,
+  "previously_extracted": 0,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "failed": 1
+  },
+  "pending": 1,
+  "errors": [
+    {
+      "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
+      "error": "Unexpected cross-host navigation"
+    },
+    {
+      "scope": "https://cja.sre.gob.mx/tratadosmexico/index.php",
+      "error": "Unexpected cross-host navigation"
+    }
+  ],
+  "coverage": "unverified"
+}

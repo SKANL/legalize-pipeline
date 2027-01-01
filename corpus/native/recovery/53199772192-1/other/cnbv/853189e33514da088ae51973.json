@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley Nacional para eliminar trámites burocráticos.pdf",
+  "title": "Ley Nacional para eliminar trámites burocráticos Ley 16/07/2025 Sector Bancario Sector Bursátil Sociedades de Inversión Fondos de Inversión Otros Supervisados Casas de Bolsa Emisoras Banca de Desarrollo Entidades de Fomento OAAC Grupos Financieros SOCAP SOFIPO Uniones de Crédito Casas de Bolsa Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "853189e33514da088ae51973",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20Nacional%20para%20eliminar%20tr%C3%A1mites%20burocr%C3%A1ticos.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

@@ -1,0 +1,196 @@
+[
+  {
+    "source": "scjn",
+    "catalogue_urls": 0,
+    "previously_extracted": 0,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [
+      {
+        "scope": "https://bicentenario.scjn.gob.mx/repositorio-scjn",
+        "error": "Public page unavailable: 403"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sjf",
+    "catalogue_urls": 0,
+    "previously_extracted": 0,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "scjn_buscador",
+    "catalogue_urls": 0,
+    "previously_extracted": 0,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [
+      {
+        "scope": "https://bj.scjn.gob.mx/",
+        "error": "Public page unavailable: 403"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sre",
+    "catalogue_urls": 1,
+    "previously_extracted": 0,
+    "queued": 1,
+    "attempted": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "pending": 1,
+    "errors": [
+      {
+        "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
+        "error": "Unexpected cross-host navigation"
+      },
+      {
+        "scope": "https://cja.sre.gob.mx/tratadosmexico/index.php",
+        "error": "Unexpected cross-host navigation"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "agrarios",
+    "catalogue_urls": 1,
+    "previously_extracted": 0,
+    "queued": 1,
+    "attempted": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "pending": 1,
+    "errors": [
+      {
+        "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+        "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027\", waiting until \"domcontentloaded\"\n"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "tfca",
+    "catalogue_urls": 1,
+    "previously_extracted": 0,
+    "queued": 1,
+    "attempted": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "pending": 1,
+    "errors": [
+      {
+        "scope": "https://tfca.gob.mx/",
+        "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://tfca.gob.mx/\nCall log:\n  - navigating to \"https://tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+      },
+      {
+        "scope": "https://www.tfca.gob.mx/",
+        "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.tfca.gob.mx/\nCall log:\n  - navigating to \"https://www.tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "cnbv",
+    "catalogue_urls": 12,
+    "previously_extracted": 0,
+    "queued": 12,
+    "attempted": 12,
+    "statuses": {
+      "failed": 12
+    },
+    "pending": 12,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "prodecon",
+    "catalogue_urls": 2,
+    "previously_extracted": 1,
+    "queued": 1,
+    "attempted": 1,
+    "statuses": {
+      "failed": 1
+    },
+    "pending": 1,
+    "errors": [
+      {
+        "scope": "https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",
+        "error": "Public page unavailable: 403"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "senado",
+    "catalogue_urls": 1,
+    "previously_extracted": 1,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [
+      {
+        "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+        "error": "Public page unavailable: 403"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "cjf",
+    "catalogue_urls": 1,
+    "previously_extracted": 1,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "tepjf",
+    "catalogue_urls": 1,
+    "previously_extracted": 1,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [
+      {
+        "scope": "https://www.te.gob.mx/buscador/",
+        "error": "Unexpected cross-host navigation"
+      },
+      {
+        "scope": "https://www.te.gob.mx/JusticiaElectoralDigital/",
+        "error": "Unexpected cross-host navigation"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "platiica",
+    "catalogue_urls": 31,
+    "previously_extracted": 31,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.pdf",
+  "title": "Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita Ley 17/10/2012 Sector Bancario Sector Bursátil Fondos de Inversión Otros Supervisados Casas de Bolsa OAAC Sofomes SOCAP SOFIPO Uniones de Crédito Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "3fa27701dddeda8d6964374d",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20Federal%20para%20la%20Prevenci%C3%B3n%20e%20Identificaci%C3%B3n%20de%20Operaciones%20con%20Recursos%20de%20Procedencia%20Il%C3%ADcita.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

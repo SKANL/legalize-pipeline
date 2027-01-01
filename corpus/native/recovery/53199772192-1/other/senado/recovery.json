@@ -1,0 +1,16 @@
+{
+  "source": "senado",
+  "catalogue_urls": 1,
+  "previously_extracted": 1,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+      "error": "Public page unavailable: 403"
+    }
+  ],
+  "coverage": "unverified"
+}

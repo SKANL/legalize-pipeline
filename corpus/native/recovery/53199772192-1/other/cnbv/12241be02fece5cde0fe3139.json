@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado.pdf",
+  "title": "Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado Ley 30/12/2002 Banca de Desarrollo Sofomes SOCAP SOFIPO Instituciones de Banca Múltiple Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "12241be02fece5cde0fe3139",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20de%20Transparencia%20y%20de%20Fomento%20a%20la%20Competencia%20en%20el%20Cr%C3%A9dito%20Garantizado.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

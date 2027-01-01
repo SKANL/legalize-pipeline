@@ -1,0 +1,11 @@
+{
+  "url": "https://tfca.gob.mx/work/models/TFCA/laudos19/9070-19.pdf",
+  "title": "Laudo 9070/19",
+  "kind": "pdf",
+  "catalogue_url": "https://tfca.gob.mx/",
+  "preserve_original": true,
+  "id": "ce15f3ecde26832ec716856c",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='tfca.gob.mx', port=443): Max retries exceeded with url: /work/models/TFCA/laudos19/9070-19.pdf (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tfca.gob.mx'. (_ssl.c:1011)\")))"
+}
