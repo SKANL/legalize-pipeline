@@ -1,0 +1,18 @@
+{
+  "source": "agrarios",
+  "catalogue_urls": 1,
+  "previously_extracted": 0,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "failed": 1
+  },
+  "pending": 1,
+  "errors": [
+    {
+      "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "coverage": "unverified"
+}

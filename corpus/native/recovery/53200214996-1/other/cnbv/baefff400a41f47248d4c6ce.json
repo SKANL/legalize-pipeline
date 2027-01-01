@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Documents/Preguntas%20Frecuentes%20Normatividad%20junio%202107.pdf",
+  "title": "preguntas más frecuentes",
+  "kind": "pdf",
+  "catalogue_url": "https://www.cnbv.gob.mx/Paginas/Normatividad.aspx?op=2",
+  "preserve_original": true,
+  "id": "baefff400a41f47248d4c6ce",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Documents/Preguntas%20Frecuentes%20Normatividad%20junio%202107.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

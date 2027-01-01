@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley para Regular las Instituciones de Tecnología Financiera.pdf",
+  "title": "Ley para Regular las Instituciones de Tecnología Financiera Ley 09/03/2018 Instituciones de Tecnología Financiera Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "2abed8655863eee4f929c2d1",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20para%20Regular%20las%20Instituciones%20de%20Tecnolog%C3%ADa%20Financiera.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

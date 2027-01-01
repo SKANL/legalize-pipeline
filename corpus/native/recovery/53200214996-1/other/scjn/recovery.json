@@ -1,0 +1,16 @@
+{
+  "source": "scjn",
+  "catalogue_urls": 0,
+  "previously_extracted": 0,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://bicentenario.scjn.gob.mx/repositorio-scjn",
+      "error": "Public page unavailable: 403"
+    }
+  ],
+  "coverage": "unverified"
+}

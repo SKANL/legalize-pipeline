@@ -1,0 +1,22 @@
+{
+  "source": "tfca",
+  "catalogue_urls": 1,
+  "previously_extracted": 0,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "failed": 1
+  },
+  "pending": 1,
+  "errors": [
+    {
+      "scope": "https://tfca.gob.mx/",
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://tfca.gob.mx/\nCall log:\n  - navigating to \"https://tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "scope": "https://www.tfca.gob.mx/",
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.tfca.gob.mx/\nCall log:\n  - navigating to \"https://www.tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "coverage": "unverified"
+}

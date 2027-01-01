@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley de Sistemas de Pagos.pdf",
+  "title": "Ley de Sistemas de Pagos Ley 12/12/2002 Sector Bancario Banca de Desarrollo Instituciones de Banca Múltiple Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "2209059102fa0bdd4bef63a6",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20de%20Sistemas%20de%20Pagos.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

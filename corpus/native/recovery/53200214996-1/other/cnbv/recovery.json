@@ -1,0 +1,13 @@
+{
+  "source": "cnbv",
+  "catalogue_urls": 12,
+  "previously_extracted": 0,
+  "queued": 12,
+  "attempted": 12,
+  "statuses": {
+    "failed": 12
+  },
+  "pending": 12,
+  "errors": [],
+  "coverage": "unverified"
+}
