@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-012-TUR-2016_2026_última revisión.pdf",
+  "title": "NOM-012-TUR-2016 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/44944",
+  "unit": "linked standard PDF",
+  "id": "8526a0c210d13bc64289a084",
+  "text_state": "unverified_snapshot",
+  "checksum": "9365641b0f6fe3c689322ed6545b1dc443d527a41b6a8af39e060615336b0222",
+  "bytes": 4023596,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 18,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "status": "extracted"
+}

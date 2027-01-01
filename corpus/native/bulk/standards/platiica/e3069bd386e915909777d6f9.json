@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-048-SSA2-2017_2026_última revisión.pdf",
+  "title": "NOM-048-SSA2-2017 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45753",
+  "unit": "linked standard PDF",
+  "id": "e3069bd386e915909777d6f9",
+  "text_state": "unverified_snapshot",
+  "checksum": "35cc64babed4ccc4ee355097db314177cdb2ab2489691f31716273ec08bcf72e",
+  "bytes": 3320761,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-012-SESH-2010_2023_ultima_revision.PDF?_t=1763496255",
+  "title": "NOM-012-SESH-2010 — Fecha de última revisión sistemática: 31 de octubre de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35535",
+  "unit": "linked standard PDF",
+  "id": "c09b0bd769fe60a43f811c23",
+  "text_state": "unverified_snapshot",
+  "checksum": "ecd21eedd2dddf1699ec512f30cb15dfe6ba7758a2131b7ec452ed1258662d9f",
+  "bytes": 698613,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "status": "extracted"
+}

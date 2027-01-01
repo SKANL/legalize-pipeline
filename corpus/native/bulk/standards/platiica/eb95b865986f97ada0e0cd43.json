@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-009-SSA3-2013_2024_ultima_revision.pdf",
+  "title": "NOM-009-SSA3-2013 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35246",
+  "unit": "linked standard PDF",
+  "id": "eb95b865986f97ada0e0cd43",
+  "text_state": "unverified_snapshot",
+  "checksum": "886ed4a52b99d335e858f13d1e4e8aa118fabd8901306b2f025ff97caebc63d1",
+  "bytes": 922575,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    16
+  ],
+  "status": "extracted"
+}

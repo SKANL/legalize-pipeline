@@ -1,0 +1,20 @@
+[
+  {
+    "source": "platiica",
+    "discovered": 3959,
+    "attempted": 1107,
+    "downloaded": 1097,
+    "extracted": 1076,
+    "statuses": {
+      "failed": 10,
+      "extracted": 1076,
+      "downloaded_only": 21
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": true,
+    "pending": 2852
+  }
+]

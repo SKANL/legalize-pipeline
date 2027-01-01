@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/historialdocumental/Respuestas%20a%20comentarios%20PROY-NOM-045-SSA-2026.pdf?_t=1797015966",
+  "title": "NOM-045-SSA-2026 — RESPUESTA a los comentarios del Proyecto de Norma Oficial Mexicana PROY-NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud. Enlace",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/250719",
+  "unit": "linked standard PDF",
+  "id": "3f595337a2a1d5ccdde98b88",
+  "text_state": "unverified_snapshot",
+  "checksum": "d663af4536ca5248c7566f7bbf542109b5a2295146a181b748a6a83073c834ab",
+  "bytes": 36313555,
+  "downloaded": true,
+  "pages": 132,
+  "empty_pages": 132,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    132
+  ],
+  "status": "extracted"
+}

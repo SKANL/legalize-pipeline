@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-025-SCT2-2016 _2022_utlima_revision.pdf",
+  "title": "NOM-025-SCT2-2016 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45178",
+  "unit": "linked standard PDF",
+  "id": "9f6383f4dcaa2ce06c536b75",
+  "text_state": "unverified_snapshot",
+  "checksum": "a0eab3f0e1067a61afed8ea64935ba6de277d1eec1033e0225f71a1f42fa73b7",
+  "bytes": 194899,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 6,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "status": "extracted"
+}

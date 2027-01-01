@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/historialdocumental/Respuestas%20a%20comentarios%20PROY-NOM-251-SE-2025.pdf?_t=1771003830",
+  "title": "NOM-251-SE-2025 — Respuestas a comentarios PROY-NOM-251-SE-2025. Enlace",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/249071",
+  "unit": "linked standard PDF",
+  "id": "df500ad8066068de857d84c6",
+  "text_state": "unverified_snapshot",
+  "checksum": "45c3a5dc27dab4e659db0a22ee5f80c82ff4411891c518de81350cb5be12df4e",
+  "bytes": 9455620,
+  "downloaded": true,
+  "pages": 115,
+  "empty_pages": 115,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    90
+  ],
+  "status": "extracted"
+}

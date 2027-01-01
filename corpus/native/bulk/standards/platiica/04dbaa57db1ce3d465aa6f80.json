@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-019-SCT2-2015_2026_ultima_revision.pdf?_t=1776281729",
+  "title": "NOM-019-SCT2-2015 — Fecha de última revisión sistemática: 09 de abril de 2026 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/248812",
+  "unit": "linked standard PDF",
+  "id": "04dbaa57db1ce3d465aa6f80",
+  "text_state": "unverified_snapshot",
+  "checksum": "260819ce9fdaeadb3eaf635993cba3552d97875c752f277e6c43706e47d9ecef",
+  "bytes": 764607,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2,
+    14
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-149-SEMARNAT-2006 _2021_ultima_revision.pdf",
+  "title": "NOM-149-SEMARNAT-2006 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35472",
+  "unit": "linked standard PDF",
+  "id": "236fc7e58d9e8ec9c6728121",
+  "text_state": "unverified_snapshot",
+  "checksum": "fff7042d4cf69cc54e5451b3496dd7d0bb8378493a2e94f2d24f2d70cf1e1b03",
+  "bytes": 667326,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}
