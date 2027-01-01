@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58000/0",
+  "title": "Versión pública de sentencia 58000",
+  "kind": "pdf",
+  "source_id": "58000",
+  "publication_date": "07/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d309ed9859c6bbfc72c6f1f2",
+  "text_state": "unverified_snapshot",
+  "checksum": "b730b0ca61074205c389e8df5085f3c26630123b8067cdad48af844f543657fb",
+  "bytes": 507672,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57546/0",
+  "title": "Versión pública de sentencia 57546",
+  "kind": "pdf",
+  "source_id": "57546",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "5d33b1b8b5cd0441f01b8e6e",
+  "text_state": "unverified_snapshot",
+  "checksum": "947571c20add2fc0bfff36ed829609aa694e92e2b34d1d8e9ae380b99035d7d1",
+  "bytes": 307285,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

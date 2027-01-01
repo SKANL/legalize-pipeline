@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52225/0",
+  "title": "Versión pública de sentencia 52225",
+  "kind": "pdf",
+  "source_id": "52225",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "52621ad3e3dd2407bbc5bf1e",
+  "text_state": "unverified_snapshot",
+  "checksum": "be642c4ac9d37b57142509d188b0057d85498a4fa19119dc7d0bd01d8dd5cad8",
+  "bytes": 940666,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

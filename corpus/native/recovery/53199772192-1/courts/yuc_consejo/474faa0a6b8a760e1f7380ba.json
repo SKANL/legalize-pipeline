@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54039/0",
+  "title": "Versión pública de sentencia 54039",
+  "kind": "pdf",
+  "source_id": "54039",
+  "publication_date": "26/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "474faa0a6b8a760e1f7380ba",
+  "text_state": "unverified_snapshot",
+  "checksum": "c7fdc7d8a1cd063241515e6b5c750e7e67f651f8787e3db1f17dc2262684d259",
+  "bytes": 661054,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55448/0",
+  "title": "Versión pública de sentencia 55448",
+  "kind": "pdf",
+  "source_id": "55448",
+  "publication_date": "28/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "fb53ed314dd1d5b611375d71",
+  "text_state": "unverified_snapshot",
+  "checksum": "d83a1d31311e18d9d64ab40ec561f33d10611f56a077eb7846d51e1043a33462",
+  "bytes": 697459,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

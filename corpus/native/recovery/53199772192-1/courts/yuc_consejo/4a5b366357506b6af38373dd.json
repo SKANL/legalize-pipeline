@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53051/0",
+  "title": "Versión pública de sentencia 53051",
+  "kind": "pdf",
+  "source_id": "53051",
+  "publication_date": "19/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4a5b366357506b6af38373dd",
+  "text_state": "unverified_snapshot",
+  "checksum": "184e8fb42b29238a7298d1a40ed35900c46182c11d744ebf6a9899dc737df03c",
+  "bytes": 650133,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

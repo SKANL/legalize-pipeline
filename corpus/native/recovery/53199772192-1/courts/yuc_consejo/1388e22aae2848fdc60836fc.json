@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57125/0",
+  "title": "Versión pública de sentencia 57125",
+  "kind": "pdf",
+  "source_id": "57125",
+  "publication_date": "19/06/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "1388e22aae2848fdc60836fc",
+  "text_state": "unverified_snapshot",
+  "checksum": "95588026f767081acc9a3a4f3b99d7482e16b683a8b17b5364e88be9a046a40b",
+  "bytes": 1023343,
+  "downloaded": true,
+  "pages": 62,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54497/0",
+  "title": "Versión pública de sentencia 54497",
+  "kind": "pdf",
+  "source_id": "54497",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b0aa827224291c725e0952c4",
+  "text_state": "unverified_snapshot",
+  "checksum": "9b8e55a63a182884b4696ae22662585bf49cc3d4dc7f079b96655668a86a0062",
+  "bytes": 412229,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

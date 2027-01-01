@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57908/0",
+  "title": "Versión pública de sentencia 57908",
+  "kind": "pdf",
+  "source_id": "57908",
+  "publication_date": "23/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "1f92dbf9c8d14ba12a8e9054",
+  "text_state": "unverified_snapshot",
+  "checksum": "2fcfc2ffca7a73fd01e93e769bc9603fc87c2cc1fd5da6e90e378f256f16ecba",
+  "bytes": 634003,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

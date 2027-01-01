@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56435/0",
+  "title": "Versión pública de sentencia 56435",
+  "kind": "pdf",
+  "source_id": "56435",
+  "publication_date": "25/05/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "f2e3fbfc483e237a2e575ab9",
+  "text_state": "unverified_snapshot",
+  "checksum": "d2b80cdb21a824e8c01a5a44c3f571194403262b6c89cc03f0ed627d9e6019ce",
+  "bytes": 1211645,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

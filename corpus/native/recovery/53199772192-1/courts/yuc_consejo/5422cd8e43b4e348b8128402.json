@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53363/0",
+  "title": "Versión pública de sentencia 53363",
+  "kind": "pdf",
+  "source_id": "53363",
+  "publication_date": "16/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "5422cd8e43b4e348b8128402",
+  "text_state": "unverified_snapshot",
+  "checksum": "8d89dc208399156c4fb12a5317b916d1ae625cd188bb5de9874c19b631d7cf53",
+  "bytes": 998111,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58235/0",
+  "title": "Versión pública de sentencia 58235",
+  "kind": "pdf",
+  "source_id": "58235",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6fdce5b9e15f3d2910dbfaea",
+  "text_state": "unverified_snapshot",
+  "checksum": "9fddeda21028320c01e2a654b0e47b58d349c5aa4bce58826651728e92b23013",
+  "bytes": 628653,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

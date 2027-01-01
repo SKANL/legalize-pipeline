@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56151/0",
+  "title": "Versión pública de sentencia 56151",
+  "kind": "pdf",
+  "source_id": "56151",
+  "publication_date": "15/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "88277db467771dacdd6292bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "a5393450eb0f816b113152155486ab80fdf957e79b0f7c6918b9d9947c0924a9",
+  "bytes": 716154,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

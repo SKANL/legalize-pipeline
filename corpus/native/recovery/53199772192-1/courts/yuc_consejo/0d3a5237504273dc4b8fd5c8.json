@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56433/0",
+  "title": "Versión pública de sentencia 56433",
+  "kind": "pdf",
+  "source_id": "56433",
+  "publication_date": "11/05/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "0d3a5237504273dc4b8fd5c8",
+  "text_state": "unverified_snapshot",
+  "checksum": "4e573f0d23baeb641c68d6cbfc84cf7d0a9180480e47f8a10c1e1192675f21f7",
+  "bytes": 290891,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

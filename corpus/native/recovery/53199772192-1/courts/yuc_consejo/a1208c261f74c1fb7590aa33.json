@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56477/0",
+  "title": "Versión pública de sentencia 56477",
+  "kind": "pdf",
+  "source_id": "56477",
+  "publication_date": "26/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "a1208c261f74c1fb7590aa33",
+  "text_state": "unverified_snapshot",
+  "checksum": "65d88c48a4248fc897bac2dd216d62448cd54291035e2ed33601bbf7df035309",
+  "bytes": 368534,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53072/0",
+  "title": "Versión pública de sentencia 53072",
+  "kind": "pdf",
+  "source_id": "53072",
+  "publication_date": "20/02/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "79bcd78e9732db8c992eb840",
+  "text_state": "unverified_snapshot",
+  "checksum": "cc2f0d63fa3c3a9c2c5e6c1b17e7d2dbcb262577383af508f832d2fb681a686c",
+  "bytes": 1206104,
+  "downloaded": true,
+  "pages": 67,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

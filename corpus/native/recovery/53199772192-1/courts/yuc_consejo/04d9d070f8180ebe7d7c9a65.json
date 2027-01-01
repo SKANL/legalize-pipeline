@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53540/0",
+  "title": "Versión pública de sentencia 53540",
+  "kind": "pdf",
+  "source_id": "53540",
+  "publication_date": "11/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "04d9d070f8180ebe7d7c9a65",
+  "text_state": "unverified_snapshot",
+  "checksum": "54da2a441214aaffc898a12a5ccf780eced9363e764b6d3841d4facf71e414f0",
+  "bytes": 618630,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

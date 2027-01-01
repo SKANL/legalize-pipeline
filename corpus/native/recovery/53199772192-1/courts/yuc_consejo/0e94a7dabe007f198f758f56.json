@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55601/0",
+  "title": "Versión pública de sentencia 55601",
+  "kind": "pdf",
+  "source_id": "55601",
+  "publication_date": "12/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0e94a7dabe007f198f758f56",
+  "text_state": "unverified_snapshot",
+  "checksum": "fecbdc2eb54737b00fc6cf2d9da6e5470fb4d657c7ab956551e68e44fe4a34e7",
+  "bytes": 591363,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

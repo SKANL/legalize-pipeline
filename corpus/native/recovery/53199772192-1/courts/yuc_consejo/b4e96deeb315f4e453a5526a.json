@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55199/0",
+  "title": "Versión pública de sentencia 55199",
+  "kind": "pdf",
+  "source_id": "55199",
+  "publication_date": "06/04/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "b4e96deeb315f4e453a5526a",
+  "text_state": "unverified_snapshot",
+  "checksum": "ddf07502c04ba90180118d2ed48c1e4687b72da3dff18304e45290f33ffe3a32",
+  "bytes": 1174145,
+  "downloaded": true,
+  "pages": 62,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

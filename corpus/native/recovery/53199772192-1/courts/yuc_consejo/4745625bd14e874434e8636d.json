@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56471/0",
+  "title": "Versión pública de sentencia 56471",
+  "kind": "pdf",
+  "source_id": "56471",
+  "publication_date": "13/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "4745625bd14e874434e8636d",
+  "text_state": "unverified_snapshot",
+  "checksum": "561b89f6c844746e4992f8bf0eeb7ace643450b4f45d55048dbb0a63420d0686",
+  "bytes": 621056,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

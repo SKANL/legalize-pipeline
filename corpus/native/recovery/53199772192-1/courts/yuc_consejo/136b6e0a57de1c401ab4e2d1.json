@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56241/0",
+  "title": "Versión pública de sentencia 56241",
+  "kind": "pdf",
+  "source_id": "56241",
+  "publication_date": "28/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "136b6e0a57de1c401ab4e2d1",
+  "text_state": "unverified_snapshot",
+  "checksum": "310734a5395cb5395337ac0a95c10fa978c4ec0345da200dea413f8ea8017774",
+  "bytes": 1015788,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

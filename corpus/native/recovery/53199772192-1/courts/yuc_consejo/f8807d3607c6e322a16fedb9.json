@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52476/0",
+  "title": "Versión pública de sentencia 52476",
+  "kind": "pdf",
+  "source_id": "52476",
+  "publication_date": "21/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "f8807d3607c6e322a16fedb9",
+  "text_state": "unverified_snapshot",
+  "checksum": "a4c6283327f4b03a9713ff1e75b685547af1d813c722a38e8a1217ba3884a9ed",
+  "bytes": 435835,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53264/0",
+  "title": "Versión pública de sentencia 53264",
+  "kind": "pdf",
+  "source_id": "53264",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "8f676d9f0abd5c7917ec5314",
+  "text_state": "unverified_snapshot",
+  "checksum": "bdce460bbb2219aaf2e4546a22125816605fdee2ee111898ae5bd7fc3c7239b9",
+  "bytes": 1244466,
+  "downloaded": true,
+  "pages": 42,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

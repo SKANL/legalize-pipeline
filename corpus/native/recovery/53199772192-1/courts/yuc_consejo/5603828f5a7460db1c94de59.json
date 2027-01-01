@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53365/0",
+  "title": "Versión pública de sentencia 53365",
+  "kind": "pdf",
+  "source_id": "53365",
+  "publication_date": "23/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "5603828f5a7460db1c94de59",
+  "text_state": "unverified_snapshot",
+  "checksum": "300ddef21e48446b0738a3efcd73da31f344d2ea5d729b860a0a28d85c55ddff",
+  "bytes": 644559,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

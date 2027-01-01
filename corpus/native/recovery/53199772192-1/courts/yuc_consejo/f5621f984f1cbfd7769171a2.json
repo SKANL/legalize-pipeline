@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58033/0",
+  "title": "Versión pública de sentencia 58033",
+  "kind": "pdf",
+  "source_id": "58033",
+  "publication_date": "21/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "f5621f984f1cbfd7769171a2",
+  "text_state": "unverified_snapshot",
+  "checksum": "6331bc594f7a17b75db268e1ec26c37081cf8dd5c28df0fa5767088d0909895c",
+  "bytes": 578498,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54909/0",
+  "title": "Versión pública de sentencia 54909",
+  "kind": "pdf",
+  "source_id": "54909",
+  "publication_date": "24/03/2026",
+  "court": "JUZG.2° FAM. PROC. ESCRIT Y ORALES  1°DJE-KANASÍN",
+  "preserve_original": true,
+  "id": "58f9c794a4d8f1cc3c0b1e7a",
+  "text_state": "unverified_snapshot",
+  "checksum": "6581871d09fa5f3a843ecf556e310cda727e1c94296e40bc361f48c405e9a1ea",
+  "bytes": 382844,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

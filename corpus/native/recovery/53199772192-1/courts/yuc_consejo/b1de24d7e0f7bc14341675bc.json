@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54414/0",
+  "title": "Versión pública de sentencia 54414",
+  "kind": "pdf",
+  "source_id": "54414",
+  "publication_date": "20/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b1de24d7e0f7bc14341675bc",
+  "text_state": "unverified_snapshot",
+  "checksum": "168606eab7f5d73829c21b75af70d8cec753fb81b634ecd6b62b6dd00627d9a5",
+  "bytes": 775194,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

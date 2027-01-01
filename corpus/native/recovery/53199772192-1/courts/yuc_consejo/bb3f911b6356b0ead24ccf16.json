@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57646/0",
+  "title": "Versión pública de sentencia 57646",
+  "kind": "pdf",
+  "source_id": "57646",
+  "publication_date": "10/06/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "bb3f911b6356b0ead24ccf16",
+  "text_state": "unverified_snapshot",
+  "checksum": "052c893eb984462811e42833d95b01db479e8b48a5d2a8171d7da1550d3f2b76",
+  "bytes": 419676,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

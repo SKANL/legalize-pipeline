@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52353/0",
+  "title": "Versión pública de sentencia 52353",
+  "kind": "pdf",
+  "source_id": "52353",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "878920e824af17e4fbc1b20c",
+  "text_state": "unverified_snapshot",
+  "checksum": "755d8e2ae54a807109012871d9639d7b0f2238392b9dc263b86d36fea2adacd4",
+  "bytes": 445147,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53108/0",
+  "title": "Versión pública de sentencia 53108",
+  "kind": "pdf",
+  "source_id": "53108",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "f44214efd3c50fb7df4d0e39",
+  "text_state": "unverified_snapshot",
+  "checksum": "0ba41173af58a75f5c8e9f2600cb69f4246e73e2bf3e8b4fcbbbe903f1e073ca",
+  "bytes": 611965,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55318/0",
+  "title": "Versión pública de sentencia 55318",
+  "kind": "pdf",
+  "source_id": "55318",
+  "publication_date": "04/03/2026",
+  "court": "JUZGADO QUINTO CIVIL",
+  "preserve_original": true,
+  "id": "fe4f63ed28e47e6bea90633c",
+  "text_state": "unverified_snapshot",
+  "checksum": "71b9776ee705932e01a5ad22b150b33ef94b28097c742c73a9714675f885e6a6",
+  "bytes": 359063,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

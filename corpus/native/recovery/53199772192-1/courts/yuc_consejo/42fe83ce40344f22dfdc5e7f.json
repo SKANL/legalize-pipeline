@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53043/0",
+  "title": "Versión pública de sentencia 53043",
+  "kind": "pdf",
+  "source_id": "53043",
+  "publication_date": "11/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "42fe83ce40344f22dfdc5e7f",
+  "text_state": "unverified_snapshot",
+  "checksum": "fac3f6ffd4ed5be6968079a65e00f1b5e5db7b3018fe506cd840beda45c25fae",
+  "bytes": 1004455,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

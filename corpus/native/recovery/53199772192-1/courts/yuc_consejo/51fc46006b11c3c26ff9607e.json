@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56449/0",
+  "title": "Versión pública de sentencia 56449",
+  "kind": "pdf",
+  "source_id": "56449",
+  "publication_date": "28/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "51fc46006b11c3c26ff9607e",
+  "text_state": "unverified_snapshot",
+  "checksum": "ca2daf9837bd367ac498f7d1dc5a86988c107397906295179c145d7a3342f3f1",
+  "bytes": 785956,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

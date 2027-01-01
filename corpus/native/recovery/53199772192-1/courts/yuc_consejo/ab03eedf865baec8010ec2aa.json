@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58367/0",
+  "title": "Versión pública de sentencia 58367",
+  "kind": "pdf",
+  "source_id": "58367",
+  "publication_date": "19/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ab03eedf865baec8010ec2aa",
+  "text_state": "unverified_snapshot",
+  "checksum": "e84f8272eca1edab7c2edb9e49c56653b4a99921f2dd82468ac000bb1f67b780",
+  "bytes": 488304,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

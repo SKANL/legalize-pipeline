@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55343/0",
+  "title": "Versión pública de sentencia 55343",
+  "kind": "pdf",
+  "source_id": "55343",
+  "publication_date": "13/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e95e041229a51ca7602c08e2",
+  "text_state": "unverified_snapshot",
+  "checksum": "1293c3dc5e41c37e3419b7734ea569561e3ec3f873680cc7d183ee278bcf228e",
+  "bytes": 1004154,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

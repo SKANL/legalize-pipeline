@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54496/0",
+  "title": "Versión pública de sentencia 54496",
+  "kind": "pdf",
+  "source_id": "54496",
+  "publication_date": "06/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d16997816ef70811d02149b7",
+  "text_state": "unverified_snapshot",
+  "checksum": "b72aa28dd808302b8563fdf7cb671eb74e880928d4f83d65b85d6da92de4b464",
+  "bytes": 734770,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

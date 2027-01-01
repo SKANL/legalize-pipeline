@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53113/0",
+  "title": "Versión pública de sentencia 53113",
+  "kind": "pdf",
+  "source_id": "53113",
+  "publication_date": "12/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "a70263347afd27862aa20ddd",
+  "text_state": "unverified_snapshot",
+  "checksum": "e871b8524117898acace871ac9440bf4da922af7900e41c28e8f46f8347ca224",
+  "bytes": 756181,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

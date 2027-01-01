@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56629/0",
+  "title": "Versión pública de sentencia 56629",
+  "kind": "pdf",
+  "source_id": "56629",
+  "publication_date": "05/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1e467d198ceb5e00dbdeb440",
+  "text_state": "unverified_snapshot",
+  "checksum": "53c0d51bffdefe192b50ca46d3bd2ac39f30dc011c8e3e2ddc042c336739b8b3",
+  "bytes": 678137,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56163/0",
+  "title": "Versión pública de sentencia 56163",
+  "kind": "pdf",
+  "source_id": "56163",
+  "publication_date": "30/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "81942fab6a66eb28fc3589e4",
+  "text_state": "unverified_snapshot",
+  "checksum": "41e475fcd65403df68455480b2c8f1fb4d3eba0d6e29b112bb7e9569754257ea",
+  "bytes": 633620,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

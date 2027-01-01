@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56313/0",
+  "title": "Versión pública de sentencia 56313",
+  "kind": "pdf",
+  "source_id": "56313",
+  "publication_date": "19/02/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "babfff99e4e003f3745c0107",
+  "text_state": "unverified_snapshot",
+  "checksum": "cd96d2e2df7218e2af19d5fd0a489908ab72a96998a63a333a7c4695b3b427e8",
+  "bytes": 733750,
+  "downloaded": true,
+  "pages": 61,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

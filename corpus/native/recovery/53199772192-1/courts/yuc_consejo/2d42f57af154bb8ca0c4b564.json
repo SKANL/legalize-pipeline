@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56287/0",
+  "title": "Versión pública de sentencia 56287",
+  "kind": "pdf",
+  "source_id": "56287",
+  "publication_date": "14/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2d42f57af154bb8ca0c4b564",
+  "text_state": "unverified_snapshot",
+  "checksum": "9ed46733f8a9fd73b25959d5dea05d3d72ecdd6e740b022255ac185d853956af",
+  "bytes": 1002294,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

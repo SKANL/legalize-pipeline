@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57874/0",
+  "title": "Versión pública de sentencia 57874",
+  "kind": "pdf",
+  "source_id": "57874",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2ea33ff8782385075dc592e3",
+  "text_state": "unverified_snapshot",
+  "checksum": "9f738374364ddac0700592c52fcd2efb29e2aaa55a7b185a5a8b557827ff5141",
+  "bytes": 621109,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

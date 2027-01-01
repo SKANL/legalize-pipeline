@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57126/0",
+  "title": "Versión pública de sentencia 57126",
+  "kind": "pdf",
+  "source_id": "57126",
+  "publication_date": "22/06/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "0d7316591a9de8990b740235",
+  "text_state": "unverified_snapshot",
+  "checksum": "410494bd844cd43595a6757297e6334f0229fc03b493c1a763f5a9c2f016748d",
+  "bytes": 800012,
+  "downloaded": true,
+  "pages": 49,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

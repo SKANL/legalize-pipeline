@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54844/0",
+  "title": "Versión pública de sentencia 54844",
+  "kind": "pdf",
+  "source_id": "54844",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "7d5667d70aaa5657aca22da8",
+  "text_state": "unverified_snapshot",
+  "checksum": "d105e4506e9de8a7f964f46948065ea6c808153b9fb2a828931bd60ab21d3e84",
+  "bytes": 500491,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

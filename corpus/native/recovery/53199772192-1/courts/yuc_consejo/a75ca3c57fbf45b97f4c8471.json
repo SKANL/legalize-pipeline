@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52257/0",
+  "title": "Versión pública de sentencia 52257",
+  "kind": "pdf",
+  "source_id": "52257",
+  "publication_date": "21/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a75ca3c57fbf45b97f4c8471",
+  "text_state": "unverified_snapshot",
+  "checksum": "2bedb5cdb8eed2be4ac1ad67db986f317e0f5958ed7b82defe6bb25647997d62",
+  "bytes": 971130,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

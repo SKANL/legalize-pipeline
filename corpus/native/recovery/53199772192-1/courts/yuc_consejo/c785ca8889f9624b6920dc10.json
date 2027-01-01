@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56296/0",
+  "title": "Versión pública de sentencia 56296",
+  "kind": "pdf",
+  "source_id": "56296",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "c785ca8889f9624b6920dc10",
+  "text_state": "unverified_snapshot",
+  "checksum": "6eb235d779a98e69d272274c59bc0e1b49cfb1531cd458f9fe29e23cd4a21eb3",
+  "bytes": 562259,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

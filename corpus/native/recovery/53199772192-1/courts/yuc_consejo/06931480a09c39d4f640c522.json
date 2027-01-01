@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56300/0",
+  "title": "Versión pública de sentencia 56300",
+  "kind": "pdf",
+  "source_id": "56300",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "06931480a09c39d4f640c522",
+  "text_state": "unverified_snapshot",
+  "checksum": "ea12d86541625931527ba1222696fa0087064b2eb809c4e77c9fabf496b8618b",
+  "bytes": 553024,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

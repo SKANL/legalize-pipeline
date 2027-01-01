@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57869/0",
+  "title": "Versión pública de sentencia 57869",
+  "kind": "pdf",
+  "source_id": "57869",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "96bd2ede6b53b5fb5c8fd0a3",
+  "text_state": "unverified_snapshot",
+  "checksum": "01a8ee8544bd23914e1d2df301d51c9697c6648e4a030ffed2051167c47450cd",
+  "bytes": 819870,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

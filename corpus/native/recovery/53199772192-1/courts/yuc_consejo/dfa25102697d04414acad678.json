@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58007/0",
+  "title": "Versión pública de sentencia 58007",
+  "kind": "pdf",
+  "source_id": "58007",
+  "publication_date": "22/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "dfa25102697d04414acad678",
+  "text_state": "unverified_snapshot",
+  "checksum": "13c81f0d9170e0db2585c9d145311cfa463af647d4aedd01c0cfc39ab4dcb126",
+  "bytes": 821989,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

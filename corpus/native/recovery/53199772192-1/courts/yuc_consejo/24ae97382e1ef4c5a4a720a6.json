@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56311/0",
+  "title": "Versión pública de sentencia 56311",
+  "kind": "pdf",
+  "source_id": "56311",
+  "publication_date": "27/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "24ae97382e1ef4c5a4a720a6",
+  "text_state": "unverified_snapshot",
+  "checksum": "085c9639d2191acd92b75ffb20bd1690daeffcf5489f19af5593d85515cca71b",
+  "bytes": 930209,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

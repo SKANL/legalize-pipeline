@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58104/0",
+  "title": "Versión pública de sentencia 58104",
+  "kind": "pdf",
+  "source_id": "58104",
+  "publication_date": "10/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0be9c9f0e79db47fc285f15b",
+  "text_state": "unverified_snapshot",
+  "checksum": "295a6fb3f3075b285e1aa271416c3938ad84ab9975fe53b049232ab0011f7124",
+  "bytes": 632898,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

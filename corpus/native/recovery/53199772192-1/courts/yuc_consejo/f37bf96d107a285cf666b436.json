@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52147/0",
+  "title": "Versión pública de sentencia 52147",
+  "kind": "pdf",
+  "source_id": "52147",
+  "publication_date": "20/01/2026",
+  "court": "JUZG. 2º MIXTO CIV.,  FAM Y MERC. 2º DJE -TICUL.",
+  "preserve_original": true,
+  "id": "f37bf96d107a285cf666b436",
+  "text_state": "unverified_snapshot",
+  "checksum": "7467ffe2dc53339a9f24769e47629d3a9b903b3482b980dedfc6227cd3b68539",
+  "bytes": 863030,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

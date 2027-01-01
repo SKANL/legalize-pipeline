@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57970/0",
+  "title": "Versión pública de sentencia 57970",
+  "kind": "pdf",
+  "source_id": "57970",
+  "publication_date": "10/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "ea34f6ba34683cae96fe8f7a",
+  "text_state": "unverified_snapshot",
+  "checksum": "a3c17c84a487165f6fc8f70d5d8f3abd5e52f7556c43499f29903743cb710adb",
+  "bytes": 720539,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

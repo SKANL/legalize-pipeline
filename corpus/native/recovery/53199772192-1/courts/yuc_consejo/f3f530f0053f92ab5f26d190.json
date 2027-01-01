@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52267/0",
+  "title": "Versión pública de sentencia 52267",
+  "kind": "pdf",
+  "source_id": "52267",
+  "publication_date": "14/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f3f530f0053f92ab5f26d190",
+  "text_state": "unverified_snapshot",
+  "checksum": "19ade88450a2e0e546104d8ec51b0b6e224e3ba0901b0ff310939444ff8adaa5",
+  "bytes": 560558,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

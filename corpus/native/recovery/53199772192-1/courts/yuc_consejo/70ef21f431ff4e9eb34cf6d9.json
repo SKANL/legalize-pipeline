@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55168/0",
+  "title": "Versión pública de sentencia 55168",
+  "kind": "pdf",
+  "source_id": "55168",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "70ef21f431ff4e9eb34cf6d9",
+  "text_state": "unverified_snapshot",
+  "checksum": "8ae90d390a59ace30e26d32dd1a8fe96c4f2c01893d2e23f27d32fd9e0819238",
+  "bytes": 456337,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

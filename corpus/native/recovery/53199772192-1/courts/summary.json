@@ -1,0 +1,27 @@
+[
+  {
+    "source": "yuc_consejo",
+    "catalogue_urls": 5262,
+    "previously_extracted": 3894,
+    "queued": 1368,
+    "attempted": 914,
+    "statuses": {
+      "extracted": 838,
+      "partial": 76
+    },
+    "pending": 530,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "yuc_tsj",
+    "catalogue_urls": 1399,
+    "previously_extracted": 1368,
+    "queued": 31,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 31,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

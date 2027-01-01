@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52260/0",
+  "title": "Versión pública de sentencia 52260",
+  "kind": "pdf",
+  "source_id": "52260",
+  "publication_date": "06/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c4797287aaeea1cddbcb82e8",
+  "text_state": "unverified_snapshot",
+  "checksum": "d044b364c819147556ea615433e1749c2d4fb8c9565420557948a5045a726e99",
+  "bytes": 1095080,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

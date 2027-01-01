@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53120/0",
+  "title": "Versión pública de sentencia 53120",
+  "kind": "pdf",
+  "source_id": "53120",
+  "publication_date": "23/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "016289e9b5ec350bf2ebf61d",
+  "text_state": "unverified_snapshot",
+  "checksum": "3f726e7802b567d756d0a82069f458d36273d5a5442a642ecc9e21f33cb0f8c3",
+  "bytes": 722997,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

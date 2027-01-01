@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54393/0",
+  "title": "Versión pública de sentencia 54393",
+  "kind": "pdf",
+  "source_id": "54393",
+  "publication_date": "12/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "9e3b704499909cd138a619c7",
+  "text_state": "unverified_snapshot",
+  "checksum": "7da87ee3565f0fcf9ebe23e4c51532f0c387d54bdb6af35c93357ca8993014c9",
+  "bytes": 755790,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

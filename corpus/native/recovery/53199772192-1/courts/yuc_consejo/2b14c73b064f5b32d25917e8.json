@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54386/0",
+  "title": "Versión pública de sentencia 54386",
+  "kind": "pdf",
+  "source_id": "54386",
+  "publication_date": "13/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2b14c73b064f5b32d25917e8",
+  "text_state": "unverified_snapshot",
+  "checksum": "45a45bd18fcd9f8af72d6f8aec38ccb6880b46a5af92bc73dade8d0f4ace8efd",
+  "bytes": 366327,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

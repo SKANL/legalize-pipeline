@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53368/0",
+  "title": "Versión pública de sentencia 53368",
+  "kind": "pdf",
+  "source_id": "53368",
+  "publication_date": "05/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "c077c0081e46dd021734aec7",
+  "text_state": "unverified_snapshot",
+  "checksum": "8a803520a22f45e78376905724e833c70d10a60d589ae3c56fccc1c66ba78968",
+  "bytes": 829332,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

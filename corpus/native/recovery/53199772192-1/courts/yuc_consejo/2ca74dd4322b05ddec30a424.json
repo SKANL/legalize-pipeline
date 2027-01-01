@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55251/0",
+  "title": "Versión pública de sentencia 55251",
+  "kind": "pdf",
+  "source_id": "55251",
+  "publication_date": "20/02/2026",
+  "court": "JUZGADO 3º DE CONTROL DEL 1º DJ SJPAO-PROGRESO",
+  "preserve_original": true,
+  "id": "2ca74dd4322b05ddec30a424",
+  "text_state": "unverified_snapshot",
+  "checksum": "762cfca9461c12d6a01973da1dea58e1f2070db6a8d4e6b6a1821f752f2b3064",
+  "bytes": 422994,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

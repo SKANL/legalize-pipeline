@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56800/0",
+  "title": "Versión pública de sentencia 56800",
+  "kind": "pdf",
+  "source_id": "56800",
+  "publication_date": "22/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6845ce013f4ff7510f1eea1e",
+  "text_state": "unverified_snapshot",
+  "checksum": "a50a4c492d25ab2561d8c4d1595052337439c63ae8cc3f5758b0b1ea204ca096",
+  "bytes": 536082,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

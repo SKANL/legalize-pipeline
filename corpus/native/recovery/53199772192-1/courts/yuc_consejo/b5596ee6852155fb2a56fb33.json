@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54434/0",
+  "title": "Versión pública de sentencia 54434",
+  "kind": "pdf",
+  "source_id": "54434",
+  "publication_date": "03/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "b5596ee6852155fb2a56fb33",
+  "text_state": "unverified_snapshot",
+  "checksum": "e5bb2dd7384992a07dfdf6c48dcd6865d5052d377e2cb6892ad2572717be4a99",
+  "bytes": 363241,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56837/0",
+  "title": "Versión pública de sentencia 56837",
+  "kind": "pdf",
+  "source_id": "56837",
+  "publication_date": "17/04/2026",
+  "court": "JUZGADO DECIMOTERCERO DE ORALIDAD FAMILIAR 1° DJE",
+  "preserve_original": true,
+  "id": "b9bf3dacf27b790a90a66de2",
+  "text_state": "unverified_snapshot",
+  "checksum": "c46bea4e3a7d612e77829ae4c34c5e82d993f2d890fac344be0304a17ea5e4cd",
+  "bytes": 397044,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55266/0",
+  "title": "Versión pública de sentencia 55266",
+  "kind": "pdf",
+  "source_id": "55266",
+  "publication_date": "13/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "f031b272ae56179b490ea653",
+  "text_state": "unverified_snapshot",
+  "checksum": "7c980e4a8435b7f2ec47b6601057a5fa913667ba8f489c799b3e6ef593fc228e",
+  "bytes": 958345,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

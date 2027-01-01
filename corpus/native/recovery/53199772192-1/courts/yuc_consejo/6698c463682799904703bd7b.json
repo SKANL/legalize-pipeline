@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53530/0",
+  "title": "Versión pública de sentencia 53530",
+  "kind": "pdf",
+  "source_id": "53530",
+  "publication_date": "10/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6698c463682799904703bd7b",
+  "text_state": "unverified_snapshot",
+  "checksum": "bdb2e2be3af27a385eae95cd9c7f81b3a4597b658d05aa3729afde0c56ebb3ca",
+  "bytes": 744664,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

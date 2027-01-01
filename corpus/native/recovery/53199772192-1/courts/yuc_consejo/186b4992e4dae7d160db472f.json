@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53532/0",
+  "title": "Versión pública de sentencia 53532",
+  "kind": "pdf",
+  "source_id": "53532",
+  "publication_date": "11/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "186b4992e4dae7d160db472f",
+  "text_state": "unverified_snapshot",
+  "checksum": "392b0182895a82300b8158fb21bb8d4a5e5ea0761fb9575a0bca1bd6f3f85d7e",
+  "bytes": 619414,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53267/0",
+  "title": "Versión pública de sentencia 53267",
+  "kind": "pdf",
+  "source_id": "53267",
+  "publication_date": "13/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1f8ee230b50c3eb5d2ca169d",
+  "text_state": "unverified_snapshot",
+  "checksum": "7f36f7c9a6399975f9a873bbb9e4d757ecfc5d088fb15afd7e7187998e865b51",
+  "bytes": 1241074,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

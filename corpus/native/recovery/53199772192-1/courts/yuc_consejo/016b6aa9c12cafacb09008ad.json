@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55371/0",
+  "title": "Versión pública de sentencia 55371",
+  "kind": "pdf",
+  "source_id": "55371",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "016b6aa9c12cafacb09008ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "20d33aab23bdc92fb38b1f6c2ec31c8752a12172caba8a30aed3bf594ae7e191",
+  "bytes": 477902,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

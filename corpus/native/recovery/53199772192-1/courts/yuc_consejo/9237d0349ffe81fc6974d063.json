@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55186/0",
+  "title": "Versión pública de sentencia 55186",
+  "kind": "pdf",
+  "source_id": "55186",
+  "publication_date": "30/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9237d0349ffe81fc6974d063",
+  "text_state": "unverified_snapshot",
+  "checksum": "7c6fdbdad595ae7e012b12e88b11dbc675957d8d98c3ac3217ee7bc9bb7c858d",
+  "bytes": 743212,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

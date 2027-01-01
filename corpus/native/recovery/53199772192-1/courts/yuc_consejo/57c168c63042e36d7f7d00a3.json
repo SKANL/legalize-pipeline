@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52254/0",
+  "title": "Versión pública de sentencia 52254",
+  "kind": "pdf",
+  "source_id": "52254",
+  "publication_date": "27/01/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "57c168c63042e36d7f7d00a3",
+  "text_state": "unverified_snapshot",
+  "checksum": "988bcab6e4032f8be02c7f084b5ff12ec29c5f78a79a04626e545f4ac6035ec9",
+  "bytes": 360627,
+  "downloaded": true,
+  "pages": 31,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

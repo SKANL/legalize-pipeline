@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53033/0",
+  "title": "Versión pública de sentencia 53033",
+  "kind": "pdf",
+  "source_id": "53033",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0be8c0ff83fff26fbf827c64",
+  "text_state": "unverified_snapshot",
+  "checksum": "901d6531feae4a593f44ded76794c8a3d875e008a020e2585a21f1d86c33c2aa",
+  "bytes": 930684,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

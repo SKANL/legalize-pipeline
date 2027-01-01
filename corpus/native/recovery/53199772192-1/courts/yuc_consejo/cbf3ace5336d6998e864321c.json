@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53014/0",
+  "title": "Versión pública de sentencia 53014",
+  "kind": "pdf",
+  "source_id": "53014",
+  "publication_date": "26/02/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "cbf3ace5336d6998e864321c",
+  "text_state": "unverified_snapshot",
+  "checksum": "887e6f55e441ccccdbb6a6aaa10f198207ef58f4cc5bdeba54c935296fc3a683",
+  "bytes": 357881,
+  "downloaded": true,
+  "pages": 54,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

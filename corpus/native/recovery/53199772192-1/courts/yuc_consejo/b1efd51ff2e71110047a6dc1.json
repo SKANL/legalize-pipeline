@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54274/0",
+  "title": "Versión pública de sentencia 54274",
+  "kind": "pdf",
+  "source_id": "54274",
+  "publication_date": "10/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b1efd51ff2e71110047a6dc1",
+  "text_state": "unverified_snapshot",
+  "checksum": "4a46a622230cebec544a6b92f0b957a1f6cde4a71c4fe22b3fec75be79bdde40",
+  "bytes": 732013,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

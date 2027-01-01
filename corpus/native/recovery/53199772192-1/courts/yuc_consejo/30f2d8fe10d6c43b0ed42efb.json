@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54835/0",
+  "title": "Versión pública de sentencia 54835",
+  "kind": "pdf",
+  "source_id": "54835",
+  "publication_date": "10/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "30f2d8fe10d6c43b0ed42efb",
+  "text_state": "unverified_snapshot",
+  "checksum": "1f6178a42e4181dacc4aa54d15093d0bc0f0cff297807d37830804742a0c7f81",
+  "bytes": 658192,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54718/0",
+  "title": "Versión pública de sentencia 54718",
+  "kind": "pdf",
+  "source_id": "54718",
+  "publication_date": "27/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "702b96aeca5c2e5473d74e22",
+  "text_state": "unverified_snapshot",
+  "checksum": "38d5da1c1286b41656b883d58027f543e4299027bd689f88980378d79119f075",
+  "bytes": 616153,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

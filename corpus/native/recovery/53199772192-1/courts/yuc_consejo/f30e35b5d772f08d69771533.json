@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57152/0",
+  "title": "Versión pública de sentencia 57152",
+  "kind": "pdf",
+  "source_id": "57152",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f30e35b5d772f08d69771533",
+  "text_state": "unverified_snapshot",
+  "checksum": "723be0bd36dee6008e106daee91e6a3326408c851b7abd7935961f9111170aeb",
+  "bytes": 891115,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58041/0",
+  "title": "Versión pública de sentencia 58041",
+  "kind": "pdf",
+  "source_id": "58041",
+  "publication_date": "26/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "17210bef62797c2de5fdd718",
+  "text_state": "unverified_snapshot",
+  "checksum": "9d1e93913bb80909009939e006698c70dc9f28ee38d552660fae31c2447159bb",
+  "bytes": 1026955,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

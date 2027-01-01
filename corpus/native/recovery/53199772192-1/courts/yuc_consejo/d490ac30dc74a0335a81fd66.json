@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57128/0",
+  "title": "Versión pública de sentencia 57128",
+  "kind": "pdf",
+  "source_id": "57128",
+  "publication_date": "23/06/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "d490ac30dc74a0335a81fd66",
+  "text_state": "unverified_snapshot",
+  "checksum": "67864ac1e11ccc28c4a42648a16fe79952a2d5b344c3f8fb7870fdb3d3d9f75a",
+  "bytes": 1379448,
+  "downloaded": true,
+  "pages": 58,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

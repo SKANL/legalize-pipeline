@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55349/0",
+  "title": "Versión pública de sentencia 55349",
+  "kind": "pdf",
+  "source_id": "55349",
+  "publication_date": "27/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "3efc15c6582294373bc57f7b",
+  "text_state": "unverified_snapshot",
+  "checksum": "0afd74a7091e0c1c6f9af25e2823cc1dd9cd370447fafffa7974d5b108208b57",
+  "bytes": 793279,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

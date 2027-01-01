@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55200/0",
+  "title": "Versión pública de sentencia 55200",
+  "kind": "pdf",
+  "source_id": "55200",
+  "publication_date": "13/04/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "2f8b91959ce592c37e664308",
+  "text_state": "unverified_snapshot",
+  "checksum": "6b4cadcb9e889666ce5383be9cea42b21eb70c90672a037d47c2630d82d42663",
+  "bytes": 963714,
+  "downloaded": true,
+  "pages": 58,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

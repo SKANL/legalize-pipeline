@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54463/0",
+  "title": "Versión pública de sentencia 54463",
+  "kind": "pdf",
+  "source_id": "54463",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "97fca49fab09d0ff1f383c58",
+  "text_state": "unverified_snapshot",
+  "checksum": "5ab52665a87c20e57f03c0c146a9db1897f5ca4ff1f3001367556fc87499a8ea",
+  "bytes": 928879,
+  "downloaded": true,
+  "pages": 33,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55198/0",
+  "title": "Versión pública de sentencia 55198",
+  "kind": "pdf",
+  "source_id": "55198",
+  "publication_date": "16/04/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "8e6cbe0443c98f508e886894",
+  "text_state": "unverified_snapshot",
+  "checksum": "69e3c6fdde8928dfcda76459fd2d65e10e3e0a6d490373325ff7d4a1a654ed5f",
+  "bytes": 1433330,
+  "downloaded": true,
+  "pages": 71,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

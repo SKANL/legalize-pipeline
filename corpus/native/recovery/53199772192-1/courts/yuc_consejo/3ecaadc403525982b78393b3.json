@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53193/0",
+  "title": "Versión pública de sentencia 53193",
+  "kind": "pdf",
+  "source_id": "53193",
+  "publication_date": "11/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "3ecaadc403525982b78393b3",
+  "text_state": "unverified_snapshot",
+  "checksum": "60fc4f25d38084a4fefb8ff27740c836d33ea4a5a800136e8d469c5ec0e7f0b8",
+  "bytes": 805002,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

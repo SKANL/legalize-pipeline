@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53156/0",
+  "title": "Versión pública de sentencia 53156",
+  "kind": "pdf",
+  "source_id": "53156",
+  "publication_date": "26/02/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "7ec2a1946205068c14b1eb6c",
+  "text_state": "unverified_snapshot",
+  "checksum": "46f131abedcd3817a939993d8b08b19120ba6eab78282a2ccb6ff437c45e0842",
+  "bytes": 1336786,
+  "downloaded": true,
+  "pages": 88,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

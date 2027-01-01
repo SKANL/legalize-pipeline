@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56161/0",
+  "title": "Versión pública de sentencia 56161",
+  "kind": "pdf",
+  "source_id": "56161",
+  "publication_date": "30/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "75dd2ba56ff128a7da7efbc2",
+  "text_state": "unverified_snapshot",
+  "checksum": "33904ce61a5d0ce5b9e0a9fa217cc0a64d122cfaeaf0584866fa40a346d4b73d",
+  "bytes": 1146495,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

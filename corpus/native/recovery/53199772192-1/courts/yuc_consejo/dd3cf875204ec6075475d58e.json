@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57983/0",
+  "title": "Versión pública de sentencia 57983",
+  "kind": "pdf",
+  "source_id": "57983",
+  "publication_date": "15/06/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "dd3cf875204ec6075475d58e",
+  "text_state": "unverified_snapshot",
+  "checksum": "1fdb4578417ba81873244c79981ce219f33950fc78777ff8ca4b23c71da06f51",
+  "bytes": 640878,
+  "downloaded": true,
+  "pages": 55,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

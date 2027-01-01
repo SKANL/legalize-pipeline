@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53534/0",
+  "title": "Versión pública de sentencia 53534",
+  "kind": "pdf",
+  "source_id": "53534",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "57fbdc7158bd84f1c5082be9",
+  "text_state": "unverified_snapshot",
+  "checksum": "b34fc8c28790ec14e1d2aee4cdb3d18104e0405795b8277959220dc6493ce916",
+  "bytes": 456768,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

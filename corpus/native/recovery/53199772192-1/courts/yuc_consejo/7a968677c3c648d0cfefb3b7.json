@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55443/0",
+  "title": "Versión pública de sentencia 55443",
+  "kind": "pdf",
+  "source_id": "55443",
+  "publication_date": "27/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "7a968677c3c648d0cfefb3b7",
+  "text_state": "unverified_snapshot",
+  "checksum": "2538b5ee96d527952bad43c19d6ec0a7a6e03805efb341b9d47f42b0ebcee8b5",
+  "bytes": 864020,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

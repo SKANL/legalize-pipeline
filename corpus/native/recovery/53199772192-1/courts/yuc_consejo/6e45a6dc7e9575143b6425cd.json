@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54041/0",
+  "title": "Versión pública de sentencia 54041",
+  "kind": "pdf",
+  "source_id": "54041",
+  "publication_date": "20/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6e45a6dc7e9575143b6425cd",
+  "text_state": "unverified_snapshot",
+  "checksum": "f8bace7b2e63881c6aa494d980e9a3fbaba7303cd4c8627ee6503d401f51582c",
+  "bytes": 801720,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

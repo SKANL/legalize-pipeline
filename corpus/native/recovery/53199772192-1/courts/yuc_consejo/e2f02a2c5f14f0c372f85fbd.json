@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56434/0",
+  "title": "Versión pública de sentencia 56434",
+  "kind": "pdf",
+  "source_id": "56434",
+  "publication_date": "21/05/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "e2f02a2c5f14f0c372f85fbd",
+  "text_state": "unverified_snapshot",
+  "checksum": "9c3ca0b06de12c1ccd2e0d4153c6b6a0b9e85d3a0be7af7929b0b4244a73007f",
+  "bytes": 460465,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

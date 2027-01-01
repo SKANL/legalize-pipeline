@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54464/0",
+  "title": "Versión pública de sentencia 54464",
+  "kind": "pdf",
+  "source_id": "54464",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "f4eeeb70fa9c20dcc263d7c3",
+  "text_state": "unverified_snapshot",
+  "checksum": "778a2288bcc2d05dd29358703bd33b5c3bd29f517f8270b9b9ef826601d40f7b",
+  "bytes": 761610,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

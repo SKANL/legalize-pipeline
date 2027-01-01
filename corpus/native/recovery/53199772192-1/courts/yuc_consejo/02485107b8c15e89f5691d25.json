@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52376/0",
+  "title": "Versión pública de sentencia 52376",
+  "kind": "pdf",
+  "source_id": "52376",
+  "publication_date": "27/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "02485107b8c15e89f5691d25",
+  "text_state": "unverified_snapshot",
+  "checksum": "56982f399560dc175a4cd8f026daaea515a7b83369f8dc098094574e0ce6be3b",
+  "bytes": 388954,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

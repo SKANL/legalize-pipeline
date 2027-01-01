@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56218/0",
+  "title": "Versión pública de sentencia 56218",
+  "kind": "pdf",
+  "source_id": "56218",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 2º DJ SJPAO-KANASIN",
+  "preserve_original": true,
+  "id": "427e489d83da8548e88febfe",
+  "text_state": "unverified_snapshot",
+  "checksum": "443fe39ac723a853abd7bfc95181f9752eb6c8c1c7098ef0d49aaad84ef79801",
+  "bytes": 508579,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

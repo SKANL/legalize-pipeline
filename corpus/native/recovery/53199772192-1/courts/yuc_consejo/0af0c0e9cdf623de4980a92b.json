@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55185/0",
+  "title": "Versión pública de sentencia 55185",
+  "kind": "pdf",
+  "source_id": "55185",
+  "publication_date": "19/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0af0c0e9cdf623de4980a92b",
+  "text_state": "unverified_snapshot",
+  "checksum": "db2635bb66db032601df8db395f6ef1e5c94712e5dac82d5b3b2dcf4fdb77b32",
+  "bytes": 703725,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

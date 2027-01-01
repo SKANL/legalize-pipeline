@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56322/0",
+  "title": "Versión pública de sentencia 56322",
+  "kind": "pdf",
+  "source_id": "56322",
+  "publication_date": "10/03/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "3bd337e711203b3b25e60211",
+  "text_state": "unverified_snapshot",
+  "checksum": "365e97cf39cc07eea4c7fa585bf7b0c0a52cd9b9f2eb0ada97da0ceb3537b40a",
+  "bytes": 842906,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

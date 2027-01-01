@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52382/0",
+  "title": "Versión pública de sentencia 52382",
+  "kind": "pdf",
+  "source_id": "52382",
+  "publication_date": "29/01/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "46b794d39f9ce886d0e4d335",
+  "text_state": "unverified_snapshot",
+  "checksum": "74d04cd4463855a7f61dec0792cafe8de7d95c5301ae704d6d9b122c27dd8319",
+  "bytes": 336561,
+  "downloaded": true,
+  "pages": 45,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52371/0",
+  "title": "Versión pública de sentencia 52371",
+  "kind": "pdf",
+  "source_id": "52371",
+  "publication_date": "27/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c2a8aaffffdb204a42d35d61",
+  "text_state": "unverified_snapshot",
+  "checksum": "9c3a6d8da33c7e1afa41c55e166549a0d1a80c7daa1d14ea0484c5f90469e4d9",
+  "bytes": 356978,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

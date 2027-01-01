@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54507/0",
+  "title": "Versión pública de sentencia 54507",
+  "kind": "pdf",
+  "source_id": "54507",
+  "publication_date": "25/03/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "f2e00df058301b9cdaf203aa",
+  "text_state": "unverified_snapshot",
+  "checksum": "71c7f1ed20e8f466f3d504a7c3f36d9611e746c802e154447b1d9bc749dd1104",
+  "bytes": 1130631,
+  "downloaded": true,
+  "pages": 79,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

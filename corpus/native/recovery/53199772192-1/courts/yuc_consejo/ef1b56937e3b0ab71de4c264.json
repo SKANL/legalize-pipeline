@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52393/0",
+  "title": "Versión pública de sentencia 52393",
+  "kind": "pdf",
+  "source_id": "52393",
+  "publication_date": "08/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ef1b56937e3b0ab71de4c264",
+  "text_state": "unverified_snapshot",
+  "checksum": "e02a76c6d17f7c88e26811979904bc29de4c26880a73662cb0b838bd9f6f5836",
+  "bytes": 658902,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

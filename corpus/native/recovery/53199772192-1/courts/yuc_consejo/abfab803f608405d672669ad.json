@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58185/0",
+  "title": "Versión pública de sentencia 58185",
+  "kind": "pdf",
+  "source_id": "58185",
+  "publication_date": "09/07/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "abfab803f608405d672669ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "916e07aca776dbdd9e91ee9816919e6a74a3e0184693e54ddfbabaf4d3be4175",
+  "bytes": 870415,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

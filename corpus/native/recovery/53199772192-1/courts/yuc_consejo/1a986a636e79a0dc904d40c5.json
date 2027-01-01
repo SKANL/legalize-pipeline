@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52434/0",
+  "title": "Versión pública de sentencia 52434",
+  "kind": "pdf",
+  "source_id": "52434",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1a986a636e79a0dc904d40c5",
+  "text_state": "unverified_snapshot",
+  "checksum": "026ed87497af8b377cc66bbc7c691081304b8f85375b8f7c4cf6a2650aa9d614",
+  "bytes": 711180,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

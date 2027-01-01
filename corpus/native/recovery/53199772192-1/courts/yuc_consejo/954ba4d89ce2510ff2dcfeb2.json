@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58186/0",
+  "title": "Versión pública de sentencia 58186",
+  "kind": "pdf",
+  "source_id": "58186",
+  "publication_date": "15/07/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "954ba4d89ce2510ff2dcfeb2",
+  "text_state": "unverified_snapshot",
+  "checksum": "4cd5fde150ee10f0ec9022daf1da424c2063e41fd7e70c7377736ac4f1bc5dce",
+  "bytes": 683277,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

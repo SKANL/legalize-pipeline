@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58105/0",
+  "title": "Versión pública de sentencia 58105",
+  "kind": "pdf",
+  "source_id": "58105",
+  "publication_date": "11/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "dc1265bef80c6a535492e187",
+  "text_state": "unverified_snapshot",
+  "checksum": "b6c82dc9e60ab03b425a58316465eccb2a2cf8808de4aa83c3580b2ae506a4b3",
+  "bytes": 615547,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54462/0",
+  "title": "Versión pública de sentencia 54462",
+  "kind": "pdf",
+  "source_id": "54462",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "4e1aa8dc9042edf3af0050db",
+  "text_state": "unverified_snapshot",
+  "checksum": "58db92fb3e863b9cd0ec8ebcd4234a5396165f3ae42d4828b08915589fe282b0",
+  "bytes": 780960,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

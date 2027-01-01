@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54460/0",
+  "title": "Versión pública de sentencia 54460",
+  "kind": "pdf",
+  "source_id": "54460",
+  "publication_date": "25/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "dca7a0651a63749dec8767eb",
+  "text_state": "unverified_snapshot",
+  "checksum": "acf62712d9b65391054d91150806a3a37119aa9241943a554b563d9fd5d95a42",
+  "bytes": 743215,
+  "downloaded": true,
+  "pages": 33,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

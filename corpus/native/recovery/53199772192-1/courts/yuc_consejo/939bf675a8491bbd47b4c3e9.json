@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56669/0",
+  "title": "Versión pública de sentencia 56669",
+  "kind": "pdf",
+  "source_id": "56669",
+  "publication_date": "27/05/2026",
+  "court": "JUZGADO DECIMOSEGUNDO DE ORALIDAD FAMILIAR 1° DJE",
+  "preserve_original": true,
+  "id": "939bf675a8491bbd47b4c3e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "e10d76757e88bd5fca58a69e29f97bc671f8f92698ccabce1e09e3fd4be5a5fa",
+  "bytes": 466635,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

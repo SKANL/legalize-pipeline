@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56480/0",
+  "title": "Versión pública de sentencia 56480",
+  "kind": "pdf",
+  "source_id": "56480",
+  "publication_date": "26/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "6a7c30ce4db4487ea7f0c303",
+  "text_state": "unverified_snapshot",
+  "checksum": "1f0ef8a78a23622130221f7bf6945472f972774d33356d8c485fa50d04631ce1",
+  "bytes": 310217,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    4
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

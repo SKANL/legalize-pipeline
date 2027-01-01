@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56453/0",
+  "title": "Versión pública de sentencia 56453",
+  "kind": "pdf",
+  "source_id": "56453",
+  "publication_date": "18/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "89c1d5f559e64b3342e3c11c",
+  "text_state": "unverified_snapshot",
+  "checksum": "37d8d16cfd886e6de284c363cc6b7ba2a57b52570eb06f3a12b5105dc71ab392",
+  "bytes": 811671,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

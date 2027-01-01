@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58378/0",
+  "title": "Versión pública de sentencia 58378",
+  "kind": "pdf",
+  "source_id": "58378",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "233b341f9f17927a717e7c7b",
+  "text_state": "unverified_snapshot",
+  "checksum": "db79c29193f4e895dcfc0e3e20f5257d3b0161100604bf31249ef9f394b4d9e8",
+  "bytes": 368705,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

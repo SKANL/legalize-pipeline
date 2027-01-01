@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56024/0",
+  "title": "Versión pública de sentencia 56024",
+  "kind": "pdf",
+  "source_id": "56024",
+  "publication_date": "11/05/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "e6190f9cfb3aa79674e80711",
+  "text_state": "unverified_snapshot",
+  "checksum": "b093bb3e664dba4a0cb7b60f79c1cf756ff9cb85c3660541e8bfc78bd16651df",
+  "bytes": 945129,
+  "downloaded": true,
+  "pages": 57,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

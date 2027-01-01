@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54841/0",
+  "title": "Versión pública de sentencia 54841",
+  "kind": "pdf",
+  "source_id": "54841",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "0f0d20bb0039cb7a20ee481a",
+  "text_state": "unverified_snapshot",
+  "checksum": "0ceff52076ae6c0a99a8b7ea74ab3956ecd9bc51c3c7a4fb8eb37b8b8321f6ba",
+  "bytes": 541159,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

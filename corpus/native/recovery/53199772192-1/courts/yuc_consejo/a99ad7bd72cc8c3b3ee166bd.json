@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55013/0",
+  "title": "Versión pública de sentencia 55013",
+  "kind": "pdf",
+  "source_id": "55013",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a99ad7bd72cc8c3b3ee166bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "45a10b5aad2416858490479e2574e433a5787abad6dbec46279812af9271d923",
+  "bytes": 470534,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

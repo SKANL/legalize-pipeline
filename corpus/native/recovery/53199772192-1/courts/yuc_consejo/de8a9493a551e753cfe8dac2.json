@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57872/0",
+  "title": "Versión pública de sentencia 57872",
+  "kind": "pdf",
+  "source_id": "57872",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "de8a9493a551e753cfe8dac2",
+  "text_state": "unverified_snapshot",
+  "checksum": "130a9c6941f97adfce2f15b13eca3794c043f86fd8fd3dbd4711a0b92d593032",
+  "bytes": 1475072,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

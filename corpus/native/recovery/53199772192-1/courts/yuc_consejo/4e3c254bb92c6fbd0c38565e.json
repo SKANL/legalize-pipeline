@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53010/0",
+  "title": "Versión pública de sentencia 53010",
+  "kind": "pdf",
+  "source_id": "53010",
+  "publication_date": "25/02/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "4e3c254bb92c6fbd0c38565e",
+  "text_state": "unverified_snapshot",
+  "checksum": "8afeb268fa218177ad152f8a10d9108e830d7bec7a71c0de0b04d9ea0a0b4f15",
+  "bytes": 374179,
+  "downloaded": true,
+  "pages": 57,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

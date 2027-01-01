@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55708/0",
+  "title": "Versión pública de sentencia 55708",
+  "kind": "pdf",
+  "source_id": "55708",
+  "publication_date": "08/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a5bb92d7505899fbb165694e",
+  "text_state": "unverified_snapshot",
+  "checksum": "e2708e7c75c42d5d71bbb6771f3a2a641cfc369990a9004f6726b59ceb104383",
+  "bytes": 645087,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

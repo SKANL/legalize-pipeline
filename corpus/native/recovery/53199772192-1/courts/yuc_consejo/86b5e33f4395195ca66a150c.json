@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56461/0",
+  "title": "Versión pública de sentencia 56461",
+  "kind": "pdf",
+  "source_id": "56461",
+  "publication_date": "20/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "86b5e33f4395195ca66a150c",
+  "text_state": "unverified_snapshot",
+  "checksum": "e62bb9af72d300ca46eb5472c13e92205b29c8559395c54dfb47434d8fceac2d",
+  "bytes": 728241,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

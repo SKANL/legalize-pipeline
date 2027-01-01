@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54435/0",
+  "title": "Versión pública de sentencia 54435",
+  "kind": "pdf",
+  "source_id": "54435",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "e3bf7efb9116907b76f53915",
+  "text_state": "unverified_snapshot",
+  "checksum": "da7d94225230b0262f85fabc1edfc753d433b315563db9419dd8c22f6b594cdf",
+  "bytes": 377746,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

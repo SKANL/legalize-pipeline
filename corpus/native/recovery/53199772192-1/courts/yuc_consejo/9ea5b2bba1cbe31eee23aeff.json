@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56993/0",
+  "title": "Versión pública de sentencia 56993",
+  "kind": "pdf",
+  "source_id": "56993",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO TERCERO CIVIL",
+  "preserve_original": true,
+  "id": "9ea5b2bba1cbe31eee23aeff",
+  "text_state": "unverified_snapshot",
+  "checksum": "f44f7de85c7e931ddc4bb21cce6f2a52e0618e8a99ec6aadbfff6c0860c028aa",
+  "bytes": 528638,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

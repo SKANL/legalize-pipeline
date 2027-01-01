@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56432/0",
+  "title": "Versión pública de sentencia 56432",
+  "kind": "pdf",
+  "source_id": "56432",
+  "publication_date": "11/05/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "877f0a91256ebb967ecbeaa8",
+  "text_state": "unverified_snapshot",
+  "checksum": "0c1b3dbc7eb7bb8f2156c94d52e46aced3c6f81ed200cf908c8ac41ca94f7b00",
+  "bytes": 290193,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

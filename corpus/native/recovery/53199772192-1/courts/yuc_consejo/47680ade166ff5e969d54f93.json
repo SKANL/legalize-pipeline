@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53029/0",
+  "title": "Versión pública de sentencia 53029",
+  "kind": "pdf",
+  "source_id": "53029",
+  "publication_date": "03/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "47680ade166ff5e969d54f93",
+  "text_state": "unverified_snapshot",
+  "checksum": "70091e5ab6b3eb8481481a94d74fdf38bf61cf525558df55971cb15d60650d62",
+  "bytes": 996367,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

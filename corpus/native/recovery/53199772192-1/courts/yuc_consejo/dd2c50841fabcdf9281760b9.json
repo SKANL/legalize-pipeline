@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58380/0",
+  "title": "Versión pública de sentencia 58380",
+  "kind": "pdf",
+  "source_id": "58380",
+  "publication_date": "24/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "dd2c50841fabcdf9281760b9",
+  "text_state": "unverified_snapshot",
+  "checksum": "a0d6c983820b119fa16c017e58426f21625d693e6f54466b2a2c225d745610c3",
+  "bytes": 488797,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

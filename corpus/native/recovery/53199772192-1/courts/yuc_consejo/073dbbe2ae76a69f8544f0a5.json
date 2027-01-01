@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54143/0",
+  "title": "Versión pública de sentencia 54143",
+  "kind": "pdf",
+  "source_id": "54143",
+  "publication_date": "13/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "073dbbe2ae76a69f8544f0a5",
+  "text_state": "unverified_snapshot",
+  "checksum": "bb614f76978775bce3335e1f43dc5ae9c3183d33a9fc8e096e1d508f25da8b42",
+  "bytes": 994366,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

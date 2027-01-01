@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53830/0",
+  "title": "Versión pública de sentencia 53830",
+  "kind": "pdf",
+  "source_id": "53830",
+  "publication_date": "23/02/2026",
+  "court": "JUZGADO CUARTO CIVIL",
+  "preserve_original": true,
+  "id": "a772cbe3bb0a2a69b88786a4",
+  "text_state": "unverified_snapshot",
+  "checksum": "2e443393c4f8aecb2d9c45d036741fe2021b744a0efdc3045b7d62602935cf4d",
+  "bytes": 317082,
+  "downloaded": true,
+  "pages": 69,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    28
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

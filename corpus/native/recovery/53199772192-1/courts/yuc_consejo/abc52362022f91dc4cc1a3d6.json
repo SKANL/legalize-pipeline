@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55972/0",
+  "title": "Versión pública de sentencia 55972",
+  "kind": "pdf",
+  "source_id": "55972",
+  "publication_date": "04/03/2026",
+  "court": "JUZGADO CUARTO CIVIL",
+  "preserve_original": true,
+  "id": "abc52362022f91dc4cc1a3d6",
+  "text_state": "unverified_snapshot",
+  "checksum": "f7dc98b2134f7ac11b75d3e0f7c38ea3a12c02de8a2d4ef2bd87b7b0c7048aed",
+  "bytes": 491151,
+  "downloaded": true,
+  "pages": 90,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    90
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

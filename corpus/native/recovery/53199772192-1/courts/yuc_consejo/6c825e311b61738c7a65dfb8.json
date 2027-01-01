@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55500/0",
+  "title": "Versión pública de sentencia 55500",
+  "kind": "pdf",
+  "source_id": "55500",
+  "publication_date": "17/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "6c825e311b61738c7a65dfb8",
+  "text_state": "unverified_snapshot",
+  "checksum": "c6c6030e6fb69c5062301b34a709640f59b44436c91bd26cd665e267edc6418b",
+  "bytes": 245160,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

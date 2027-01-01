@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55031/0",
+  "title": "Versión pública de sentencia 55031",
+  "kind": "pdf",
+  "source_id": "55031",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e8f0baad890a9675cc7d7c37",
+  "text_state": "unverified_snapshot",
+  "checksum": "5048262aff025d2ede5f6b23260fb4ca0c29fcfb98d99a6f5c65cb7ffabf5b40",
+  "bytes": 646567,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

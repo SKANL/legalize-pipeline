@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54396/0",
+  "title": "Versión pública de sentencia 54396",
+  "kind": "pdf",
+  "source_id": "54396",
+  "publication_date": "25/03/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "beb303ab93c82a85c1fc783b",
+  "text_state": "unverified_snapshot",
+  "checksum": "320a9d79feba66b8dbd99beaf9cd6d76306d27df0d6dfca3a7087765368cd307",
+  "bytes": 1853583,
+  "downloaded": true,
+  "pages": 132,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

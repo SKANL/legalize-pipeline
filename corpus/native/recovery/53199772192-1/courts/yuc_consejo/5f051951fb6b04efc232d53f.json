@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57974/0",
+  "title": "Versión pública de sentencia 57974",
+  "kind": "pdf",
+  "source_id": "57974",
+  "publication_date": "19/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "5f051951fb6b04efc232d53f",
+  "text_state": "unverified_snapshot",
+  "checksum": "1de32ea1162c26801b5f67d23f1e0131b04d5b42fa982424dab0cb0206aaccdf",
+  "bytes": 639657,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

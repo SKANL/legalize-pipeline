@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55167/0",
+  "title": "Versión pública de sentencia 55167",
+  "kind": "pdf",
+  "source_id": "55167",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "57f36c77cb4bfc880e2352a8",
+  "text_state": "unverified_snapshot",
+  "checksum": "a93708830c63ebab341d01a4aef5d7432232a88a1746bb974bd3229d859f2881",
+  "bytes": 649025,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

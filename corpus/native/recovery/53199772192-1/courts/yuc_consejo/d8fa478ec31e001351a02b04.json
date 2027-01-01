@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52465/0",
+  "title": "Versión pública de sentencia 52465",
+  "kind": "pdf",
+  "source_id": "52465",
+  "publication_date": "22/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d8fa478ec31e001351a02b04",
+  "text_state": "unverified_snapshot",
+  "checksum": "6d3cdca6dedc39a7530854ac6092c88699e609339157d0889b9b7f89db274b81",
+  "bytes": 274200,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54768/0",
+  "title": "Versión pública de sentencia 54768",
+  "kind": "pdf",
+  "source_id": "54768",
+  "publication_date": "13/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7ea8b6b6466c25167553750c",
+  "text_state": "unverified_snapshot",
+  "checksum": "08cf1207b10456f0737a2524c3f4bf6b71b995f15ce3b8dae90e2c11c300b781",
+  "bytes": 829704,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

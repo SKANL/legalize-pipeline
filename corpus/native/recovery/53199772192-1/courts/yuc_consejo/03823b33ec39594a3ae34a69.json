@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54780/0",
+  "title": "Versión pública de sentencia 54780",
+  "kind": "pdf",
+  "source_id": "54780",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "03823b33ec39594a3ae34a69",
+  "text_state": "unverified_snapshot",
+  "checksum": "4530a11e304e88644017f387fced0d275a4b8adc8d2e1c8c2f64f69d78be1d99",
+  "bytes": 951988,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

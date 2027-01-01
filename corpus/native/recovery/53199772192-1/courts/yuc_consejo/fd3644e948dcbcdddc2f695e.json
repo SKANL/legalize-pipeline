@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57972/0",
+  "title": "Versión pública de sentencia 57972",
+  "kind": "pdf",
+  "source_id": "57972",
+  "publication_date": "05/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "fd3644e948dcbcdddc2f695e",
+  "text_state": "unverified_snapshot",
+  "checksum": "004a4b461a4ad9b5e38b3622f52c6503866ef14cc2f1815e1984e76a0ec19fe9",
+  "bytes": 239872,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

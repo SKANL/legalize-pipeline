@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53345/0",
+  "title": "Versión pública de sentencia 53345",
+  "kind": "pdf",
+  "source_id": "53345",
+  "publication_date": "09/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "1791a6c3f42b1c5f22726dc6",
+  "text_state": "unverified_snapshot",
+  "checksum": "85fdaf75c57748dbc31a909d7ff604e2f53ee2cb35debe302b1b905ac472f977",
+  "bytes": 949850,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

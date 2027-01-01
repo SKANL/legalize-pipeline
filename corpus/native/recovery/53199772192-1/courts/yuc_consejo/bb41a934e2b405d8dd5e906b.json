@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55710/0",
+  "title": "Versión pública de sentencia 55710",
+  "kind": "pdf",
+  "source_id": "55710",
+  "publication_date": "17/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bb41a934e2b405d8dd5e906b",
+  "text_state": "unverified_snapshot",
+  "checksum": "2326ea867381e2f970353a8d2a863946916b9b08b7499a155dffd3247f4d707b",
+  "bytes": 1116413,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

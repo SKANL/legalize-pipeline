@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58356/0",
+  "title": "Versión pública de sentencia 58356",
+  "kind": "pdf",
+  "source_id": "58356",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a036b25ddebfddd00b25c4ca",
+  "text_state": "unverified_snapshot",
+  "checksum": "df70fa45a1fc2396391e957820a8ab17631b073b8b441d5e0916b9feda0f9733",
+  "bytes": 269534,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

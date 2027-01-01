@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52466/0",
+  "title": "Versión pública de sentencia 52466",
+  "kind": "pdf",
+  "source_id": "52466",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "8aa50adedb05133ee7d99c5e",
+  "text_state": "unverified_snapshot",
+  "checksum": "7742b8ba01c8f3c3045aecc91bc1337918e3dfdf7f380055adcd681d2791e0f6",
+  "bytes": 338744,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

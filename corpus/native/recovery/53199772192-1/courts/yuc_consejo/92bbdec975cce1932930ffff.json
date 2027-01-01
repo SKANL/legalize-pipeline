@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55081/0",
+  "title": "Versión pública de sentencia 55081",
+  "kind": "pdf",
+  "source_id": "55081",
+  "publication_date": "10/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "92bbdec975cce1932930ffff",
+  "text_state": "unverified_snapshot",
+  "checksum": "0bfcc4bbb0b6df662423d9f3213d772f35f349752c9cf6c7e657b625d7351d53",
+  "bytes": 452940,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

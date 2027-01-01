@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52693/0",
+  "title": "Versión pública de sentencia 52693",
+  "kind": "pdf",
+  "source_id": "52693",
+  "publication_date": "23/01/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "9b7c895894427b54d0aef374",
+  "text_state": "unverified_snapshot",
+  "checksum": "70530283d03c8ad28b1cd11471811c33ca3a8bdfc3e92d88d8262a48dfb5da91",
+  "bytes": 1319625,
+  "downloaded": true,
+  "pages": 85,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

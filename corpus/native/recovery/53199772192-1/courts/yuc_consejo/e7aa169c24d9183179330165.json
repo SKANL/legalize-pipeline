@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54769/0",
+  "title": "Versión pública de sentencia 54769",
+  "kind": "pdf",
+  "source_id": "54769",
+  "publication_date": "19/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e7aa169c24d9183179330165",
+  "text_state": "unverified_snapshot",
+  "checksum": "8a80a8e4e1c44c7edd5dbcf4b851853df487213cbb2cfb15cbcb28c9d387d0ca",
+  "bytes": 783680,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

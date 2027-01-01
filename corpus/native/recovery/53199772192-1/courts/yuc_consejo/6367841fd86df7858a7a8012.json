@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54771/0",
+  "title": "Versión pública de sentencia 54771",
+  "kind": "pdf",
+  "source_id": "54771",
+  "publication_date": "13/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6367841fd86df7858a7a8012",
+  "text_state": "unverified_snapshot",
+  "checksum": "e5ce133aaf1422e8afe94516046e672d6043d198097486242f56da8cf22e1a2d",
+  "bytes": 1061256,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

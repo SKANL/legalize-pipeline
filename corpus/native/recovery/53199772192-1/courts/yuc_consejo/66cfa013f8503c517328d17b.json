@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56243/0",
+  "title": "Versión pública de sentencia 56243",
+  "kind": "pdf",
+  "source_id": "56243",
+  "publication_date": "30/01/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "66cfa013f8503c517328d17b",
+  "text_state": "unverified_snapshot",
+  "checksum": "df9d76a3fb7e986ccb2b788ec89d281e631612fe06359d6ee74cc3b8447de714",
+  "bytes": 664251,
+  "downloaded": true,
+  "pages": 50,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

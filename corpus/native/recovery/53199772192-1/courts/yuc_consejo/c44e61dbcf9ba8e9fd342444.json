@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52249/0",
+  "title": "Versión pública de sentencia 52249",
+  "kind": "pdf",
+  "source_id": "52249",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c44e61dbcf9ba8e9fd342444",
+  "text_state": "unverified_snapshot",
+  "checksum": "81b4f526e4b7a483262ccd883d5f62083129bd12fc6933734e1f5b48829dc49e",
+  "bytes": 933974,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

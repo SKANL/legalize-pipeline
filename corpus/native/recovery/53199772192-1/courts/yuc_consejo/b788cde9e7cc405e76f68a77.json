@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56470/0",
+  "title": "Versión pública de sentencia 56470",
+  "kind": "pdf",
+  "source_id": "56470",
+  "publication_date": "06/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b788cde9e7cc405e76f68a77",
+  "text_state": "unverified_snapshot",
+  "checksum": "5852a3857dc3c4d91ab9eabdc14d4c8e33b2101b856d3188f18a221474ea9039",
+  "bytes": 632867,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

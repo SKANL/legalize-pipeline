@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53258/0",
+  "title": "Versión pública de sentencia 53258",
+  "kind": "pdf",
+  "source_id": "53258",
+  "publication_date": "23/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "a8741f698f7b9a1f887554d9",
+  "text_state": "unverified_snapshot",
+  "checksum": "4e38a28affc223c25ccecc227f03a60bfb8485fd6d74b470ec6e8677096bab41",
+  "bytes": 483929,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

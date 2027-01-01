@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56451/0",
+  "title": "Versión pública de sentencia 56451",
+  "kind": "pdf",
+  "source_id": "56451",
+  "publication_date": "14/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "a34847e073339a7658b86adf",
+  "text_state": "unverified_snapshot",
+  "checksum": "1d7fbe23c8bf58d50c49fc77a9a0138d89d1b6bb72ada0dcab63fb50dabe5c2a",
+  "bytes": 1072821,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

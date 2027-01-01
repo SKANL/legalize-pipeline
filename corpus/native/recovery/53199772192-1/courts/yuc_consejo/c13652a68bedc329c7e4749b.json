@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55503/0",
+  "title": "Versión pública de sentencia 55503",
+  "kind": "pdf",
+  "source_id": "55503",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "c13652a68bedc329c7e4749b",
+  "text_state": "unverified_snapshot",
+  "checksum": "df23cf0cc7081ba7d5cec0e1c23c699cdec9b0209ea329fe09426c24ac474e32",
+  "bytes": 248692,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

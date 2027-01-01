@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55368/0",
+  "title": "Versión pública de sentencia 55368",
+  "kind": "pdf",
+  "source_id": "55368",
+  "publication_date": "10/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2f7924b976a35c58369a4f08",
+  "text_state": "unverified_snapshot",
+  "checksum": "19ff7e7c64d1563df9f14bb382bccb6d58d7bcae074059e9d3d9c0a3e9a3269c",
+  "bytes": 553895,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

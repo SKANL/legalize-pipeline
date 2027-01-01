@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58170/0",
+  "title": "Versión pública de sentencia 58170",
+  "kind": "pdf",
+  "source_id": "58170",
+  "publication_date": "29/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4ebb85af1692b70fdf4b0368",
+  "text_state": "unverified_snapshot",
+  "checksum": "0a0e0513bc4b2537ed7c3f3fc5b60495f19dfcc433942cf19814cd233a163951",
+  "bytes": 646851,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

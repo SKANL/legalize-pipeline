@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58189/0",
+  "title": "Versión pública de sentencia 58189",
+  "kind": "pdf",
+  "source_id": "58189",
+  "publication_date": "10/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "dfc1b18b5441eef3a70a9501",
+  "text_state": "unverified_snapshot",
+  "checksum": "54c6eaa5fb6f95efb40db5e6a9fcf45da3d2cd737733f8c270518b1817ffc789",
+  "bytes": 822420,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

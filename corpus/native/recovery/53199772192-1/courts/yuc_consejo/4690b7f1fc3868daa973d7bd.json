@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54469/0",
+  "title": "Versión pública de sentencia 54469",
+  "kind": "pdf",
+  "source_id": "54469",
+  "publication_date": "17/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "4690b7f1fc3868daa973d7bd",
+  "text_state": "unverified_snapshot",
+  "checksum": "3470afed47304446e817dea2feda443cf33ad1b27958389f2638a660b494f3f0",
+  "bytes": 610468,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

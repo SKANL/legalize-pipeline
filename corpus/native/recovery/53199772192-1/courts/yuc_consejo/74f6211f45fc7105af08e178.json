@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56264/0",
+  "title": "Versión pública de sentencia 56264",
+  "kind": "pdf",
+  "source_id": "56264",
+  "publication_date": "12/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "74f6211f45fc7105af08e178",
+  "text_state": "unverified_snapshot",
+  "checksum": "db6ccc5a14a19d1c3f4000356611d8be6a69f49a78345fbd5f6e4b8986e2b92b",
+  "bytes": 874481,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

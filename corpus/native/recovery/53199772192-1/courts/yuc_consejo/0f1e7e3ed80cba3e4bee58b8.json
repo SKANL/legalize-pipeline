@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53047/0",
+  "title": "Versión pública de sentencia 53047",
+  "kind": "pdf",
+  "source_id": "53047",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0f1e7e3ed80cba3e4bee58b8",
+  "text_state": "unverified_snapshot",
+  "checksum": "f755f15a16f22ac13dd0ceaf7a82062e10daeed4d3fc12b7fc8aec240663a4ed",
+  "bytes": 650400,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

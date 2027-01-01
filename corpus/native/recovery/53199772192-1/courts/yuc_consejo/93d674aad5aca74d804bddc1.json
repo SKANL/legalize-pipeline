@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52468/0",
+  "title": "Versión pública de sentencia 52468",
+  "kind": "pdf",
+  "source_id": "52468",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "93d674aad5aca74d804bddc1",
+  "text_state": "unverified_snapshot",
+  "checksum": "de261d00c6f88a8d5fca4a7dc0f6a29bcd6124ef74efee3b8f7f83b75595779f",
+  "bytes": 409535,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

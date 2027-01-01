@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57097/0",
+  "title": "Versión pública de sentencia 57097",
+  "kind": "pdf",
+  "source_id": "57097",
+  "publication_date": "18/02/2026",
+  "court": "JUZG.1° FAM.  PROCED. ESCRIT Y ORALES  1°DJE-UMÁN",
+  "preserve_original": true,
+  "id": "89f45297400aebd52d67b42e",
+  "text_state": "unverified_snapshot",
+  "checksum": "807f6d69307dd49bb8b327355040231afbf8448b5db296b11a6565af6a70aed4",
+  "bytes": 898858,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53599/0",
+  "title": "Versión pública de sentencia 53599",
+  "kind": "pdf",
+  "source_id": "53599",
+  "publication_date": "24/02/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "b315e8276b649cd129d2b161",
+  "text_state": "unverified_snapshot",
+  "checksum": "ceb4da409d90d11a39fae27ae99283af1f6e087e658185367c4039e9c2096a0e",
+  "bytes": 794695,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

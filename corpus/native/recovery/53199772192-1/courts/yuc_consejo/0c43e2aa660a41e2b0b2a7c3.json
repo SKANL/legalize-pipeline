@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56792/0",
+  "title": "Versión pública de sentencia 56792",
+  "kind": "pdf",
+  "source_id": "56792",
+  "publication_date": "29/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0c43e2aa660a41e2b0b2a7c3",
+  "text_state": "unverified_snapshot",
+  "checksum": "6ea1f9fc0398a8539ec87fbc46c7172c70aaad87429f5c213c5d9808d21da232",
+  "bytes": 730403,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

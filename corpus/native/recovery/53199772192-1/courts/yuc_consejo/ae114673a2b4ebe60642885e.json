@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52910/0",
+  "title": "Versión pública de sentencia 52910",
+  "kind": "pdf",
+  "source_id": "52910",
+  "publication_date": "22/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "ae114673a2b4ebe60642885e",
+  "text_state": "unverified_snapshot",
+  "checksum": "337730ecb007046e586adacc78a9bff60b3fa28b55769d54de5aa6b32761c31e",
+  "bytes": 399243,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

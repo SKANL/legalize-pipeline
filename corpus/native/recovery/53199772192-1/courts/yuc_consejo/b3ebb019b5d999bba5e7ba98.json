@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52464/0",
+  "title": "Versión pública de sentencia 52464",
+  "kind": "pdf",
+  "source_id": "52464",
+  "publication_date": "07/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b3ebb019b5d999bba5e7ba98",
+  "text_state": "unverified_snapshot",
+  "checksum": "db01a0ae0cc1335b87c4cca333c6936e0e90199cb33913ef01bbfd8960c42b31",
+  "bytes": 393241,
+  "downloaded": true,
+  "pages": 42,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

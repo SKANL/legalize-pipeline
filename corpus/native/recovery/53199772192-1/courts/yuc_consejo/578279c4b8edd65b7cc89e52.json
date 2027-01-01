@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52923/0",
+  "title": "Versión pública de sentencia 52923",
+  "kind": "pdf",
+  "source_id": "52923",
+  "publication_date": "12/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "578279c4b8edd65b7cc89e52",
+  "text_state": "unverified_snapshot",
+  "checksum": "bcef831e31bbf2ef432f1bd999837902189766dc3807d3af3ff0e9f0a31402ed",
+  "bytes": 633512,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55498/0",
+  "title": "Versión pública de sentencia 55498",
+  "kind": "pdf",
+  "source_id": "55498",
+  "publication_date": "15/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d99002a460344bbfc6b778c5",
+  "text_state": "unverified_snapshot",
+  "checksum": "6af724b27a8ec9519bb5038cbd459b2ca2c8ece754d3186861c31c455cb0c34b",
+  "bytes": 713946,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54400/0",
+  "title": "Versión pública de sentencia 54400",
+  "kind": "pdf",
+  "source_id": "54400",
+  "publication_date": "25/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "be0769c621fbc9cc005a9ce9",
+  "text_state": "unverified_snapshot",
+  "checksum": "c7a8e81667ed8ec983135e0d7893eda84045fd868cba83abf2759555dd6b4c6e",
+  "bytes": 1035105,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

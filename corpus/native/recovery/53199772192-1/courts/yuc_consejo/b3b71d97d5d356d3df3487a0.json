@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57342/0",
+  "title": "Versión pública de sentencia 57342",
+  "kind": "pdf",
+  "source_id": "57342",
+  "publication_date": "03/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "b3b71d97d5d356d3df3487a0",
+  "text_state": "unverified_snapshot",
+  "checksum": "6577a68a16ab75ec2619b3c877fd07a6019c2fa88170954d8f487a2e77cf1c5a",
+  "bytes": 651313,
+  "downloaded": true,
+  "pages": 35,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

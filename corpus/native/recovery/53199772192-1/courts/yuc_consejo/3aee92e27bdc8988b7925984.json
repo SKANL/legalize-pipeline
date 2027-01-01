@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55346/0",
+  "title": "Versión pública de sentencia 55346",
+  "kind": "pdf",
+  "source_id": "55346",
+  "publication_date": "23/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "3aee92e27bdc8988b7925984",
+  "text_state": "unverified_snapshot",
+  "checksum": "5e8ad9afe1778978cf6850db074fe904b3c39aacf793e18395d5ff21bf8b2396",
+  "bytes": 1004791,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

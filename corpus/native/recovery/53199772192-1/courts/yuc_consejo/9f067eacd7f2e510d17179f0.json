@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55492/0",
+  "title": "Versión pública de sentencia 55492",
+  "kind": "pdf",
+  "source_id": "55492",
+  "publication_date": "13/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "9f067eacd7f2e510d17179f0",
+  "text_state": "unverified_snapshot",
+  "checksum": "040afc1a33a9d51fa5f15735fb3c41bf16e5c96383544cab864d30e740e7384b",
+  "bytes": 471364,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

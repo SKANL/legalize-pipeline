@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52569/0",
+  "title": "Versión pública de sentencia 52569",
+  "kind": "pdf",
+  "source_id": "52569",
+  "publication_date": "20/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "135c7724d03dd8ffb1cd546b",
+  "text_state": "unverified_snapshot",
+  "checksum": "2ffa3f83f67166eae85b41f18b5ac7c66a0cf15b0c15ccfe7dd72ff151bfb6ac",
+  "bytes": 667531,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

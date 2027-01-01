@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54509/0",
+  "title": "Versión pública de sentencia 54509",
+  "kind": "pdf",
+  "source_id": "54509",
+  "publication_date": "30/03/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "8db7fb8d85c6a788b91eeb81",
+  "text_state": "unverified_snapshot",
+  "checksum": "b2da885e1e6491246c6dd2285023918c2c30f7fdb235fd8ffc42fea15f88c7eb",
+  "bytes": 450363,
+  "downloaded": true,
+  "pages": 67,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

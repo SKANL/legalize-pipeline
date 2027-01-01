@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54144/0",
+  "title": "Versión pública de sentencia 54144",
+  "kind": "pdf",
+  "source_id": "54144",
+  "publication_date": "12/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "292c9c4e65d66271203d14fd",
+  "text_state": "unverified_snapshot",
+  "checksum": "c88d31f1f0ff4678bea794d362611cf978e5cda5e1d76ae6f29ca21407cae140",
+  "bytes": 865689,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

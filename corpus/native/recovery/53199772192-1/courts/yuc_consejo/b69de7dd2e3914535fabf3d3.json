@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56807/0",
+  "title": "Versión pública de sentencia 56807",
+  "kind": "pdf",
+  "source_id": "56807",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b69de7dd2e3914535fabf3d3",
+  "text_state": "unverified_snapshot",
+  "checksum": "521a638e9139a34bd4f110a0d6e67f9509ce95f179ed704740422b6a734e0bce",
+  "bytes": 755034,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

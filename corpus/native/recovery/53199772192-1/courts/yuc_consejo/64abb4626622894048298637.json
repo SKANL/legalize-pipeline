@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54268/0",
+  "title": "Versión pública de sentencia 54268",
+  "kind": "pdf",
+  "source_id": "54268",
+  "publication_date": "03/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "64abb4626622894048298637",
+  "text_state": "unverified_snapshot",
+  "checksum": "70dbedd04250ced343fe948f8ed20c22204f7193a446a04ba668deaa6ee98e60",
+  "bytes": 433670,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

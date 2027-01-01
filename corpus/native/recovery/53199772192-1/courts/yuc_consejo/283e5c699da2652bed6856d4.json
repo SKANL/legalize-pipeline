@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57878/0",
+  "title": "Versión pública de sentencia 57878",
+  "kind": "pdf",
+  "source_id": "57878",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "283e5c699da2652bed6856d4",
+  "text_state": "unverified_snapshot",
+  "checksum": "5c0721b5f218c2fa4bebe4bceec0ddf345a8d1512a093824ea209b50b8d54d75",
+  "bytes": 493769,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

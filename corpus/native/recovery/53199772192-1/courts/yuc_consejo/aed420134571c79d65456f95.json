@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57634/0",
+  "title": "Versión pública de sentencia 57634",
+  "kind": "pdf",
+  "source_id": "57634",
+  "publication_date": "17/06/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "aed420134571c79d65456f95",
+  "text_state": "unverified_snapshot",
+  "checksum": "3159c6ab06f1f66a3d2558fa2306e8b0f7fb041ec2fd0b120e860d7765eebb21",
+  "bytes": 752846,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58210/0",
+  "title": "Versión pública de sentencia 58210",
+  "kind": "pdf",
+  "source_id": "58210",
+  "publication_date": "22/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "04fde637c335a02c5a3b4b46",
+  "text_state": "unverified_snapshot",
+  "checksum": "3a9fc3e91df42c5239dc83c8c86ef8ed158ad5e38f6dc8f9601a98db0ffa1349",
+  "bytes": 648380,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

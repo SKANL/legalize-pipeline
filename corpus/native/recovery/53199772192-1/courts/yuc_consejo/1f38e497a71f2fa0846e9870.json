@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56545/0",
+  "title": "Versión pública de sentencia 56545",
+  "kind": "pdf",
+  "source_id": "56545",
+  "publication_date": "12/05/2026",
+  "court": "JUZGADO QUINTO CIVIL",
+  "preserve_original": true,
+  "id": "1f38e497a71f2fa0846e9870",
+  "text_state": "unverified_snapshot",
+  "checksum": "f523945033691bda15b45d98d40014e620de7ae21fb9960dda8b847f81a90476",
+  "bytes": 1002463,
+  "downloaded": true,
+  "pages": 74,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    46
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52918/0",
+  "title": "Versión pública de sentencia 52918",
+  "kind": "pdf",
+  "source_id": "52918",
+  "publication_date": "22/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "901e8dd8705106723fc1e836",
+  "text_state": "unverified_snapshot",
+  "checksum": "63c270195eec0a8cd052773ec136541aa67e422ba3f0e218675051c93b00e5dc",
+  "bytes": 836636,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

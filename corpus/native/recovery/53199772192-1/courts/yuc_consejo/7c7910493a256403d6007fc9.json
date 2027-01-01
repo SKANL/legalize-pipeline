@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54024/0",
+  "title": "Versión pública de sentencia 54024",
+  "kind": "pdf",
+  "source_id": "54024",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "preserve_original": true,
+  "id": "7c7910493a256403d6007fc9",
+  "text_state": "unverified_snapshot",
+  "checksum": "ed20f382cbafb1ebfe18b0cb0dd49f20d606583f7ebf013659e36dacaeb25a77",
+  "bytes": 534271,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

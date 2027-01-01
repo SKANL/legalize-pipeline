@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54466/0",
+  "title": "Versión pública de sentencia 54466",
+  "kind": "pdf",
+  "source_id": "54466",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "de146011edde2bc5c90d35c6",
+  "text_state": "unverified_snapshot",
+  "checksum": "bf0f737f3f7b1174b7c093d793083a296f328290f615819b342317bf0edbbee5",
+  "bytes": 765201,
+  "downloaded": true,
+  "pages": 41,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

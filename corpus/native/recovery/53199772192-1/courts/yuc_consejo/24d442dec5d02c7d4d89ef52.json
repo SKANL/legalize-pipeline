@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52426/0",
+  "title": "Versión pública de sentencia 52426",
+  "kind": "pdf",
+  "source_id": "52426",
+  "publication_date": "08/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "24d442dec5d02c7d4d89ef52",
+  "text_state": "unverified_snapshot",
+  "checksum": "707d1f12a5b37473da11e699d43b1754e8feca5b8a63e2d354a3b8e4c36e69dc",
+  "bytes": 713736,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

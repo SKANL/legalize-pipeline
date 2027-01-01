@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56290/0",
+  "title": "Versión pública de sentencia 56290",
+  "kind": "pdf",
+  "source_id": "56290",
+  "publication_date": "15/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "abdbf1ebcd09b0976dd1337f",
+  "text_state": "unverified_snapshot",
+  "checksum": "ec002bbe8c17922b00b598fa4be0359781501bd538cc468c14de037a173d1324",
+  "bytes": 693181,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

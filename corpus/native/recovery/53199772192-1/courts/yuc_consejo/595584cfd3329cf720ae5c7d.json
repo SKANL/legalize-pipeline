@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54275/0",
+  "title": "Versión pública de sentencia 54275",
+  "kind": "pdf",
+  "source_id": "54275",
+  "publication_date": "04/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "595584cfd3329cf720ae5c7d",
+  "text_state": "unverified_snapshot",
+  "checksum": "7f36850d3beb4d6ce4cd86a1a10399f6e7dfbedc335333de22f685e5bdf75f27",
+  "bytes": 286433,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    4
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

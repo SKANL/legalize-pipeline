@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58354/0",
+  "title": "Versión pública de sentencia 58354",
+  "kind": "pdf",
+  "source_id": "58354",
+  "publication_date": "22/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2a48bda8ff463d9cb2d4fb6e",
+  "text_state": "unverified_snapshot",
+  "checksum": "5a5ffbb9756b20700dbc3221188ce1a7cad318d10601603e14bd7ab2abc9d084",
+  "bytes": 248419,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

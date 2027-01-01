@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57973/0",
+  "title": "Versión pública de sentencia 57973",
+  "kind": "pdf",
+  "source_id": "57973",
+  "publication_date": "23/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "cbd2d79f711093bf599006cf",
+  "text_state": "unverified_snapshot",
+  "checksum": "893b073d1aaeddb5d340b643a7dc6b65600835cec0cbac507a78a79d71da5f73",
+  "bytes": 663325,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

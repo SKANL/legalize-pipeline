@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55457/0",
+  "title": "Versión pública de sentencia 55457",
+  "kind": "pdf",
+  "source_id": "55457",
+  "publication_date": "01/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "e8b94e4d200652c9855d506d",
+  "text_state": "unverified_snapshot",
+  "checksum": "cc175cabc1e7379e98ee4cd06b8980efb8b114b2e2e3e7fa6262d5dce4bb01a8",
+  "bytes": 886469,
+  "downloaded": true,
+  "pages": 33,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

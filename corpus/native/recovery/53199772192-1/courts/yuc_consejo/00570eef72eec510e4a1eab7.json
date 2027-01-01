@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52290/0",
+  "title": "Versión pública de sentencia 52290",
+  "kind": "pdf",
+  "source_id": "52290",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "00570eef72eec510e4a1eab7",
+  "text_state": "unverified_snapshot",
+  "checksum": "cd9ca0fa2aa977ef3c16c1a8b48d045bd3104b0e717df6a81b3039e16c4d971d",
+  "bytes": 435250,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

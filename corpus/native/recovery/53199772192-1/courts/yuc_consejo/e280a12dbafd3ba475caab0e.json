@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58045/0",
+  "title": "Versión pública de sentencia 58045",
+  "kind": "pdf",
+  "source_id": "58045",
+  "publication_date": "26/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "e280a12dbafd3ba475caab0e",
+  "text_state": "unverified_snapshot",
+  "checksum": "ee13e3b58ab85306c0c5de7b01ec70d87b9b9500af75c6089464c7040d6001ea",
+  "bytes": 688843,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

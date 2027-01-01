@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54395/0",
+  "title": "Versión pública de sentencia 54395",
+  "kind": "pdf",
+  "source_id": "54395",
+  "publication_date": "11/03/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "f1e6ec14b471affa1ab53265",
+  "text_state": "unverified_snapshot",
+  "checksum": "6b18aea657e5a4081278b311032466e0244cb9bb10aa30a84d64f84db8f17817",
+  "bytes": 2996120,
+  "downloaded": true,
+  "pages": 253,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55459/0",
+  "title": "Versión pública de sentencia 55459",
+  "kind": "pdf",
+  "source_id": "55459",
+  "publication_date": "08/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "e2a730deb52bbb9e35f9fcb2",
+  "text_state": "unverified_snapshot",
+  "checksum": "adf9e812849f8f514c46ae7de5eeb7b9adf8e52f09b29eb9d574bf22c3a31163",
+  "bytes": 385132,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

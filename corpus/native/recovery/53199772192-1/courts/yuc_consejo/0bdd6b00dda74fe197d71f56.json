@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54764/0",
+  "title": "Versión pública de sentencia 54764",
+  "kind": "pdf",
+  "source_id": "54764",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0bdd6b00dda74fe197d71f56",
+  "text_state": "unverified_snapshot",
+  "checksum": "bd3440f7416cb1805aac11f8831b113bec9a6e95a7649ac0fecdd9176cec60dd",
+  "bytes": 909965,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

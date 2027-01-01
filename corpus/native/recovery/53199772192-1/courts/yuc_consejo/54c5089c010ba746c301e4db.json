@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53265/0",
+  "title": "Versión pública de sentencia 53265",
+  "kind": "pdf",
+  "source_id": "53265",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "54c5089c010ba746c301e4db",
+  "text_state": "unverified_snapshot",
+  "checksum": "765359b41ac4c4cc1da91a3eda0a2c15703797b9d6896617b7c438eb9639e775",
+  "bytes": 1000150,
+  "downloaded": true,
+  "pages": 41,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

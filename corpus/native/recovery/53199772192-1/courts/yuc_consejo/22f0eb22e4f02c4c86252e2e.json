@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54367/0",
+  "title": "Versión pública de sentencia 54367",
+  "kind": "pdf",
+  "source_id": "54367",
+  "publication_date": "10/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "22f0eb22e4f02c4c86252e2e",
+  "text_state": "unverified_snapshot",
+  "checksum": "62b7d341e0d4b7ddf01f182658353f6d4b5d47c92f0929403bff910cab11235d",
+  "bytes": 929685,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

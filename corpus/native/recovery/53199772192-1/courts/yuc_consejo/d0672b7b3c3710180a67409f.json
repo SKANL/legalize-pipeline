@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52251/0",
+  "title": "Versión pública de sentencia 52251",
+  "kind": "pdf",
+  "source_id": "52251",
+  "publication_date": "14/01/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "d0672b7b3c3710180a67409f",
+  "text_state": "unverified_snapshot",
+  "checksum": "8f9e5cd13d28bf7eaba43f2b6f86d1fcaf19a287e41f9e6ae4352d607212c734",
+  "bytes": 395324,
+  "downloaded": true,
+  "pages": 41,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

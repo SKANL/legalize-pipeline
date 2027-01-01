@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54498/0",
+  "title": "Versión pública de sentencia 54498",
+  "kind": "pdf",
+  "source_id": "54498",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "34a57498f96ce6617f971c3c",
+  "text_state": "unverified_snapshot",
+  "checksum": "2cd2d5ed088bf1cd48f26f28a95e029104f31004224219e2c18e42d9e0371d8d",
+  "bytes": 587855,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

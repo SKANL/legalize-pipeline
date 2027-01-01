@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54958/0",
+  "title": "Versión pública de sentencia 54958",
+  "kind": "pdf",
+  "source_id": "54958",
+  "publication_date": "06/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "3f2d9c29849307541ed58bc1",
+  "text_state": "unverified_snapshot",
+  "checksum": "67c7f8c19500768b3f738655f637e843d494ce14852bb1b425bf1187dba033ef",
+  "bytes": 594787,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

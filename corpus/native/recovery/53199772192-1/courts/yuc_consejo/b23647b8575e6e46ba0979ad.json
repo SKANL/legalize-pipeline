@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55265/0",
+  "title": "Versión pública de sentencia 55265",
+  "kind": "pdf",
+  "source_id": "55265",
+  "publication_date": "31/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b23647b8575e6e46ba0979ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "698a12be8128d4f23843162155cc1f4c48672fa45a94c2aacbd4e60ab116bc73",
+  "bytes": 939141,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

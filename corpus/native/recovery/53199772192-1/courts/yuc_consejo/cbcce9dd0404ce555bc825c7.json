@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58370/0",
+  "title": "Versión pública de sentencia 58370",
+  "kind": "pdf",
+  "source_id": "58370",
+  "publication_date": "01/07/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "cbcce9dd0404ce555bc825c7",
+  "text_state": "unverified_snapshot",
+  "checksum": "9c1e0a033f9187f36280a3cbcd2e89b7ab5f73660600a50fca45782e09cc3871",
+  "bytes": 303848,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

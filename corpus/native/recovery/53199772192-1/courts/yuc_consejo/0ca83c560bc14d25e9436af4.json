@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57863/0",
+  "title": "Versión pública de sentencia 57863",
+  "kind": "pdf",
+  "source_id": "57863",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0ca83c560bc14d25e9436af4",
+  "text_state": "unverified_snapshot",
+  "checksum": "8d7223fd07e4b9b8c722d999a51a2ee4d4a5a921ddedf484a2126b53473d6c3a",
+  "bytes": 843224,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57998/0",
+  "title": "Versión pública de sentencia 57998",
+  "kind": "pdf",
+  "source_id": "57998",
+  "publication_date": "15/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "171efa59973bf75c42f46075",
+  "text_state": "unverified_snapshot",
+  "checksum": "e61211fd8052269fe69220b5ccdc83f634f064baad9138048287aecb2228c6e0",
+  "bytes": 747772,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

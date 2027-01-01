@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56158/0",
+  "title": "Versión pública de sentencia 56158",
+  "kind": "pdf",
+  "source_id": "56158",
+  "publication_date": "22/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "197ab832852a10c2f9806544",
+  "text_state": "unverified_snapshot",
+  "checksum": "f899ddd96cb1509e6c89898070ed83b060dc113c5745a3a4dd6c204f6f0161b2",
+  "bytes": 743624,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

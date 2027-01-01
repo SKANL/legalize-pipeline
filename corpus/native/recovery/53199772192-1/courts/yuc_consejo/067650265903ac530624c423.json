@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52867/0",
+  "title": "Versión pública de sentencia 52867",
+  "kind": "pdf",
+  "source_id": "52867",
+  "publication_date": "19/02/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "067650265903ac530624c423",
+  "text_state": "unverified_snapshot",
+  "checksum": "427c022e1f8840f7984b33b32f88d95f1a2f268f6fd4afd409ef317182ca26e1",
+  "bytes": 389275,
+  "downloaded": true,
+  "pages": 63,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

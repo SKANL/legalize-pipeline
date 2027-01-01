@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57999/0",
+  "title": "Versión pública de sentencia 57999",
+  "kind": "pdf",
+  "source_id": "57999",
+  "publication_date": "09/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "20228bf43bca778a40a75ddb",
+  "text_state": "unverified_snapshot",
+  "checksum": "7d6e233ce776ee1cfae3c59cda5217320bbf026dba6badf6f84989e599dd89e6",
+  "bytes": 668244,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

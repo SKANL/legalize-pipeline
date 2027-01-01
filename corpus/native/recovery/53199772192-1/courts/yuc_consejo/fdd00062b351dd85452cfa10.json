@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54470/0",
+  "title": "Versión pública de sentencia 54470",
+  "kind": "pdf",
+  "source_id": "54470",
+  "publication_date": "05/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "fdd00062b351dd85452cfa10",
+  "text_state": "unverified_snapshot",
+  "checksum": "237ed3d80827c6f1a09015326b9316cd4181bf2141b76613c2b84d45ef79b1f4",
+  "bytes": 554409,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

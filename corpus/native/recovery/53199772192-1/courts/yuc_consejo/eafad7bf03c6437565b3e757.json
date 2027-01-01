@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55446/0",
+  "title": "Versión pública de sentencia 55446",
+  "kind": "pdf",
+  "source_id": "55446",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "eafad7bf03c6437565b3e757",
+  "text_state": "unverified_snapshot",
+  "checksum": "4c58594aad3d9d2a59b362d0e97d07fc396601b4593017183dbb3c9402e8b730",
+  "bytes": 737899,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56238/0",
+  "title": "Versión pública de sentencia 56238",
+  "kind": "pdf",
+  "source_id": "56238",
+  "publication_date": "06/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "17ad8436ae422b70ae7b1e67",
+  "text_state": "unverified_snapshot",
+  "checksum": "c99ba60447abd59b321c686275e507bfd23078880c2b910d6cd9cbd4eb32b57c",
+  "bytes": 1012217,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

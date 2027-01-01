@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52226/0",
+  "title": "Versión pública de sentencia 52226",
+  "kind": "pdf",
+  "source_id": "52226",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "5a8e62d6cba10368d42ef47c",
+  "text_state": "unverified_snapshot",
+  "checksum": "acaac7057ffb04de4c90865d5b6e9b6a09a08002285e7ae9d7ce5ca1bb7994a6",
+  "bytes": 947702,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

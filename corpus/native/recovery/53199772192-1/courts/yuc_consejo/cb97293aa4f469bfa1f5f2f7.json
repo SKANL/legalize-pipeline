@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58206/0",
+  "title": "Versión pública de sentencia 58206",
+  "kind": "pdf",
+  "source_id": "58206",
+  "publication_date": "17/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "cb97293aa4f469bfa1f5f2f7",
+  "text_state": "unverified_snapshot",
+  "checksum": "607d7f16b6837ce3e1f89ad630c04f48430a49d0e1022592cfc028c823a154ee",
+  "bytes": 1000616,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

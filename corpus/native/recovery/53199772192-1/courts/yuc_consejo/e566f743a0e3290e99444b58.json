@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56401/0",
+  "title": "Versión pública de sentencia 56401",
+  "kind": "pdf",
+  "source_id": "56401",
+  "publication_date": "06/05/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "e566f743a0e3290e99444b58",
+  "text_state": "unverified_snapshot",
+  "checksum": "c8eb2eb4d5e312ae694406e6ffd6e73db6e0c68fc2c45cbbb6c4dd1f524b5379",
+  "bytes": 700812,
+  "downloaded": true,
+  "pages": 53,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

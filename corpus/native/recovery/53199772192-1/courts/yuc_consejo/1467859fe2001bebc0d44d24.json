@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56146/0",
+  "title": "Versión pública de sentencia 56146",
+  "kind": "pdf",
+  "source_id": "56146",
+  "publication_date": "13/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1467859fe2001bebc0d44d24",
+  "text_state": "unverified_snapshot",
+  "checksum": "f008ff0b19b594fb44bade679558dc41bfd1ecba0343ff08568c1a70bb1fd3e0",
+  "bytes": 748394,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

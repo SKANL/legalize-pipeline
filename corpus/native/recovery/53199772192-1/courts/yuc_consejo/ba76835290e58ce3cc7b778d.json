@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52611/0",
+  "title": "Versión pública de sentencia 52611",
+  "kind": "pdf",
+  "source_id": "52611",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO 1º MIXTO  CIV.,  FAM Y MERC  2ºDJE-TEKAX, ",
+  "preserve_original": true,
+  "id": "ba76835290e58ce3cc7b778d",
+  "text_state": "unverified_snapshot",
+  "checksum": "2e7bea121920797a29807df331122bf88aa814420aeafc885240027164ea4e7d",
+  "bytes": 214239,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    4
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

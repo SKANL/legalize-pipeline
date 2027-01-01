@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53254/0",
+  "title": "Versión pública de sentencia 53254",
+  "kind": "pdf",
+  "source_id": "53254",
+  "publication_date": "09/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "baba92093bfe9765b35c5b4f",
+  "text_state": "unverified_snapshot",
+  "checksum": "27d08d48273589a8b6421af0433b3fbfd02b37d8d80dbeeaa10f7770e089a372",
+  "bytes": 846462,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

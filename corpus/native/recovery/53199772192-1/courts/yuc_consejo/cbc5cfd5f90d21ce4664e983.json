@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58054/0",
+  "title": "Versión pública de sentencia 58054",
+  "kind": "pdf",
+  "source_id": "58054",
+  "publication_date": "19/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "cbc5cfd5f90d21ce4664e983",
+  "text_state": "unverified_snapshot",
+  "checksum": "5bcc41cbfc778b285da7ad9acb7394d3d755359e61a9389435d78879f7e2593c",
+  "bytes": 788026,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

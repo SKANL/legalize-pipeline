@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58110/0",
+  "title": "Versión pública de sentencia 58110",
+  "kind": "pdf",
+  "source_id": "58110",
+  "publication_date": "11/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "beb52a54c0f3230762af0fb3",
+  "text_state": "unverified_snapshot",
+  "checksum": "d33130177e9e89810e1c4c47a19f9d05683a1df119de2b5299e8ff79318b58b8",
+  "bytes": 643143,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

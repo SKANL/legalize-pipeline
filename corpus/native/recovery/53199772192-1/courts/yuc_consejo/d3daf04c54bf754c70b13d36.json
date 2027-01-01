@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54276/0",
+  "title": "Versión pública de sentencia 54276",
+  "kind": "pdf",
+  "source_id": "54276",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d3daf04c54bf754c70b13d36",
+  "text_state": "unverified_snapshot",
+  "checksum": "c332e8a5fa8e84bd3d76f22adb67b13049e2fbc1039d5980fa65263aa6d68440",
+  "bytes": 757585,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

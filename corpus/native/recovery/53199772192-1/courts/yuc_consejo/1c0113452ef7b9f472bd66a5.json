@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55260/0",
+  "title": "Versión pública de sentencia 55260",
+  "kind": "pdf",
+  "source_id": "55260",
+  "publication_date": "04/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "1c0113452ef7b9f472bd66a5",
+  "text_state": "unverified_snapshot",
+  "checksum": "a4d809a390d213e8d96491d9131ce2779c289f4207973ea02bfe7ab0f00220f7",
+  "bytes": 905590,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

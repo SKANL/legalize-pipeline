@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58107/0",
+  "title": "Versión pública de sentencia 58107",
+  "kind": "pdf",
+  "source_id": "58107",
+  "publication_date": "11/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4aee097d8ab79c6f899195c7",
+  "text_state": "unverified_snapshot",
+  "checksum": "74e2e94c1fc5805430743c7b2580e029919107b23bb6dc9733a7dc08d3286742",
+  "bytes": 599873,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

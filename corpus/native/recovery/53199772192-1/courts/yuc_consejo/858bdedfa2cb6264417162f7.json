@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53538/0",
+  "title": "Versión pública de sentencia 53538",
+  "kind": "pdf",
+  "source_id": "53538",
+  "publication_date": "05/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "858bdedfa2cb6264417162f7",
+  "text_state": "unverified_snapshot",
+  "checksum": "e1ca03071c1e4ff1c70769dd57353f6e81cfa37e9d6acd38e84b3886db8a84e5",
+  "bytes": 583019,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

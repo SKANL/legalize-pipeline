@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57127/0",
+  "title": "Versión pública de sentencia 57127",
+  "kind": "pdf",
+  "source_id": "57127",
+  "publication_date": "10/06/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "db445d54ceb6e368a06a94f6",
+  "text_state": "unverified_snapshot",
+  "checksum": "ece4ebd654ead08f71ff451927fd437b188df07666f7305d9d0fbbf0a3c8764c",
+  "bytes": 1400766,
+  "downloaded": true,
+  "pages": 82,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56808/0",
+  "title": "Versión pública de sentencia 56808",
+  "kind": "pdf",
+  "source_id": "56808",
+  "publication_date": "06/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "95527dc8bad39ca92a63e95a",
+  "text_state": "unverified_snapshot",
+  "checksum": "fd4d8bdf6a612d0422c346fb37c976cfcd975b4768e30133f0710f06e9700afe",
+  "bytes": 1052014,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

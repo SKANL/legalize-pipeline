@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54461/0",
+  "title": "Versión pública de sentencia 54461",
+  "kind": "pdf",
+  "source_id": "54461",
+  "publication_date": "24/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "4632372c16def139fcc7f407",
+  "text_state": "unverified_snapshot",
+  "checksum": "f16b5508572ebc206c25546eefebe982e88b37bf23a84ced2fa4ebc7f00900bb",
+  "bytes": 620058,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

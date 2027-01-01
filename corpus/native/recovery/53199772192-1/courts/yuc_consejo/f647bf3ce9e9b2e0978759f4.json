@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57123/0",
+  "title": "Versión pública de sentencia 57123",
+  "kind": "pdf",
+  "source_id": "57123",
+  "publication_date": "25/06/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "f647bf3ce9e9b2e0978759f4",
+  "text_state": "unverified_snapshot",
+  "checksum": "bf71d66622ff2f5aa69af5e08b0c704a9e5ee1d82ed7bcd2804b5ca3d115ffc0",
+  "bytes": 1407126,
+  "downloaded": true,
+  "pages": 113,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

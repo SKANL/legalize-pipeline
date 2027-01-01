@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53278/0",
+  "title": "Versión pública de sentencia 53278",
+  "kind": "pdf",
+  "source_id": "53278",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "3bd54b7a5ca562ac1a8e2150",
+  "text_state": "unverified_snapshot",
+  "checksum": "aaccf95290dde8db0e9b6a4bde3c619b0d23ea30405fdf1de1d41d1ec4eae29f",
+  "bytes": 716504,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

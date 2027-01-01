@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55347/0",
+  "title": "Versión pública de sentencia 55347",
+  "kind": "pdf",
+  "source_id": "55347",
+  "publication_date": "23/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "a149900faeccb12b51cef280",
+  "text_state": "unverified_snapshot",
+  "checksum": "4043e5e8bf4268a684bcb056c606c4ae85cfd746190b970099abbd6461f28b2a",
+  "bytes": 844287,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

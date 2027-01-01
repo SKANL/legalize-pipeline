@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52261/0",
+  "title": "Versión pública de sentencia 52261",
+  "kind": "pdf",
+  "source_id": "52261",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d7b824ced5ad1a76673c7771",
+  "text_state": "unverified_snapshot",
+  "checksum": "a5719eff14913c3218a7b9e555c4f4f5ba14a8f0064c91e2c2ba4b79c9104735",
+  "bytes": 888628,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56305/0",
+  "title": "Versión pública de sentencia 56305",
+  "kind": "pdf",
+  "source_id": "56305",
+  "publication_date": "22/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "69ea11c5c016672cf4f74b8d",
+  "text_state": "unverified_snapshot",
+  "checksum": "8749785b556c021d7621c217048c5e572040984e1633fb546c45c754db6bd3cc",
+  "bytes": 872094,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

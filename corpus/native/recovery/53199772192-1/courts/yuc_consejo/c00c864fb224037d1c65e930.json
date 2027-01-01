@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52570/0",
+  "title": "Versión pública de sentencia 52570",
+  "kind": "pdf",
+  "source_id": "52570",
+  "publication_date": "20/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "c00c864fb224037d1c65e930",
+  "text_state": "unverified_snapshot",
+  "checksum": "91cea343f3a1dbea71d3006daf9022eb56bd4c6d507eabf533cf83fbd73b2a27",
+  "bytes": 499928,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

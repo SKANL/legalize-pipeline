@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52463/0",
+  "title": "Versión pública de sentencia 52463",
+  "kind": "pdf",
+  "source_id": "52463",
+  "publication_date": "07/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "a12f5938d43dc2e3d83ba7dc",
+  "text_state": "unverified_snapshot",
+  "checksum": "7df83517608fdf8427ce00718349d32bb902cfafb208d363169ce1bbde29c155",
+  "bytes": 210360,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

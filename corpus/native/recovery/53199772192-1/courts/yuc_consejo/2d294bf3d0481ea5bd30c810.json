@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57969/0",
+  "title": "Versión pública de sentencia 57969",
+  "kind": "pdf",
+  "source_id": "57969",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "2d294bf3d0481ea5bd30c810",
+  "text_state": "unverified_snapshot",
+  "checksum": "2485045ab2a5dbd2419d9db61763e7a21d499d09de05294952ae6299eaed09e4",
+  "bytes": 774763,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

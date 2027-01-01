@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58379/0",
+  "title": "Versión pública de sentencia 58379",
+  "kind": "pdf",
+  "source_id": "58379",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6fc9c81589743bbb41a2a634",
+  "text_state": "unverified_snapshot",
+  "checksum": "db8729621274aa99643b5921051fefb4e3a19578b2ded9b02ee6be45b8166b08",
+  "bytes": 487823,
+  "downloaded": true,
+  "pages": 3,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56320/0",
+  "title": "Versión pública de sentencia 56320",
+  "kind": "pdf",
+  "source_id": "56320",
+  "publication_date": "03/03/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "d15ec4e0da423065b007dd62",
+  "text_state": "unverified_snapshot",
+  "checksum": "5c457fa5659b456048dd3a3abfa96e8cd0b6b485224d58f92e90a9fbdc5be2e7",
+  "bytes": 738441,
+  "downloaded": true,
+  "pages": 62,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

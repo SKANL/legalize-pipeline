@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56452/0",
+  "title": "Versión pública de sentencia 56452",
+  "kind": "pdf",
+  "source_id": "56452",
+  "publication_date": "15/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b7774d9d27c97d43dc94e686",
+  "text_state": "unverified_snapshot",
+  "checksum": "1aff57770bee50616a6f18ad2890dd5d529e643a065254820747349137bd0130",
+  "bytes": 1073363,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52475/0",
+  "title": "Versión pública de sentencia 52475",
+  "kind": "pdf",
+  "source_id": "52475",
+  "publication_date": "21/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "ba889dac757e2301dbfdce1e",
+  "text_state": "unverified_snapshot",
+  "checksum": "495685fcb17bc8502c36dfda2467488519dbf51e59d43e133d3be36ef810c718",
+  "bytes": 655174,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

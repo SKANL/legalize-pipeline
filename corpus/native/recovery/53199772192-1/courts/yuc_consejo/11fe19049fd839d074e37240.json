@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55980/0",
+  "title": "Versión pública de sentencia 55980",
+  "kind": "pdf",
+  "source_id": "55980",
+  "publication_date": "23/03/2026",
+  "court": "JUZGADO CUARTO CIVIL",
+  "preserve_original": true,
+  "id": "11fe19049fd839d074e37240",
+  "text_state": "unverified_snapshot",
+  "checksum": "5649aaaff7ece6fc9f4dc38ea2e236cfc4fe13d49860868dffb948c21e56a831",
+  "bytes": 1014975,
+  "downloaded": true,
+  "pages": 566,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    566
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

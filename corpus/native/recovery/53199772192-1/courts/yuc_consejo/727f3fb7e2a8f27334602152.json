@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56159/0",
+  "title": "Versión pública de sentencia 56159",
+  "kind": "pdf",
+  "source_id": "56159",
+  "publication_date": "30/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "727f3fb7e2a8f27334602152",
+  "text_state": "unverified_snapshot",
+  "checksum": "c0b2d2574035578149656304eead383f070b2a74ad6d97bc173e6fae0dcb4c21",
+  "bytes": 728670,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

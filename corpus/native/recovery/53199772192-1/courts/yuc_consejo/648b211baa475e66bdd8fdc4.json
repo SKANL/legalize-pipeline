@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52415/0",
+  "title": "Versión pública de sentencia 52415",
+  "kind": "pdf",
+  "source_id": "52415",
+  "publication_date": "27/01/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "648b211baa475e66bdd8fdc4",
+  "text_state": "unverified_snapshot",
+  "checksum": "a53b8ffd329372c521ab24aed0c409b9d2017160e5a0f50b40571ee7b16f650a",
+  "bytes": 555327,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

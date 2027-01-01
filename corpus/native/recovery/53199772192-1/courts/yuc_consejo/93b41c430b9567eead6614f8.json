@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56414/0",
+  "title": "Versión pública de sentencia 56414",
+  "kind": "pdf",
+  "source_id": "56414",
+  "publication_date": "14/05/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "93b41c430b9567eead6614f8",
+  "text_state": "unverified_snapshot",
+  "checksum": "c418cc717715a81f737d7c06d7191047845a3ed761d0c4e501c17efe93015db0",
+  "bytes": 1061735,
+  "downloaded": true,
+  "pages": 93,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

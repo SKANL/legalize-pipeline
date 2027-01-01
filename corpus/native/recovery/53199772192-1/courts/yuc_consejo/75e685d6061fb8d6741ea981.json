@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53201/0",
+  "title": "Versión pública de sentencia 53201",
+  "kind": "pdf",
+  "source_id": "53201",
+  "publication_date": "05/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "75e685d6061fb8d6741ea981",
+  "text_state": "unverified_snapshot",
+  "checksum": "21defce80614045d62ddb594a2b234c5fa5cd2bc7f6379324caafab0ce95a1e4",
+  "bytes": 667782,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

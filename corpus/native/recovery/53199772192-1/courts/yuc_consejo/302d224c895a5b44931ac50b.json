@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56783/0",
+  "title": "Versión pública de sentencia 56783",
+  "kind": "pdf",
+  "source_id": "56783",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "302d224c895a5b44931ac50b",
+  "text_state": "unverified_snapshot",
+  "checksum": "a14fdd68790cf31b51ce142c0d0f12aa20ab0b1353a4a7f50c7bc08db5839a2c",
+  "bytes": 1012013,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

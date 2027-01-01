@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57146/0",
+  "title": "Versión pública de sentencia 57146",
+  "kind": "pdf",
+  "source_id": "57146",
+  "publication_date": "04/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ebe6154e2e3810e8483d97d2",
+  "text_state": "unverified_snapshot",
+  "checksum": "636c2007cba89bff47ed888e446a30b287c6287af4dad2b45b186df104976e54",
+  "bytes": 1030814,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

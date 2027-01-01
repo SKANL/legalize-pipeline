@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55015/0",
+  "title": "Versión pública de sentencia 55015",
+  "kind": "pdf",
+  "source_id": "55015",
+  "publication_date": "20/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "895c17e40c978654c5a68f73",
+  "text_state": "unverified_snapshot",
+  "checksum": "e51bc9b2b3fff848e511def6252aaae25d2178fe5ec2cbf6876f0ef83c7cd28f",
+  "bytes": 756789,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54166/0",
+  "title": "Versión pública de sentencia 54166",
+  "kind": "pdf",
+  "source_id": "54166",
+  "publication_date": "23/03/2026",
+  "court": "JUZG. 2º MIXTO CIV.,  FAM Y MERC. 2º DJE -TICUL.",
+  "preserve_original": true,
+  "id": "01ad9529cd3d81d0ef64cf73",
+  "text_state": "unverified_snapshot",
+  "checksum": "a6e726519d035801df5168c041d90f500c637dee30335019d607a2315be9b6c2",
+  "bytes": 525627,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

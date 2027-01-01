@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52395/0",
+  "title": "Versión pública de sentencia 52395",
+  "kind": "pdf",
+  "source_id": "52395",
+  "publication_date": "12/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d8e381c9f6b5a29e8816eb13",
+  "text_state": "unverified_snapshot",
+  "checksum": "3aa05ba2a0baf5d7508771a5bf15ab0bf83a31a4defa9902b5a5c1cf06462269",
+  "bytes": 473535,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

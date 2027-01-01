@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56476/0",
+  "title": "Versión pública de sentencia 56476",
+  "kind": "pdf",
+  "source_id": "56476",
+  "publication_date": "21/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "c388784dbd9a21da87986f4d",
+  "text_state": "unverified_snapshot",
+  "checksum": "a227ce8cc59fd8f0fab179c827568eb46c85ff4fa7d0f5cbe92405efbc1243a0",
+  "bytes": 492501,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

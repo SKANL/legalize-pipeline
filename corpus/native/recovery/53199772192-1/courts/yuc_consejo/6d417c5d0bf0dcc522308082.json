@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52247/0",
+  "title": "Versión pública de sentencia 52247",
+  "kind": "pdf",
+  "source_id": "52247",
+  "publication_date": "12/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "6d417c5d0bf0dcc522308082",
+  "text_state": "unverified_snapshot",
+  "checksum": "d6d59f2eb1abada7c62bb2654ff9f6065c91eafe48efae2c36781fdb463cc682",
+  "bytes": 929723,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

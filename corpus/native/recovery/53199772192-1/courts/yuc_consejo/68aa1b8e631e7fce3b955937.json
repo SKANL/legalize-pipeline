@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55003/0",
+  "title": "Versión pública de sentencia 55003",
+  "kind": "pdf",
+  "source_id": "55003",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "68aa1b8e631e7fce3b955937",
+  "text_state": "unverified_snapshot",
+  "checksum": "edf0ff7c7199e524a8d29a7e926832938561afd1d81d433a3a76625c604f9c43",
+  "bytes": 635782,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

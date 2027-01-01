@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58230/0",
+  "title": "Versión pública de sentencia 58230",
+  "kind": "pdf",
+  "source_id": "58230",
+  "publication_date": "23/06/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "eb958a50251eb56e00ce9728",
+  "text_state": "unverified_snapshot",
+  "checksum": "d8954feb8f5b05e8c0eb050d739011c2cd27def2006319824dd7c12ff7cd4433",
+  "bytes": 847595,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

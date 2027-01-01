@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56447/0",
+  "title": "Versión pública de sentencia 56447",
+  "kind": "pdf",
+  "source_id": "56447",
+  "publication_date": "08/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "eca4f4300345fc2f98b0b47e",
+  "text_state": "unverified_snapshot",
+  "checksum": "17f19cb67e953ffd0c265a0c17c485872e6905bce5352d5a5f17d873e576d794",
+  "bytes": 891122,
+  "downloaded": true,
+  "pages": 35,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

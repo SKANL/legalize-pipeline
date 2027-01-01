@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53107/0",
+  "title": "Versión pública de sentencia 53107",
+  "kind": "pdf",
+  "source_id": "53107",
+  "publication_date": "04/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b28743f8788532ec17fac20d",
+  "text_state": "unverified_snapshot",
+  "checksum": "4e28098b9c6e7cee6d6c964441f6443c18f0f21fbc589c397242eef2d2e3ef08",
+  "bytes": 632845,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

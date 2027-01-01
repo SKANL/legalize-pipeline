@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53359/0",
+  "title": "Versión pública de sentencia 53359",
+  "kind": "pdf",
+  "source_id": "53359",
+  "publication_date": "24/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "5911e85483cb0234920f9b65",
+  "text_state": "unverified_snapshot",
+  "checksum": "413737ab411a3ff815fc02beb871a1ac1dbc653fede9a72473b261ea0106557f",
+  "bytes": 840348,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

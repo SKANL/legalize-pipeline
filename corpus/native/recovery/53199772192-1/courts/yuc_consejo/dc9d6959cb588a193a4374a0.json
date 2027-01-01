@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57906/0",
+  "title": "Versión pública de sentencia 57906",
+  "kind": "pdf",
+  "source_id": "57906",
+  "publication_date": "26/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "dc9d6959cb588a193a4374a0",
+  "text_state": "unverified_snapshot",
+  "checksum": "d5f4460b7ec3b1100cbbf3149a5129eca4d54bded1e5323b19350c29e3674c77",
+  "bytes": 668516,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

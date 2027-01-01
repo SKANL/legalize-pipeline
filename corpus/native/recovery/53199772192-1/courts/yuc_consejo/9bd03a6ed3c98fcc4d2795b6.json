@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55714/0",
+  "title": "Versión pública de sentencia 55714",
+  "kind": "pdf",
+  "source_id": "55714",
+  "publication_date": "13/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9bd03a6ed3c98fcc4d2795b6",
+  "text_state": "unverified_snapshot",
+  "checksum": "1450ccd73c6fc5ee8e741cf7298d13c3867f050a78580c1ad4bff7aedc378e7f",
+  "bytes": 712432,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56785/0",
+  "title": "Versión pública de sentencia 56785",
+  "kind": "pdf",
+  "source_id": "56785",
+  "publication_date": "11/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bb3655108456a0762dd9ec0a",
+  "text_state": "unverified_snapshot",
+  "checksum": "65d2a199adfd0b4e00102354a4e44f29e6e58fb623420b4a3b9762c4920d79f9",
+  "bytes": 886868,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

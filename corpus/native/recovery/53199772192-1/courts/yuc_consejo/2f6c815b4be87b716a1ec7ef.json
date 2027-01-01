@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58078/0",
+  "title": "Versión pública de sentencia 58078",
+  "kind": "pdf",
+  "source_id": "58078",
+  "publication_date": "09/03/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "2f6c815b4be87b716a1ec7ef",
+  "text_state": "unverified_snapshot",
+  "checksum": "1fa2cc0ec275adb776488ec50db11c1cb10240ada72ddddaa7c297c97512e398",
+  "bytes": 945398,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

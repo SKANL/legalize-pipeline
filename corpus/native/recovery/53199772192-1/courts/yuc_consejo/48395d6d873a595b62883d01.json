@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55374/0",
+  "title": "Versión pública de sentencia 55374",
+  "kind": "pdf",
+  "source_id": "55374",
+  "publication_date": "27/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "48395d6d873a595b62883d01",
+  "text_state": "unverified_snapshot",
+  "checksum": "866e1b1ea2b686c2502545c6f891fdd352d58cc0ea46fd030ed14d354409bcff",
+  "bytes": 753369,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

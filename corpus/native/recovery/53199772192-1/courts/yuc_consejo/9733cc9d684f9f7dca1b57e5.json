@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53044/0",
+  "title": "Versión pública de sentencia 53044",
+  "kind": "pdf",
+  "source_id": "53044",
+  "publication_date": "12/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9733cc9d684f9f7dca1b57e5",
+  "text_state": "unverified_snapshot",
+  "checksum": "f733468b87e25f1ea4d1b81873b5941bf74116fba7ac9255c5e30c791c0f7354",
+  "bytes": 1038813,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

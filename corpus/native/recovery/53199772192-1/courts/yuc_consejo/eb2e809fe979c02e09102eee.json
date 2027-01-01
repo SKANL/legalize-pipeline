@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57870/0",
+  "title": "Versión pública de sentencia 57870",
+  "kind": "pdf",
+  "source_id": "57870",
+  "publication_date": "24/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "eb2e809fe979c02e09102eee",
+  "text_state": "unverified_snapshot",
+  "checksum": "9febed5d39f8d1f32eac97e8de959cc74e19dccbba853fff4d473aaa53a65e29",
+  "bytes": 1113733,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

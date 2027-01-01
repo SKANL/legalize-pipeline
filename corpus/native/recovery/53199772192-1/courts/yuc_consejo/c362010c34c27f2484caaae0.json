@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56157/0",
+  "title": "Versión pública de sentencia 56157",
+  "kind": "pdf",
+  "source_id": "56157",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c362010c34c27f2484caaae0",
+  "text_state": "unverified_snapshot",
+  "checksum": "85dd2ab8c049fb68cafabbf25671b35a3277df827668ef75b8c3c387f30c1d5b",
+  "bytes": 760225,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

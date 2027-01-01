@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54766/0",
+  "title": "Versión pública de sentencia 54766",
+  "kind": "pdf",
+  "source_id": "54766",
+  "publication_date": "25/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bc1a0c2987a98990786f0a5d",
+  "text_state": "unverified_snapshot",
+  "checksum": "24475715b1f17be01ba9847b15189eb71aff6de0d2d26cfc94654f2a817532cc",
+  "bytes": 225084,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

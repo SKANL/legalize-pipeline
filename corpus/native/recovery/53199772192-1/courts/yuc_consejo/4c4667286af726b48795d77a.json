@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55363/0",
+  "title": "Versión pública de sentencia 55363",
+  "kind": "pdf",
+  "source_id": "55363",
+  "publication_date": "21/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4c4667286af726b48795d77a",
+  "text_state": "unverified_snapshot",
+  "checksum": "5d358e1d3fa45b6f4bbfa02d2346366eb6758eac38a43f95bb444e34cb93cec5",
+  "bytes": 772237,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

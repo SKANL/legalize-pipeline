@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55258/0",
+  "title": "Versión pública de sentencia 55258",
+  "kind": "pdf",
+  "source_id": "55258",
+  "publication_date": "17/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "b7d2567f16c99cace87287c7",
+  "text_state": "unverified_snapshot",
+  "checksum": "6de637220f82c3e57553649f217c5b7b144181b81ca4ddefec912c41637c75b2",
+  "bytes": 645376,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

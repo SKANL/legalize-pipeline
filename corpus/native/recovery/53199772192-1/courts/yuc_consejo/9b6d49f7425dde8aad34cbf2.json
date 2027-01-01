@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56294/0",
+  "title": "Versión pública de sentencia 56294",
+  "kind": "pdf",
+  "source_id": "56294",
+  "publication_date": "15/05/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9b6d49f7425dde8aad34cbf2",
+  "text_state": "unverified_snapshot",
+  "checksum": "da0889f8c9fbf222849af1a8dae047642361410ef0b50197ff3f4b477b17a246",
+  "bytes": 1004933,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

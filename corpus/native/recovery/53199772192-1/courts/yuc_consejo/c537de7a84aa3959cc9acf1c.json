@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55345/0",
+  "title": "Versión pública de sentencia 55345",
+  "kind": "pdf",
+  "source_id": "55345",
+  "publication_date": "21/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c537de7a84aa3959cc9acf1c",
+  "text_state": "unverified_snapshot",
+  "checksum": "6aa877bcb74ba40476e44e1c9ff080e40d56b35e8a63fd3e54753d8e7553ec8d",
+  "bytes": 1075770,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

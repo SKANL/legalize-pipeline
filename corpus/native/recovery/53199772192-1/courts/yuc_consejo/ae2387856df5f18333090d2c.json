@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52421/0",
+  "title": "Versión pública de sentencia 52421",
+  "kind": "pdf",
+  "source_id": "52421",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ae2387856df5f18333090d2c",
+  "text_state": "unverified_snapshot",
+  "checksum": "367b1f6c4567a5fe97130d3c9ae527b023e998535c1ff4ffdbad79b2a6b98b86",
+  "bytes": 712982,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

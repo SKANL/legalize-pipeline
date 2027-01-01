@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55494/0",
+  "title": "Versión pública de sentencia 55494",
+  "kind": "pdf",
+  "source_id": "55494",
+  "publication_date": "14/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "926225c288892573659ffd14",
+  "text_state": "unverified_snapshot",
+  "checksum": "e954e0e64b8c4b687aecb030e7131ebed69c8c8884244605e87b5ed6ea5aeccd",
+  "bytes": 777351,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56536/0",
+  "title": "Versión pública de sentencia 56536",
+  "kind": "pdf",
+  "source_id": "56536",
+  "publication_date": "01/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "061e232bb289d81a64e448ec",
+  "text_state": "unverified_snapshot",
+  "checksum": "da6aeb2163401d179b4935d3bd6bbab588529eceee24bce2d535d9f6edcca504",
+  "bytes": 189991,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

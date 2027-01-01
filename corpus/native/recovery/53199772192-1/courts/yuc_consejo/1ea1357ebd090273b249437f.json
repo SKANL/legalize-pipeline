@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55445/0",
+  "title": "Versión pública de sentencia 55445",
+  "kind": "pdf",
+  "source_id": "55445",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "1ea1357ebd090273b249437f",
+  "text_state": "unverified_snapshot",
+  "checksum": "11eabbd3d456bae6d40157e17ccee836867abd564e5f363a0489744ec4012a77",
+  "bytes": 481689,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

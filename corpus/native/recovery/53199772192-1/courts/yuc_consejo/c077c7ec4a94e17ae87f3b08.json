@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56627/0",
+  "title": "Versión pública de sentencia 56627",
+  "kind": "pdf",
+  "source_id": "56627",
+  "publication_date": "04/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c077c7ec4a94e17ae87f3b08",
+  "text_state": "unverified_snapshot",
+  "checksum": "9671516bc87b2854e0b7a4f6a7ab9e5a92a8ecdf8942489265eef15b37becb58",
+  "bytes": 448971,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

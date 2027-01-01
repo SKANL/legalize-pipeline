@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56155/0",
+  "title": "Versión pública de sentencia 56155",
+  "kind": "pdf",
+  "source_id": "56155",
+  "publication_date": "22/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "72ffd7ba4f2870637bc9bffd",
+  "text_state": "unverified_snapshot",
+  "checksum": "3b0a7ef7e514f106c89c8e0e50f1c89e25bbaa3ca88e92700cb790c56ca7e799",
+  "bytes": 672124,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

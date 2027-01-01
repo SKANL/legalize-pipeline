@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53038/0",
+  "title": "Versión pública de sentencia 53038",
+  "kind": "pdf",
+  "source_id": "53038",
+  "publication_date": "09/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9c4caaa9b1ba1934b7803ba2",
+  "text_state": "unverified_snapshot",
+  "checksum": "6fd4298b924bed99e8c53e7295f3c669c4ab01f765a279a34b95fbd355386b66",
+  "bytes": 842811,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

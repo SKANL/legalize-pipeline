@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52563/0",
+  "title": "Versión pública de sentencia 52563",
+  "kind": "pdf",
+  "source_id": "52563",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "db302d2e6f3328e23a425953",
+  "text_state": "unverified_snapshot",
+  "checksum": "337fe37b83bc27c555d55d34c2dea961fd90080b27fe1909ac7c9bceabbab30d",
+  "bytes": 926302,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

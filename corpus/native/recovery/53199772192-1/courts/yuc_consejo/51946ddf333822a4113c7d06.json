@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54365/0",
+  "title": "Versión pública de sentencia 54365",
+  "kind": "pdf",
+  "source_id": "54365",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "51946ddf333822a4113c7d06",
+  "text_state": "unverified_snapshot",
+  "checksum": "867991392bc2dca0f254ec4380cfa64f58e505aaa9256dbb6af13acf5ce8b511",
+  "bytes": 1066364,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

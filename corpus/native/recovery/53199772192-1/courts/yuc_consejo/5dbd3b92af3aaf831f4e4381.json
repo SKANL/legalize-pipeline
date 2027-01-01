@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54055/0",
+  "title": "Versión pública de sentencia 54055",
+  "kind": "pdf",
+  "source_id": "54055",
+  "publication_date": "04/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "5dbd3b92af3aaf831f4e4381",
+  "text_state": "unverified_snapshot",
+  "checksum": "086cc96270cd1d840e9d597c2c127064f2c562d69b16bdd70464830655d10baf",
+  "bytes": 414872,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

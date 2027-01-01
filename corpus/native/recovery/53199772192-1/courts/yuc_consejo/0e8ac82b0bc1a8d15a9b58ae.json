@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52428/0",
+  "title": "Versión pública de sentencia 52428",
+  "kind": "pdf",
+  "source_id": "52428",
+  "publication_date": "13/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "0e8ac82b0bc1a8d15a9b58ae",
+  "text_state": "unverified_snapshot",
+  "checksum": "173d2d7dd9342cfb65fc4e6a60bf51d11459ca3dfea6253327bf1d128d418c84",
+  "bytes": 634813,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

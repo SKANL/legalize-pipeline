@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53057/0",
+  "title": "Versión pública de sentencia 53057",
+  "kind": "pdf",
+  "source_id": "53057",
+  "publication_date": "26/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "eb935cb534ca8c3c26c787fd",
+  "text_state": "unverified_snapshot",
+  "checksum": "f13611d35a97e43ca687316d24e182c37edceecbc235f8d3c6c07a9a868e9c81",
+  "bytes": 838850,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

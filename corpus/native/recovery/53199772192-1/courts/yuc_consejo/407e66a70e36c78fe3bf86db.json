@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57860/0",
+  "title": "Versión pública de sentencia 57860",
+  "kind": "pdf",
+  "source_id": "57860",
+  "publication_date": "12/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "407e66a70e36c78fe3bf86db",
+  "text_state": "unverified_snapshot",
+  "checksum": "50dd173fbd43c0627b17d66825ec2915677a9b5a762dd324e37340b8f0ee9821",
+  "bytes": 812392,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

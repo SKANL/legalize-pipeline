@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54501/0",
+  "title": "Versión pública de sentencia 54501",
+  "kind": "pdf",
+  "source_id": "54501",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b0a037c6827d650c0e3448df",
+  "text_state": "unverified_snapshot",
+  "checksum": "e685ff3eb6e9864b8aa2ee3f11ab394e15342baab9ed49c9f91a2fba83df36bb",
+  "bytes": 488979,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

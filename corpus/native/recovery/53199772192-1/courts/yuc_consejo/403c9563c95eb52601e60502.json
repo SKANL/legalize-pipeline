@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57535/0",
+  "title": "Versión pública de sentencia 57535",
+  "kind": "pdf",
+  "source_id": "57535",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "403c9563c95eb52601e60502",
+  "text_state": "unverified_snapshot",
+  "checksum": "cede1475ced796ba4691ceabe4a9d5706006228f4cc740d3e34af0c7fcc6229e",
+  "bytes": 670102,
+  "downloaded": true,
+  "pages": 25,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

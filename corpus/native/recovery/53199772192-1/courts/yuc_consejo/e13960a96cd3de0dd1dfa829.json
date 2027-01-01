@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52424/0",
+  "title": "Versión pública de sentencia 52424",
+  "kind": "pdf",
+  "source_id": "52424",
+  "publication_date": "06/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e13960a96cd3de0dd1dfa829",
+  "text_state": "unverified_snapshot",
+  "checksum": "87ee515b4a2bf165eac02dc2752eb2f67dfe9cd53cce392f9925cc4bb340db52",
+  "bytes": 987022,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54493/0",
+  "title": "Versión pública de sentencia 54493",
+  "kind": "pdf",
+  "source_id": "54493",
+  "publication_date": "09/02/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "c23224cfe87360191859ed4d",
+  "text_state": "unverified_snapshot",
+  "checksum": "85bfa0b61917d7e49de523fe2d60a83021574332032cdd79de0761106a4e8d5b",
+  "bytes": 542363,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

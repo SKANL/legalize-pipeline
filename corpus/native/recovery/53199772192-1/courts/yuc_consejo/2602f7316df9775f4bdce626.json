@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54953/0",
+  "title": "Versión pública de sentencia 54953",
+  "kind": "pdf",
+  "source_id": "54953",
+  "publication_date": "03/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "2602f7316df9775f4bdce626",
+  "text_state": "unverified_snapshot",
+  "checksum": "c1aa89ae4297a1e692641f0826675ad0f5a8279da31388596ce4a47e4c0bdaaa",
+  "bytes": 590625,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

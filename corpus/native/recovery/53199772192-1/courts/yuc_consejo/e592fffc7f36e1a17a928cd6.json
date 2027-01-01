@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57643/0",
+  "title": "Versión pública de sentencia 57643",
+  "kind": "pdf",
+  "source_id": "57643",
+  "publication_date": "03/06/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "e592fffc7f36e1a17a928cd6",
+  "text_state": "unverified_snapshot",
+  "checksum": "0484c9aecdbfdad32c81a21ca52ebf192c9ac138d09e92c10b9c991afbf7f41b",
+  "bytes": 728030,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

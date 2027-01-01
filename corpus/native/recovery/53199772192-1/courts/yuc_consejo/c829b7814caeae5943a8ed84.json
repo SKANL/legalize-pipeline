@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55321/0",
+  "title": "Versión pública de sentencia 55321",
+  "kind": "pdf",
+  "source_id": "55321",
+  "publication_date": "24/04/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "c829b7814caeae5943a8ed84",
+  "text_state": "unverified_snapshot",
+  "checksum": "cb144576f4c930dca271d194e830b7624c814bdc7ac37284947974a9bff22a1a",
+  "bytes": 1506295,
+  "downloaded": true,
+  "pages": 73,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

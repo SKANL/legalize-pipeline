@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56400/0",
+  "title": "Versión pública de sentencia 56400",
+  "kind": "pdf",
+  "source_id": "56400",
+  "publication_date": "29/04/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 5º DJ SJPAO-VALLADOLID",
+  "preserve_original": true,
+  "id": "80b8afcf79b1afc23fe3de5c",
+  "text_state": "unverified_snapshot",
+  "checksum": "c176f7eabe8781853478c1961e9a82076f60683590f423bbbb517e0b9b581ce8",
+  "bytes": 1291937,
+  "downloaded": true,
+  "pages": 110,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

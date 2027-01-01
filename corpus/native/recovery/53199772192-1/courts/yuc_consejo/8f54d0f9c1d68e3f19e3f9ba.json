@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57866/0",
+  "title": "Versión pública de sentencia 57866",
+  "kind": "pdf",
+  "source_id": "57866",
+  "publication_date": "03/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "8f54d0f9c1d68e3f19e3f9ba",
+  "text_state": "unverified_snapshot",
+  "checksum": "74f9517ee34e73f46f394fc3f49dcdb4ccbe68dc23b6b1a8f494b68ef7e8726c",
+  "bytes": 1341569,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

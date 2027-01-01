@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53071/0",
+  "title": "Versión pública de sentencia 53071",
+  "kind": "pdf",
+  "source_id": "53071",
+  "publication_date": "10/02/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "221eeddff83dd9533c53f72e",
+  "text_state": "unverified_snapshot",
+  "checksum": "48d98f2dca0fe03bf003d4d810772d71d58c96a6abf421517495caf599f7d24b",
+  "bytes": 1457897,
+  "downloaded": true,
+  "pages": 85,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

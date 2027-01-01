@@ -1,0 +1,32 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54836/0",
+  "title": "Versión pública de sentencia 54836",
+  "kind": "pdf",
+  "source_id": "54836",
+  "publication_date": "12/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "b663e3e4e6085fd2b45660a1",
+  "text_state": "unverified_snapshot",
+  "checksum": "376cffa379586ee36e9eea1c829b949fa00f46ea1115525e38d17e4f33b6b511",
+  "bytes": 558599,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

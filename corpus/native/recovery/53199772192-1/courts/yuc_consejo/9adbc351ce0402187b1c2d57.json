@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55512/0",
+  "title": "Versión pública de sentencia 55512",
+  "kind": "pdf",
+  "source_id": "55512",
+  "publication_date": "08/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "9adbc351ce0402187b1c2d57",
+  "text_state": "unverified_snapshot",
+  "checksum": "4b4966dbf4746b4a687822c38544038f291ccdbe116361a5b87317f7f38bf47e",
+  "bytes": 456705,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

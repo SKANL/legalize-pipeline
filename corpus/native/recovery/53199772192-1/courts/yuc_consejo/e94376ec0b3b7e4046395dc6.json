@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58029/0",
+  "title": "Versión pública de sentencia 58029",
+  "kind": "pdf",
+  "source_id": "58029",
+  "publication_date": "28/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "e94376ec0b3b7e4046395dc6",
+  "text_state": "unverified_snapshot",
+  "checksum": "bf55a2cece7ebfbe267659ad2a3bca2fa9823d8f07fbc85ffb18ed2f37257f6c",
+  "bytes": 658130,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

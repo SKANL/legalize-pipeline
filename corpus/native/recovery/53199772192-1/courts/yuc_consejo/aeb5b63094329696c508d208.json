@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54375/0",
+  "title": "Versión pública de sentencia 54375",
+  "kind": "pdf",
+  "source_id": "54375",
+  "publication_date": "19/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "aeb5b63094329696c508d208",
+  "text_state": "unverified_snapshot",
+  "checksum": "c245543c6f7b1ff9910ebc01cf5da09f87a36b58572ff52307a2637e2db173f9",
+  "bytes": 356593,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

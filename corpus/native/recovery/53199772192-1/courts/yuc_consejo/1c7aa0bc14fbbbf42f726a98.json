@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52258/0",
+  "title": "Versión pública de sentencia 52258",
+  "kind": "pdf",
+  "source_id": "52258",
+  "publication_date": "23/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1c7aa0bc14fbbbf42f726a98",
+  "text_state": "unverified_snapshot",
+  "checksum": "754a5c3a814f8029314c05e5485cedab561cd9636e1bb7ce29b26c62a48efe4c",
+  "bytes": 955802,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52925/0",
+  "title": "Versión pública de sentencia 52925",
+  "kind": "pdf",
+  "source_id": "52925",
+  "publication_date": "16/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "539cd83d8f1557c4cfb8c218",
+  "text_state": "unverified_snapshot",
+  "checksum": "46123598ab01def65daf435a93b84bd9fccc89b263a9c23690e9fff12e89502a",
+  "bytes": 670903,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

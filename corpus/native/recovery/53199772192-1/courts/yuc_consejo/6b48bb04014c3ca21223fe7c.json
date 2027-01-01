@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55444/0",
+  "title": "Versión pública de sentencia 55444",
+  "kind": "pdf",
+  "source_id": "55444",
+  "publication_date": "24/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6b48bb04014c3ca21223fe7c",
+  "text_state": "unverified_snapshot",
+  "checksum": "f83a7e4afc6129d9fe99964408a719da511467f5336e2782c22e02eea7672dd5",
+  "bytes": 546978,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

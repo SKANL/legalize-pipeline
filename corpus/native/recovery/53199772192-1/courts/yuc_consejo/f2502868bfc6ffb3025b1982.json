@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52431/0",
+  "title": "Versión pública de sentencia 52431",
+  "kind": "pdf",
+  "source_id": "52431",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f2502868bfc6ffb3025b1982",
+  "text_state": "unverified_snapshot",
+  "checksum": "db1f5126c33a1e88bf9246d2dd6092772a8d52261f5a9ef9c8e1a39690d759cc",
+  "bytes": 916055,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

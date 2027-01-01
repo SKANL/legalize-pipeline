@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55256/0",
+  "title": "Versión pública de sentencia 55256",
+  "kind": "pdf",
+  "source_id": "55256",
+  "publication_date": "25/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "8397725c887acfa44101722c",
+  "text_state": "unverified_snapshot",
+  "checksum": "bdd327f42af3bed1f5c9bbcfdc02b3855b36efff312236d6dedfbd4704bd522f",
+  "bytes": 462003,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

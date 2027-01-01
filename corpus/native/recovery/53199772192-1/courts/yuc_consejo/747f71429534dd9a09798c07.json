@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56144/0",
+  "title": "Versión pública de sentencia 56144",
+  "kind": "pdf",
+  "source_id": "56144",
+  "publication_date": "01/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "747f71429534dd9a09798c07",
+  "text_state": "unverified_snapshot",
+  "checksum": "f44bbeec34c5731968e11c07c2dd3a1ee7b5d0c927dfaec2ade4babb484e3766",
+  "bytes": 1390087,
+  "downloaded": true,
+  "pages": 58,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

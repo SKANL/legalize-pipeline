@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52924/0",
+  "title": "Versión pública de sentencia 52924",
+  "kind": "pdf",
+  "source_id": "52924",
+  "publication_date": "28/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "fe9c8ac9e6c60adde2ae4361",
+  "text_state": "unverified_snapshot",
+  "checksum": "e8cd2e4dcfcc6d8c77f208247f4d10750e6b2cbdd64c0631b1358c90b3b71b0b",
+  "bytes": 768885,
+  "downloaded": true,
+  "pages": 50,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

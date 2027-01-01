@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54391/0",
+  "title": "Versión pública de sentencia 54391",
+  "kind": "pdf",
+  "source_id": "54391",
+  "publication_date": "06/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "7d9b9b9d68e37ce9314fa30b",
+  "text_state": "unverified_snapshot",
+  "checksum": "433c4ed8855fd5cc81dda061c66cde2c08a0249c4e2230d1dbe7375170fc64ce",
+  "bytes": 781081,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

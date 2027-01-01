@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52926/0",
+  "title": "Versión pública de sentencia 52926",
+  "kind": "pdf",
+  "source_id": "52926",
+  "publication_date": "07/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "806bd2fe046a18e95c35f9e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "6dafc4deb548dd4d4774c82e96114b99c80f6c3c74579f5b5d2ef607c34c950f",
+  "bytes": 921203,
+  "downloaded": true,
+  "pages": 43,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52482/0",
+  "title": "Versión pública de sentencia 52482",
+  "kind": "pdf",
+  "source_id": "52482",
+  "publication_date": "19/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "ffdec0b247847735b2be4bdb",
+  "text_state": "unverified_snapshot",
+  "checksum": "598ea6066004647cec0253c6c5056a86998b807f4270ac8fbcb3ad07e2292b71",
+  "bytes": 1078754,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

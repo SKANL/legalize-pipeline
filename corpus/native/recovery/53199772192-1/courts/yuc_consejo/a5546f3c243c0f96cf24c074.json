@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58042/0",
+  "title": "Versión pública de sentencia 58042",
+  "kind": "pdf",
+  "source_id": "58042",
+  "publication_date": "25/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "a5546f3c243c0f96cf24c074",
+  "text_state": "unverified_snapshot",
+  "checksum": "ee3f1abfd2c93d605f666ebfbfd2adaea1f649fcc95f69ef7f84f135fe17550b",
+  "bytes": 556892,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

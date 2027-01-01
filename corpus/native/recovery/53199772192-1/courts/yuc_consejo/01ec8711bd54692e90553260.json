@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54042/0",
+  "title": "Versión pública de sentencia 54042",
+  "kind": "pdf",
+  "source_id": "54042",
+  "publication_date": "26/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "01ec8711bd54692e90553260",
+  "text_state": "unverified_snapshot",
+  "checksum": "6b9f99ba72bdc1bd09150a432d799c489934bbe5613e0db75fcdc2d122bf3a7d",
+  "bytes": 715881,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52227/0",
+  "title": "Versión pública de sentencia 52227",
+  "kind": "pdf",
+  "source_id": "52227",
+  "publication_date": "12/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1ceee6eee2c8fd1760268233",
+  "text_state": "unverified_snapshot",
+  "checksum": "424cfbcf6db66b61ed47ce740ffa3aeec0536673fa4f5542dad464d17d4f7e16",
+  "bytes": 729085,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57622/0",
+  "title": "Versión pública de sentencia 57622",
+  "kind": "pdf",
+  "source_id": "57622",
+  "publication_date": "20/03/2026",
+  "court": "JUZGADO TERCERO CIVIL",
+  "preserve_original": true,
+  "id": "f48d3f5230bd9c99565aea22",
+  "text_state": "unverified_snapshot",
+  "checksum": "1ba0ba24c1b105b49df31f96a681798652431f93bb91fc4db05454e6a49cc9e5",
+  "bytes": 973096,
+  "downloaded": true,
+  "pages": 262,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    262
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

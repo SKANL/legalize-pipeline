@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54379/0",
+  "title": "Versión pública de sentencia 54379",
+  "kind": "pdf",
+  "source_id": "54379",
+  "publication_date": "06/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "da40447392e481274ca976d9",
+  "text_state": "unverified_snapshot",
+  "checksum": "b330c723833eeba099986cdcc1d120aa54d28687bd9e04c25153637a0e9e2ef9",
+  "bytes": 717782,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55493/0",
+  "title": "Versión pública de sentencia 55493",
+  "kind": "pdf",
+  "source_id": "55493",
+  "publication_date": "14/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "602d499444deaf075fcfd75f",
+  "text_state": "unverified_snapshot",
+  "checksum": "42c04c78d942e72f12b84615b1ddad1c677b8f55571e339dedc37fc365a75e9a",
+  "bytes": 632536,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55373/0",
+  "title": "Versión pública de sentencia 55373",
+  "kind": "pdf",
+  "source_id": "55373",
+  "publication_date": "27/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d46c64be09dcc4413d01f690",
+  "text_state": "unverified_snapshot",
+  "checksum": "7b5aad4625d1fc491c5a7781b67a382488061448a2be4f4f85de013e7217b5ce",
+  "bytes": 612472,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

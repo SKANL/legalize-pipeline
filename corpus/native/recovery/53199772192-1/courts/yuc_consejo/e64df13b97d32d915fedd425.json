@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53510/0",
+  "title": "Versión pública de sentencia 53510",
+  "kind": "pdf",
+  "source_id": "53510",
+  "publication_date": "08/01/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "e64df13b97d32d915fedd425",
+  "text_state": "unverified_snapshot",
+  "checksum": "54a1568798f1d06e11e23986ebaaea4e51face614fb18b350bf4d37638463a65",
+  "bytes": 1223176,
+  "downloaded": true,
+  "pages": 96,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

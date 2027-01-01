@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58352/0",
+  "title": "Versión pública de sentencia 58352",
+  "kind": "pdf",
+  "source_id": "58352",
+  "publication_date": "01/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "50d3e0e960c313851eb44894",
+  "text_state": "unverified_snapshot",
+  "checksum": "7651fac0d9027f5207e96d5ff1ba05c87513150e235183b977171dcfac76c14d",
+  "bytes": 243863,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

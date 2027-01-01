@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58246/0",
+  "title": "Versión pública de sentencia 58246",
+  "kind": "pdf",
+  "source_id": "58246",
+  "publication_date": "17/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "5920c461d8fcebd45ab17610",
+  "text_state": "unverified_snapshot",
+  "checksum": "483d972675d17114f77d29c6a30822e1959783169dff55b670b04e589b060c01",
+  "bytes": 667405,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

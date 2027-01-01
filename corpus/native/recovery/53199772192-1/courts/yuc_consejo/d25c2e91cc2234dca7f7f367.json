@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56789/0",
+  "title": "Versión pública de sentencia 56789",
+  "kind": "pdf",
+  "source_id": "56789",
+  "publication_date": "26/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "d25c2e91cc2234dca7f7f367",
+  "text_state": "unverified_snapshot",
+  "checksum": "af838331857b6374712df278ec740b7e9a996ce7e0aa4d0835f271f63ee80bcf",
+  "bytes": 920484,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

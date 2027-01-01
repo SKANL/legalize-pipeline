@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54845/0",
+  "title": "Versión pública de sentencia 54845",
+  "kind": "pdf",
+  "source_id": "54845",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "296ac7974d7cd4e08c087dc3",
+  "text_state": "unverified_snapshot",
+  "checksum": "d4235aa23d21b4ff91e9058a514ef766b33a5a8431926f71a545ed6cca81ef7a",
+  "bytes": 658814,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

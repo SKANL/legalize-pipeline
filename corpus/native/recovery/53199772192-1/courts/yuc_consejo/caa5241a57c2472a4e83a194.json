@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55026/0",
+  "title": "Versión pública de sentencia 55026",
+  "kind": "pdf",
+  "source_id": "55026",
+  "publication_date": "25/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "caa5241a57c2472a4e83a194",
+  "text_state": "unverified_snapshot",
+  "checksum": "388c19976223d622d827fd373fee203a6205148c9bd625d714a1d8118451e6ea",
+  "bytes": 618871,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

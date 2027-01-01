@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57864/0",
+  "title": "Versión pública de sentencia 57864",
+  "kind": "pdf",
+  "source_id": "57864",
+  "publication_date": "23/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "afaae5a9e186952a2a64b7e7",
+  "text_state": "unverified_snapshot",
+  "checksum": "eab78fa081defc761ec3e0c6f5827b282a5c61f0b6ee01794d3ec80581043076",
+  "bytes": 856027,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

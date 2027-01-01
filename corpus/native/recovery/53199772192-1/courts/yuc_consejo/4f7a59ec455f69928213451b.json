@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53198/0",
+  "title": "Versión pública de sentencia 53198",
+  "kind": "pdf",
+  "source_id": "53198",
+  "publication_date": "12/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "4f7a59ec455f69928213451b",
+  "text_state": "unverified_snapshot",
+  "checksum": "26b790fa569a69adf21b80516dff1ebe2f3c01d7a4f43021cb70c68e197e5ab3",
+  "bytes": 442043,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

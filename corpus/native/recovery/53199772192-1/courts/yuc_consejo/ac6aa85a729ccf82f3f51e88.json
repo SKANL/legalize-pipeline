@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53099/0",
+  "title": "Versión pública de sentencia 53099",
+  "kind": "pdf",
+  "source_id": "53099",
+  "publication_date": "09/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "ac6aa85a729ccf82f3f51e88",
+  "text_state": "unverified_snapshot",
+  "checksum": "20e0b674d6d60c3bd20457511698b691540f30ff1022cf0412fb0a6864f0dfdc",
+  "bytes": 276023,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

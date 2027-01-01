@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55578/0",
+  "title": "Versión pública de sentencia 55578",
+  "kind": "pdf",
+  "source_id": "55578",
+  "publication_date": "15/04/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "350e080c24b7f2a2ed18601f",
+  "text_state": "unverified_snapshot",
+  "checksum": "3f66494c095675ac0fe9065f7ab4d83e051c2f3e0736c87119d97bad011a3eba",
+  "bytes": 691672,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

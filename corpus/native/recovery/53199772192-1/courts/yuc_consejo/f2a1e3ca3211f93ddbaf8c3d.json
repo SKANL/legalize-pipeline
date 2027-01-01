@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55078/0",
+  "title": "Versión pública de sentencia 55078",
+  "kind": "pdf",
+  "source_id": "55078",
+  "publication_date": "09/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "f2a1e3ca3211f93ddbaf8c3d",
+  "text_state": "unverified_snapshot",
+  "checksum": "42514e0520db89771825561ec4aba95ef2ccc93ffe529738b986d65d2a114abd",
+  "bytes": 461784,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

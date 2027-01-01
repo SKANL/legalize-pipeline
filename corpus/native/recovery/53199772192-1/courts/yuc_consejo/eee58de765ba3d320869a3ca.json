@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58004/0",
+  "title": "Versión pública de sentencia 58004",
+  "kind": "pdf",
+  "source_id": "58004",
+  "publication_date": "17/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "eee58de765ba3d320869a3ca",
+  "text_state": "unverified_snapshot",
+  "checksum": "5b5576b66d4fc75c68adb35b6a83e6118930980728b11aea6094cf07606422d4",
+  "bytes": 908383,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

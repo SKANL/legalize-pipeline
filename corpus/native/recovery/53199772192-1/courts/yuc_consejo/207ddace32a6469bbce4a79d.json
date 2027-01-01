@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55600/0",
+  "title": "Versión pública de sentencia 55600",
+  "kind": "pdf",
+  "source_id": "55600",
+  "publication_date": "12/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "207ddace32a6469bbce4a79d",
+  "text_state": "unverified_snapshot",
+  "checksum": "a545e3b6e8eea80867c2bf4ad5defaeca6b2a45d1eae5e0f9f40717abddcc9d6",
+  "bytes": 193942,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

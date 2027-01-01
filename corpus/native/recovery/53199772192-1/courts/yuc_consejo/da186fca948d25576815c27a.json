@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52256/0",
+  "title": "Versión pública de sentencia 52256",
+  "kind": "pdf",
+  "source_id": "52256",
+  "publication_date": "23/01/2026",
+  "court": "Juzgado Primero Penal",
+  "preserve_original": true,
+  "id": "da186fca948d25576815c27a",
+  "text_state": "unverified_snapshot",
+  "checksum": "b5d6d24c0613ecbb237ccb6d1e68a944c5a84bd7a49439b1800e274f2f711a56",
+  "bytes": 408237,
+  "downloaded": true,
+  "pages": 50,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

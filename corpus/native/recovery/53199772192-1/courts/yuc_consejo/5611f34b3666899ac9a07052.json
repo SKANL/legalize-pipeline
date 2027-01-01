@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54372/0",
+  "title": "Versión pública de sentencia 54372",
+  "kind": "pdf",
+  "source_id": "54372",
+  "publication_date": "24/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "5611f34b3666899ac9a07052",
+  "text_state": "unverified_snapshot",
+  "checksum": "7daa35f8b23a9222df31ac9cfab4dfa77d0b000a914e2d640c69e6b97545cbab",
+  "bytes": 1024269,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

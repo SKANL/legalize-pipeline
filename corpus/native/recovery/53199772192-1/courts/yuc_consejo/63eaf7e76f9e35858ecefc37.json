@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58366/0",
+  "title": "Versión pública de sentencia 58366",
+  "kind": "pdf",
+  "source_id": "58366",
+  "publication_date": "27/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "63eaf7e76f9e35858ecefc37",
+  "text_state": "unverified_snapshot",
+  "checksum": "eedc9a6bc34200f59456a4cbacc96b7d2ee3e75cac096c5c81dc43fe3593a73c",
+  "bytes": 369448,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

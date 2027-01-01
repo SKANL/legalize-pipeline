@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55269/0",
+  "title": "Versión pública de sentencia 55269",
+  "kind": "pdf",
+  "source_id": "55269",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "8c9ed217fc5cc3f10d6d31f8",
+  "text_state": "unverified_snapshot",
+  "checksum": "e666eeca68b2bb54b5b7f33e23add313e634603d0e636683820777df52e243f7",
+  "bytes": 899691,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

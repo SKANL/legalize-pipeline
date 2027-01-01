@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52553/0",
+  "title": "Versión pública de sentencia 52553",
+  "kind": "pdf",
+  "source_id": "52553",
+  "publication_date": "20/01/2026",
+  "court": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO DE YUCATAN",
+  "preserve_original": true,
+  "id": "fd412fdd8cf10f313b69d366",
+  "text_state": "unverified_snapshot",
+  "checksum": "b4e3fa9183e5276dc8474e76a91da4af9bf794d353ec40e9eab133cac8f67e89",
+  "bytes": 1579224,
+  "downloaded": true,
+  "pages": 96,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

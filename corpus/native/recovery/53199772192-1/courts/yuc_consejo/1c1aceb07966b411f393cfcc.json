@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54373/0",
+  "title": "Versión pública de sentencia 54373",
+  "kind": "pdf",
+  "source_id": "54373",
+  "publication_date": "24/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "1c1aceb07966b411f393cfcc",
+  "text_state": "unverified_snapshot",
+  "checksum": "2b787dcd4e5cd1cd9593586d477f57f75bcc85313e5ee2002407588d8b6081eb",
+  "bytes": 862472,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

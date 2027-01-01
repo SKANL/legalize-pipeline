@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58051/0",
+  "title": "Versión pública de sentencia 58051",
+  "kind": "pdf",
+  "source_id": "58051",
+  "publication_date": "09/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "381f04087b6f815a942a4de5",
+  "text_state": "unverified_snapshot",
+  "checksum": "ce500d3704671fad053bfe9304c68a0afc8efd26133c8618020436b5f6c4538a",
+  "bytes": 628674,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55072/0",
+  "title": "Versión pública de sentencia 55072",
+  "kind": "pdf",
+  "source_id": "55072",
+  "publication_date": "01/04/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b0f3921a45f7c4996c774e93",
+  "text_state": "unverified_snapshot",
+  "checksum": "40624eb21ad485ca4f4c4c4294873630f5fe650f0d137d76b0aee5d83266b157",
+  "bytes": 618275,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

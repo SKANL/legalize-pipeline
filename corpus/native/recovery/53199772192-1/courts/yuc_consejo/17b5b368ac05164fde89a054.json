@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54961/0",
+  "title": "Versión pública de sentencia 54961",
+  "kind": "pdf",
+  "source_id": "54961",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "17b5b368ac05164fde89a054",
+  "text_state": "unverified_snapshot",
+  "checksum": "b8e062d3febf8ac947138d009f61676a086b995135145bbc6b9632cb5063cdd9",
+  "bytes": 619439,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57861/0",
+  "title": "Versión pública de sentencia 57861",
+  "kind": "pdf",
+  "source_id": "57861",
+  "publication_date": "08/06/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "e0f17c30f2b4c1644d654c2f",
+  "text_state": "unverified_snapshot",
+  "checksum": "843c8371d22b967574cd3e34cc82ceee37e2af74ba36b935201775add404daf2",
+  "bytes": 843170,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

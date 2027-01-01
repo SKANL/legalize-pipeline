@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55284/0",
+  "title": "Versión pública de sentencia 55284",
+  "kind": "pdf",
+  "source_id": "55284",
+  "publication_date": "13/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "671290921e466e22641fa38e",
+  "text_state": "unverified_snapshot",
+  "checksum": "c3775394db8ad9eb4c291c0ce947930438dd6385f12280224e82b61783be05cb",
+  "bytes": 352675,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

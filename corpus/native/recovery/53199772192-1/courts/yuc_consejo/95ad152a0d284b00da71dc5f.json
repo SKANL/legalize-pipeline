@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54050/0",
+  "title": "Versión pública de sentencia 54050",
+  "kind": "pdf",
+  "source_id": "54050",
+  "publication_date": "18/03/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "95ad152a0d284b00da71dc5f",
+  "text_state": "unverified_snapshot",
+  "checksum": "b4054d4c2db1ec98d67acfa66f9aa16aab71dc7b8b641cf9f6865c087bab500c",
+  "bytes": 1143567,
+  "downloaded": true,
+  "pages": 42,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    34
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

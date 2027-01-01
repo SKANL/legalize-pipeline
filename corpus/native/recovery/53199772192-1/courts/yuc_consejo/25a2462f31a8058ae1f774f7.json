@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52564/0",
+  "title": "Versión pública de sentencia 52564",
+  "kind": "pdf",
+  "source_id": "52564",
+  "publication_date": "21/01/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "25a2462f31a8058ae1f774f7",
+  "text_state": "unverified_snapshot",
+  "checksum": "dab154762c25b24884cdc2cee2f40ae6c9908f0f9aa0eeb4de5a090084df1414",
+  "bytes": 812432,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54407/0",
+  "title": "Versión pública de sentencia 54407",
+  "kind": "pdf",
+  "source_id": "54407",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7ca49795e0ebed599a51e0ab",
+  "text_state": "unverified_snapshot",
+  "checksum": "64c6dc987f158cac2a04de30ca1d23d1d5cda1ad77e80c69d8aafe0d7d646b92",
+  "bytes": 1001872,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

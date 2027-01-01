@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52480/0",
+  "title": "Versión pública de sentencia 52480",
+  "kind": "pdf",
+  "source_id": "52480",
+  "publication_date": "27/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "54a84bbf40e822fb22a1874c",
+  "text_state": "unverified_snapshot",
+  "checksum": "63915796bd102afb5ba163feee7873faa0bfbc669e8c9a67d805f83f4170d7b9",
+  "bytes": 709634,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

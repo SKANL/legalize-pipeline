@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56799/0",
+  "title": "Versión pública de sentencia 56799",
+  "kind": "pdf",
+  "source_id": "56799",
+  "publication_date": "22/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9699f0fe0d5bf160a3405d3d",
+  "text_state": "unverified_snapshot",
+  "checksum": "c6f53d6ef254225b34d2c339b31246af092932eea81452d3cbc2b47ca7d87eef",
+  "bytes": 515582,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

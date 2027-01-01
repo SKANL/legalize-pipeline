@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56528/0",
+  "title": "Versión pública de sentencia 56528",
+  "kind": "pdf",
+  "source_id": "56528",
+  "publication_date": "13/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "483719ca8b09cd50a84484a3",
+  "text_state": "unverified_snapshot",
+  "checksum": "4309c92cfd8a159428202a3561be1fc7f3a9bf291ed0f9e58529ea494f6fbf7c",
+  "bytes": 611840,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

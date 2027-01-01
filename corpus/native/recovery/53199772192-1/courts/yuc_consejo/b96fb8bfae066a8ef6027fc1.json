@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56263/0",
+  "title": "Versión pública de sentencia 56263",
+  "kind": "pdf",
+  "source_id": "56263",
+  "publication_date": "12/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "b96fb8bfae066a8ef6027fc1",
+  "text_state": "unverified_snapshot",
+  "checksum": "7a2f5296adbe01b56b0c32ec30cc4aa21b318f3a0be1cd0339561e1612879d3c",
+  "bytes": 679069,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

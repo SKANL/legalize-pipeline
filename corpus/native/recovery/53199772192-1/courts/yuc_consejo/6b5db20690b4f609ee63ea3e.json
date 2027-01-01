@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56295/0",
+  "title": "Versión pública de sentencia 56295",
+  "kind": "pdf",
+  "source_id": "56295",
+  "publication_date": "07/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6b5db20690b4f609ee63ea3e",
+  "text_state": "unverified_snapshot",
+  "checksum": "607ea0cb57fe70befea1b4793889293a53bae7988294af7793a1d4f3d8a44d58",
+  "bytes": 603709,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

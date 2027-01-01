@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55344/0",
+  "title": "Versión pública de sentencia 55344",
+  "kind": "pdf",
+  "source_id": "55344",
+  "publication_date": "16/04/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7c00514650f4893cd386bb6b",
+  "text_state": "unverified_snapshot",
+  "checksum": "5bf2d08f45678f1f45583aa05a15b2e121dca7d3317d59f6f88ad2c4a9ce5bc8",
+  "bytes": 996897,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

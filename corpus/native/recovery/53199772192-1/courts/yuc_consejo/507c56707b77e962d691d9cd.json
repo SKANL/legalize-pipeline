@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58008/0",
+  "title": "Versión pública de sentencia 58008",
+  "kind": "pdf",
+  "source_id": "58008",
+  "publication_date": "13/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "507c56707b77e962d691d9cd",
+  "text_state": "unverified_snapshot",
+  "checksum": "9a3b5473099b03ac0e8b7611f09b991a07f83c89df8224ea3760fc4878909306",
+  "bytes": 337568,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58056/0",
+  "title": "Versión pública de sentencia 58056",
+  "kind": "pdf",
+  "source_id": "58056",
+  "publication_date": "15/06/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "4eedcaebfa91dbfb3af2bc05",
+  "text_state": "unverified_snapshot",
+  "checksum": "ef3b7dc1896c446235785c46f4fd2de94d2ec3ac63a31b52f58c4bc8c0bc2a08",
+  "bytes": 685501,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

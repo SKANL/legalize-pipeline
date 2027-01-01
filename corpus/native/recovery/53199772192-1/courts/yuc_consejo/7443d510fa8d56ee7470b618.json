@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53539/0",
+  "title": "Versión pública de sentencia 53539",
+  "kind": "pdf",
+  "source_id": "53539",
+  "publication_date": "04/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "7443d510fa8d56ee7470b618",
+  "text_state": "unverified_snapshot",
+  "checksum": "396d01ffcf4e49686657629c2725e926fc4cf2566fedd081f1d80590d6f3ae4a",
+  "bytes": 765576,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58353/0",
+  "title": "Versión pública de sentencia 58353",
+  "kind": "pdf",
+  "source_id": "58353",
+  "publication_date": "09/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "020926627bd6d65ab258b209",
+  "text_state": "unverified_snapshot",
+  "checksum": "941dc787da55a5b04e598dac083b3046a686ef176ee17ca5841c154ce77ab6eb",
+  "bytes": 434085,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

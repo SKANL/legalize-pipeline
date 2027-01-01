@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53041/0",
+  "title": "Versión pública de sentencia 53041",
+  "kind": "pdf",
+  "source_id": "53041",
+  "publication_date": "10/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "7c853461e024c71c1df4b14a",
+  "text_state": "unverified_snapshot",
+  "checksum": "ea7d1805915fa519a919416ed947fa598dfd81c5d0bc4fd912a29d126b0a1632",
+  "bytes": 838344,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55270/0",
+  "title": "Versión pública de sentencia 55270",
+  "kind": "pdf",
+  "source_id": "55270",
+  "publication_date": "17/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "2017b28865af579748fc87bf",
+  "text_state": "unverified_snapshot",
+  "checksum": "e286a83c4d1809bbd0b4312a2a46225350332b8d17cc37025a36cc483abc0a44",
+  "bytes": 804958,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

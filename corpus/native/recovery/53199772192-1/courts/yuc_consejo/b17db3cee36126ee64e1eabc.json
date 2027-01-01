@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56810/0",
+  "title": "Versión pública de sentencia 56810",
+  "kind": "pdf",
+  "source_id": "56810",
+  "publication_date": "19/05/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b17db3cee36126ee64e1eabc",
+  "text_state": "unverified_snapshot",
+  "checksum": "43c7be163bf7495fad4cfb31c59feb38f6e7c39e9fb5c254f64096d0dfa46671",
+  "bytes": 1455864,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

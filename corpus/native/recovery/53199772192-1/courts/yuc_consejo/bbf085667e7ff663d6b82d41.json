@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52422/0",
+  "title": "Versión pública de sentencia 52422",
+  "kind": "pdf",
+  "source_id": "52422",
+  "publication_date": "15/01/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "bbf085667e7ff663d6b82d41",
+  "text_state": "unverified_snapshot",
+  "checksum": "27cac41651dca400589d0d417e8b408e17d6af1aa68442b55dcc953e24dbd076",
+  "bytes": 708769,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

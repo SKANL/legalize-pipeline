@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56302/0",
+  "title": "Versión pública de sentencia 56302",
+  "kind": "pdf",
+  "source_id": "56302",
+  "publication_date": "06/03/2026",
+  "court": "TRIBUNAL COLEGIADO 1° DE ENJUICIAMIENTO DEL SJPAO",
+  "preserve_original": true,
+  "id": "b803a7699b9421c891bac624",
+  "text_state": "unverified_snapshot",
+  "checksum": "646ffde978734cfe0b01259961066e32a9a4c4cc20ef8a4f4f734351cad44f04",
+  "bytes": 615958,
+  "downloaded": true,
+  "pages": 77,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

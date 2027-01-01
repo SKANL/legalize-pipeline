@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53349/0",
+  "title": "Versión pública de sentencia 53349",
+  "kind": "pdf",
+  "source_id": "53349",
+  "publication_date": "18/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "8220543043f17f503782284c",
+  "text_state": "unverified_snapshot",
+  "checksum": "fbc9c153433ad8aeb6d1559f777c315b955349c95c07f5b18d045d0b72e6ca8b",
+  "bytes": 825420,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52921/0",
+  "title": "Versión pública de sentencia 52921",
+  "kind": "pdf",
+  "source_id": "52921",
+  "publication_date": "30/01/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "78e30db5c19be7da4233ade3",
+  "text_state": "unverified_snapshot",
+  "checksum": "55e69dceb80c9b635d57dc83a7b73d86b8890049f8a46091eef7ad32e1830d5e",
+  "bytes": 468038,
+  "downloaded": true,
+  "pages": 19,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

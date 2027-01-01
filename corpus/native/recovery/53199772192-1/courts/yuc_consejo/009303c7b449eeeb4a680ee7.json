@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55538/0",
+  "title": "Versión pública de sentencia 55538",
+  "kind": "pdf",
+  "source_id": "55538",
+  "publication_date": "23/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "009303c7b449eeeb4a680ee7",
+  "text_state": "unverified_snapshot",
+  "checksum": "200889dfed9c12bf016a909b78fa8ed4fede049b7ceac5d371366c57fcacfc61",
+  "bytes": 654079,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

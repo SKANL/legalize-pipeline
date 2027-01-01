@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55278/0",
+  "title": "Versión pública de sentencia 55278",
+  "kind": "pdf",
+  "source_id": "55278",
+  "publication_date": "13/03/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "8c1b3fe0892636094478b7ee",
+  "text_state": "unverified_snapshot",
+  "checksum": "0b48150a0b7383ec6298647413c3321229da59116017a5667f49940b2cabfb13",
+  "bytes": 431540,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

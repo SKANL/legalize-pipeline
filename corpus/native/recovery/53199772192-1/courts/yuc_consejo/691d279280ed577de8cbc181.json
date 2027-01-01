@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52252/0",
+  "title": "Versión pública de sentencia 52252",
+  "kind": "pdf",
+  "source_id": "52252",
+  "publication_date": "20/01/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "691d279280ed577de8cbc181",
+  "text_state": "unverified_snapshot",
+  "checksum": "87cdb732b319e0d07b4ecb2c319d7d83f30b2c9a0e1fa624f2d90d92a2c44158",
+  "bytes": 728350,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

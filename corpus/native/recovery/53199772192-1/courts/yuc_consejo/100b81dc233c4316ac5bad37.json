@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55575/0",
+  "title": "Versión pública de sentencia 55575",
+  "kind": "pdf",
+  "source_id": "55575",
+  "publication_date": "21/04/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "100b81dc233c4316ac5bad37",
+  "text_state": "unverified_snapshot",
+  "checksum": "58e380a86a8a37a460ec3903884ce92f57e5d6d028ea7210311ff5354d823a46",
+  "bytes": 894707,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

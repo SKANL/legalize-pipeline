@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52948/0",
+  "title": "Versión pública de sentencia 52948",
+  "kind": "pdf",
+  "source_id": "52948",
+  "publication_date": "12/01/2026",
+  "court": "JUZGADO 1º DE CONTROL DEL 2º DJ SJPAO-KANASIN",
+  "preserve_original": true,
+  "id": "31f1121baf8e0d5c016319ee",
+  "text_state": "unverified_snapshot",
+  "checksum": "0f4e6a5de9987303dfb67ac672cd85aa5bc96b9a42804af3cb3c631bed1df31b",
+  "bytes": 929423,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

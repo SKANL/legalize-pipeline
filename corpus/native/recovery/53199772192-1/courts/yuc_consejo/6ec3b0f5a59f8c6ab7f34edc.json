@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54468/0",
+  "title": "Versión pública de sentencia 54468",
+  "kind": "pdf",
+  "source_id": "54468",
+  "publication_date": "05/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6ec3b0f5a59f8c6ab7f34edc",
+  "text_state": "unverified_snapshot",
+  "checksum": "f04a2004c277a60192cb191e9128e8f42ca5a68bcfc375e681b816552c7a1ebc",
+  "bytes": 486889,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57992/0",
+  "title": "Versión pública de sentencia 57992",
+  "kind": "pdf",
+  "source_id": "57992",
+  "publication_date": "23/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "d43146c583cf7bc7c1a7256b",
+  "text_state": "unverified_snapshot",
+  "checksum": "6065721348e18ec37006c18f8e499dabe5abbe48480b67c8f56520213c579d83",
+  "bytes": 677294,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

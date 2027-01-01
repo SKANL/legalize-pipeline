@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55570/0",
+  "title": "Versión pública de sentencia 55570",
+  "kind": "pdf",
+  "source_id": "55570",
+  "publication_date": "07/04/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "ac9a29348d7f9695f5f23f25",
+  "text_state": "unverified_snapshot",
+  "checksum": "372e739e6c20af56569cb54258a894e52f68c6046536ded7b90a5206a97018a2",
+  "bytes": 471006,
+  "downloaded": true,
+  "pages": 17,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

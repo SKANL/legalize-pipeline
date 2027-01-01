@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53259/0",
+  "title": "Versión pública de sentencia 53259",
+  "kind": "pdf",
+  "source_id": "53259",
+  "publication_date": "23/02/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "6345e39545f7c696669055ab",
+  "text_state": "unverified_snapshot",
+  "checksum": "0baec6ac247a9c7d3804e46c1e6b6c814efcbc555b90c12141919bca2db309f9",
+  "bytes": 578470,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

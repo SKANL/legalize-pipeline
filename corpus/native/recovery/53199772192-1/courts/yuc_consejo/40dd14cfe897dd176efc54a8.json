@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58024/0",
+  "title": "Versión pública de sentencia 58024",
+  "kind": "pdf",
+  "source_id": "58024",
+  "publication_date": "21/05/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "40dd14cfe897dd176efc54a8",
+  "text_state": "unverified_snapshot",
+  "checksum": "4249ac4fd83ad8b5d6736e34828a66dd8802d682688ddd16906d4616867e3028",
+  "bytes": 1113081,
+  "downloaded": true,
+  "pages": 21,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

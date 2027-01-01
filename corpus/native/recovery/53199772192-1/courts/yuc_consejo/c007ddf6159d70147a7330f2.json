@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56482/0",
+  "title": "Versión pública de sentencia 56482",
+  "kind": "pdf",
+  "source_id": "56482",
+  "publication_date": "21/05/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "c007ddf6159d70147a7330f2",
+  "text_state": "unverified_snapshot",
+  "checksum": "c059903e30f0da0b32ff00a10b2ccc0e57d9aae5f0d2c29aaf9e48a5b9c9d209",
+  "bytes": 693501,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

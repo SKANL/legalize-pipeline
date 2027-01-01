@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53054/0",
+  "title": "Versión pública de sentencia 53054",
+  "kind": "pdf",
+  "source_id": "53054",
+  "publication_date": "20/02/2026",
+  "court": "JUZGADO TERCERO MERCANTIL",
+  "preserve_original": true,
+  "id": "9e1f417b73eec081ce1fbc0e",
+  "text_state": "unverified_snapshot",
+  "checksum": "c709f4849f0c83e654ed276453110c7a879bd49dea6c3c7a83a5e9d13a0b8e43",
+  "bytes": 1006145,
+  "downloaded": true,
+  "pages": 15,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

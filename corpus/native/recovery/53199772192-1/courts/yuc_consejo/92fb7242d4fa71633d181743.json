@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54467/0",
+  "title": "Versión pública de sentencia 54467",
+  "kind": "pdf",
+  "source_id": "54467",
+  "publication_date": "10/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "92fb7242d4fa71633d181743",
+  "text_state": "unverified_snapshot",
+  "checksum": "92094389f4b86d1a85af7e8250c4bf2ba5c6511264ee474c368173230503239e",
+  "bytes": 541358,
+  "downloaded": true,
+  "pages": 13,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/53364/0",
+  "title": "Versión pública de sentencia 53364",
+  "kind": "pdf",
+  "source_id": "53364",
+  "publication_date": "06/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "cfec1e1ee4ce0436d52fa919",
+  "text_state": "unverified_snapshot",
+  "checksum": "402950c59fa73ffd8ecafafaa41bef23bcf78b691e069fbfc49156f419f558f0",
+  "bytes": 644976,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

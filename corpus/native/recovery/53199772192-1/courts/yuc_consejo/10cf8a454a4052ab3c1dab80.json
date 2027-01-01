@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54849/0",
+  "title": "Versión pública de sentencia 54849",
+  "kind": "pdf",
+  "source_id": "54849",
+  "publication_date": "26/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "10cf8a454a4052ab3c1dab80",
+  "text_state": "unverified_snapshot",
+  "checksum": "04c0899e772545cf6c4af3d294af6c8eef597098e7fa84cf41e4388bfbd135dd",
+  "bytes": 925561,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

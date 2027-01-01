@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57897/0",
+  "title": "Versión pública de sentencia 57897",
+  "kind": "pdf",
+  "source_id": "57897",
+  "publication_date": "12/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "2fef8421690c22ee5a295519",
+  "text_state": "unverified_snapshot",
+  "checksum": "0294c7f478a6fb9ed17de303a61ecad61ee31ff79b5f1a2597b045a82501a218",
+  "bytes": 541465,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

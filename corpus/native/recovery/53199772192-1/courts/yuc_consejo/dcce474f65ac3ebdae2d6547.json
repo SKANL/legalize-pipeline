@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52093/0",
+  "title": "Versión pública de sentencia 52093",
+  "kind": "pdf",
+  "source_id": "52093",
+  "publication_date": "21/01/2026",
+  "court": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC",
+  "preserve_original": true,
+  "id": "dcce474f65ac3ebdae2d6547",
+  "text_state": "unverified_snapshot",
+  "checksum": "bd649e8c39eb935456fc2e41721ee04cf13bfc3c2053f8105a75511dae45e827",
+  "bytes": 660646,
+  "downloaded": true,
+  "pages": 20,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

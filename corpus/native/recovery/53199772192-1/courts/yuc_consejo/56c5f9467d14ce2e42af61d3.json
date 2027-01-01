@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55536/0",
+  "title": "Versión pública de sentencia 55536",
+  "kind": "pdf",
+  "source_id": "55536",
+  "publication_date": "27/04/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "56c5f9467d14ce2e42af61d3",
+  "text_state": "unverified_snapshot",
+  "checksum": "d98249aa7fd397a0573395272dc471dc3b091f03370d09eaaf3c4496e7167b52",
+  "bytes": 687230,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

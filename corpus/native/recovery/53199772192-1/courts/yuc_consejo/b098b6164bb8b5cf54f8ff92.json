@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54776/0",
+  "title": "Versión pública de sentencia 54776",
+  "kind": "pdf",
+  "source_id": "54776",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "b098b6164bb8b5cf54f8ff92",
+  "text_state": "unverified_snapshot",
+  "checksum": "1f83d2454afcbd92c5f330b873231d286b8e75ab43ed6ffd705e8c765a48e0bd",
+  "bytes": 989012,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

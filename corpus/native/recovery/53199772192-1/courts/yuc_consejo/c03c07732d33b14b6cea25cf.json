@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57994/0",
+  "title": "Versión pública de sentencia 57994",
+  "kind": "pdf",
+  "source_id": "57994",
+  "publication_date": "10/04/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "c03c07732d33b14b6cea25cf",
+  "text_state": "unverified_snapshot",
+  "checksum": "584078cabbd47ad787ecb0a977a7331498e2656e387a316591d47790dbf25b39",
+  "bytes": 680975,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

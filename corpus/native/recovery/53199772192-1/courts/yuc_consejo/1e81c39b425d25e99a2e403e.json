@@ -1,0 +1,18 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55254/0",
+  "title": "Versión pública de sentencia 55254",
+  "kind": "pdf",
+  "source_id": "55254",
+  "publication_date": "06/02/2026",
+  "court": "JUZGADO CUARTO MERCANTIL",
+  "preserve_original": true,
+  "id": "1e81c39b425d25e99a2e403e",
+  "text_state": "unverified_snapshot",
+  "checksum": "bcda81733fd18c170fe071f80bb96dc57cf86b67c799579f8b5fc2239d5a1622",
+  "bytes": 785301,
+  "downloaded": true,
+  "pages": 23,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
