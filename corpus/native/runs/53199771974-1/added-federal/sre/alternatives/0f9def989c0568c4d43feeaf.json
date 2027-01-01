@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC5.pdf",
+  "title": "Convenio sobre Transportes A�reos entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "0f9def989c0568c4d43feeaf",
+  "text_state": "unverified_snapshot",
+  "checksum": "19b955fbac2f75f4c2e305005bbf0a820a86e10702ddc82f7d76778eab320b6d",
+  "bytes": 35274,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
