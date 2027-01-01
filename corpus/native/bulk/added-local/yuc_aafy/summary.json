@@ -2,13 +2,15 @@
   "source": "yuc_aafy",
   "discovered": 306,
   "attempted": 306,
-  "downloaded": 302,
-  "extracted": 302,
+  "downloaded": 306,
+  "extracted": 306,
   "statuses": {
-    "extracted": 302,
-    "failed": 4
+    "extracted": 306
   },
   "errors": [],
   "coverage": "unverified",
-  "limit": 0
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
 }

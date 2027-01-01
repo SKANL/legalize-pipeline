@@ -5,8 +5,10 @@
   "catalogue_url": "https://aafy.yucatan.gob.mx/legislacion.php",
   "id": "68f1c140692a019954edcb20",
   "text_state": "unverified_snapshot",
-  "checksum": "3fb24d6e348a16753bc76f48ef6c577e4bb8ab097eb1a300eba921f1ffd41ab8",
-  "bytes": 2606,
-  "status": "failed",
-  "error": "Unsupported document format or non-PDF response"
+  "checksum": "44ade5d6b427110a38a21e4a72adb578c46e0e374aed59dd0ebaf309697e7a85",
+  "bytes": 139148,
+  "downloaded": true,
+  "pages": 5,
+  "empty_pages": 0,
+  "status": "extracted"
 }
