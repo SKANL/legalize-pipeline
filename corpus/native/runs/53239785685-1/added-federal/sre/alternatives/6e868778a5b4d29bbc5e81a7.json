@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC8.pdf",
+  "title": "Acuerdo de Cooperaci�n en materia de Lucha contra el Tr�fico Il�cito de Estupefacientes y Sustancias Sicotr�picas entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "6e868778a5b4d29bbc5e81a7",
+  "text_state": "unverified_snapshot",
+  "checksum": "5ae1b2e9912bf953ab1e86c8cd2cc21724ef77a3cf570c66df88ef759cf76ab4",
+  "bytes": 20979,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

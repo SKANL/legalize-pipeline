@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC1.pdf",
+  "title": "Tratado de Libre Comercio entre los Estados Unidos Mexicanos y la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "20e8c97e54763d297a777a1f",
+  "text_state": "unverified_snapshot",
+  "checksum": "ddddb98567403b80488462eaef1035cfa4997f44f629aea98e584406374bd0a3",
+  "bytes": 3205055,
+  "downloaded": true,
+  "pages": 1149,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

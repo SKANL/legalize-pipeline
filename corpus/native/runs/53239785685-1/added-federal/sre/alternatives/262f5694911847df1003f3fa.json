@@ -1,0 +1,19 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC9.pdf",
+  "title": "Acuerdo de Cooperaci�n en Materia de Asistencia Jur�dica entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "262f5694911847df1003f3fa",
+  "text_state": "unverified_snapshot",
+  "checksum": "47b5b018c0c8b015e43c2fea6374c025ce9937c8dae07923f1718076e3f28221",
+  "bytes": 44687,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
