@@ -1,0 +1,24 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-021-SEMARNAT-2000_2022_ultima_revision.PDF?_t=1699497248",
+  "title": "NOM-021-SEMARNAT-2000 — Fecha de última revisión sistemática: 06 de diciembre de 2022 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35296",
+  "preserve_original": true,
+  "id": "73f2e6ee28972d0620476395",
+  "text_state": "unverified_snapshot",
+  "checksum": "ef55312ab7d4e60d375aa2097da30f3159a67c154f426c401d4ff7e5f83f28c6",
+  "bytes": 1133586,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM 079-FITO-2002_2021.pdf",
+  "title": "NOM-079-FITO-2002 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/161912",
+  "preserve_original": true,
+  "id": "d26639734a12dd572127e060",
+  "text_state": "unverified_snapshot",
+  "checksum": "4793545e76b4d4f0414ce5feeccfba4ca6313b5f467384292c2ca9cd27c84e70",
+  "bytes": 1499399,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 6,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

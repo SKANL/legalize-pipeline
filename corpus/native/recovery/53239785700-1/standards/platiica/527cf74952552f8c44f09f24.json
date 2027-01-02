@@ -1,0 +1,27 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-008-CONAGUA-1998_2022_ultima_revision.pdf",
+  "title": "NOM-008-CONAGUA-1998 — Fecha de última revisión sistemática: 17/03/2022 Resultado del informe: Modificación > Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35559",
+  "preserve_original": true,
+  "id": "527cf74952552f8c44f09f24",
+  "text_state": "unverified_snapshot",
+  "checksum": "68e0847eef875fd175770c3ac03223f027471463a0e0963ba6bd220cd254286f",
+  "bytes": 1252833,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 32,
+  "ocr_unreadable_pages": [
+    4,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

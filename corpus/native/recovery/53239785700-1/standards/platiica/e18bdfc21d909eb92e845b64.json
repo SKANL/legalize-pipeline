@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-007-SCFI-2003_2023_ultima_revision.PDF",
+  "title": "NOM-007-SCFI-2003 — Fecha de última revisión sistemática: 18 de mayo de 2023 Resultado del informe: Confirmación > Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35319",
+  "preserve_original": true,
+  "id": "e18bdfc21d909eb92e845b64",
+  "text_state": "unverified_snapshot",
+  "checksum": "96d085fb1cd5650163b730b74b04c6767c550c1bcfee073a289d667ab4c1906c",
+  "bytes": 2819377,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

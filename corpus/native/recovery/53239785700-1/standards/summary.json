@@ -1,0 +1,17 @@
+[
+  {
+    "source": "platiica",
+    "catalogue_urls": 3959,
+    "previously_extracted": 1585,
+    "queued": 2374,
+    "attempted": 228,
+    "statuses": {
+      "extracted": 145,
+      "failed": 6,
+      "partial": 77
+    },
+    "pending": 2229,
+    "errors": [],
+    "coverage": "unverified"
+  }
+]

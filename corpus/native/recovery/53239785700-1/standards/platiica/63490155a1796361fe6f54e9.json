@@ -1,0 +1,30 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-007-SEMARNAT-1997_2017_ultima_revision.pdf",
+  "title": "NOM-007-SEMARNAT-1997 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35285",
+  "preserve_original": true,
+  "id": "63490155a1796361fe6f54e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "4cc7eb96fcdf90b7dd7d3d536468527eb0c5b7f5cd5cae0a258600b0f1379494",
+  "bytes": 1695379,
+  "downloaded": true,
+  "pages": 36,
+  "empty_pages": 36,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

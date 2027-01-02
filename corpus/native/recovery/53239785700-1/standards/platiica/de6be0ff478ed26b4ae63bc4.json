@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-001-SAG-PESC-2013_2024_ultima_revision.pdf?_t=1752772502",
+  "title": "NOM-001-SAG-PESC-2013 — Fecha de última revisión sistemática: 27 de marzo de de 2024 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/246196",
+  "preserve_original": true,
+  "id": "de6be0ff478ed26b4ae63bc4",
+  "text_state": "unverified_snapshot",
+  "checksum": "a9223e7f5ec00339c20ae896ee8e41d8b61a7c6ad6686343dfd99120cf800a66",
+  "bytes": 1962840,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

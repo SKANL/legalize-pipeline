@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-017-ENER-SCFI-2012_DGN_2023_ultima_revision.pdf?_t=1699497255 ",
+  "title": "NOM-017-ENER-SCFI-2012 — Fecha de última revisión sistemática: 17 de mayo de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/244092",
+  "preserve_original": true,
+  "id": "05a60f9c3d6a92aa7c3bd66a",
+  "text_state": "unverified_snapshot",
+  "checksum": "53f10d312e3262ccfc3e8cc6e5861b54a02a0f77a9e9c640f1d27284e848d25a",
+  "bytes": 1145400,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
