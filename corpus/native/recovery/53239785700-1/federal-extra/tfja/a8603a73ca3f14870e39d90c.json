@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2023/02/Rev_TFJA_Feb_2023.pdf",
+  "title": "Febrero de 2023 No. 14",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "a8603a73ca3f14870e39d90c",
+  "text_state": "unverified_snapshot",
+  "checksum": "9acadd21ea9f1fe1b8eefbb5ca01d54a9328b2239d1c545e349a03a388a99942",
+  "bytes": 2401347,
+  "downloaded": true,
+  "pages": 438,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

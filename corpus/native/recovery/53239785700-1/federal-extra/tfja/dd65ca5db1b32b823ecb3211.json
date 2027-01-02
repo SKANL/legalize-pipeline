@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/07/Rev_TFJA_Jul_2024.pdf",
+  "title": "Julio de 2024 No. 31",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "dd65ca5db1b32b823ecb3211",
+  "text_state": "unverified_snapshot",
+  "checksum": "dce7b37b8e479f7af274d3cbed05300ced5864663d6a36826eacb77950855c34",
+  "bytes": 1351654,
+  "downloaded": true,
+  "pages": 236,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

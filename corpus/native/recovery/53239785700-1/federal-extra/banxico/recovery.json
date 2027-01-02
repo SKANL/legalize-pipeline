@@ -1,0 +1,18 @@
+{
+  "source": "banxico",
+  "catalogue_urls": 665,
+  "previously_extracted": 657,
+  "queued": 8,
+  "attempted": 8,
+  "statuses": {
+    "partial": 8
+  },
+  "pending": 8,
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "Channel page budget reached; catalogue is not exhaustive"
+    }
+  ],
+  "coverage": "unverified"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "tfja",
+  "catalogue_urls": 58,
+  "previously_extracted": 11,
+  "queued": 47,
+  "attempted": 47,
+  "statuses": {
+    "partial": 47
+  },
+  "pending": 47,
+  "errors": [],
+  "coverage": "unverified"
+}

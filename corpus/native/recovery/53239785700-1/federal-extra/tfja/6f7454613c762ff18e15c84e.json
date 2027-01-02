@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/01/Rev_TFJA_Ene_2024.pdf",
+  "title": "Enero de 2024 No. 25",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "6f7454613c762ff18e15c84e",
+  "text_state": "unverified_snapshot",
+  "checksum": "2347a0ca2ae1970d77fb3921ec75a72bf6c66fd1e0f68e402ce1b7efbb5f5a44",
+  "bytes": 2903388,
+  "downloaded": true,
+  "pages": 613,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

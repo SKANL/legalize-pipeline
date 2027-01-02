@@ -1,0 +1,25 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-5-2011/{EE4FE38F-0C83-F832-26C9-B2A5A3AC9C38}.pdf",
+  "title": "Oficio 305.156/2017",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-5-2011/formadores-mercado-disposicio.html",
+  "preserve_original": true,
+  "id": "a87edea120a73e7f04586e23",
+  "text_state": "unverified_snapshot",
+  "checksum": "09d603328babde145c75a363af5522bf9b95157c0a59ea6e1e6c016eee86cdc7",
+  "bytes": 4351065,
+  "downloaded": true,
+  "pages": 31,
+  "empty_pages": 31,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/08/Rev_TFJA_Ago_2022.pdf",
+  "title": "Agosto de 2022 No. 8",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "291cb4f7d28462e4bf5d337f",
+  "text_state": "unverified_snapshot",
+  "checksum": "1ed24e5e8da35926f27fc176de05d5098234d2df95bfbf456b85943e9cc6a6cd",
+  "bytes": 2762176,
+  "downloaded": true,
+  "pages": 290,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

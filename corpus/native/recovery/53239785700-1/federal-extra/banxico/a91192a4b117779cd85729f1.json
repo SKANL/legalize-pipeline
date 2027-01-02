@@ -1,0 +1,19 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-2031-97/{F016B4D7-A457-4189-9587-6BCC18EA77A2}.pdf",
+  "title": "Circular 42/2008",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-2031-97/aladi-disposiciones-banco-mex.html",
+  "preserve_original": true,
+  "id": "a91192a4b117779cd85729f1",
+  "text_state": "unverified_snapshot",
+  "checksum": "606ba3d31525550f4116e91b46e3e42ebac0789d8ad2bb065330f9acafa9e58c",
+  "bytes": 493222,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    7
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

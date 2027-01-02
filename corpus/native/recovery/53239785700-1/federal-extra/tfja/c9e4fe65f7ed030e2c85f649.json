@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/01/Rev_TFJA_Ene_2025.pdf",
+  "title": "Enero de 2025 No. 37",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "c9e4fe65f7ed030e2c85f649",
+  "text_state": "unverified_snapshot",
+  "checksum": "5961e23b5c226c4eb0f33a7222f882c0720c21ec3c457c7200cc5f642181fe99",
+  "bytes": 2089649,
+  "downloaded": true,
+  "pages": 406,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

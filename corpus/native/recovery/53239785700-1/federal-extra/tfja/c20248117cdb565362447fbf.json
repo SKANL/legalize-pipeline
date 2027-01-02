@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/11/Rev_TFJA_Nov_2025.pdf",
+  "title": "Noviembre de 2025 No. 46",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "c20248117cdb565362447fbf",
+  "text_state": "unverified_snapshot",
+  "checksum": "3e0b5cef6e8da9d7706cf219ee506b4a8d5c6cbf855642203c03a9cc3d763991",
+  "bytes": 1722390,
+  "downloaded": true,
+  "pages": 239,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2012/{BB1D52FA-99B1-E6A9-5769-F12BC5C8401E}.pdf",
+  "title": "Modificaciones a la Circular 3/2012",
+  "kind": "pdf",
+  "catalogue_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2012/operaciones-instituciones-cre.html",
+  "preserve_original": true,
+  "id": "dc4157e619f210f5240f00ad",
+  "text_state": "unverified_snapshot",
+  "checksum": "71c75d6f9db092122be7c8017fc2120589d3b38da20f83ec09ab599fd3330d81",
+  "bytes": 13125803,
+  "downloaded": true,
+  "pages": 744,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    620
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

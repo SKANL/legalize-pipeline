@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/07/Rev_TFJA_Jul_2022.pdf",
+  "title": "Julio de 2022 No. 7",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "79110dcb6f67a0725181e1ba",
+  "text_state": "unverified_snapshot",
+  "checksum": "9878000367ce121828521e3e143aee7043a161651c5d6d96f13c6ad4dfa885e8",
+  "bytes": 2744232,
+  "downloaded": true,
+  "pages": 391,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

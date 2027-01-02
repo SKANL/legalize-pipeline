@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2022/01/Rev_TFJA_Ene_2022.pdf",
+  "title": "Enero de 2022 No. 1",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "7da6ac053b4e046e3963b0cd",
+  "text_state": "unverified_snapshot",
+  "checksum": "b18af5d00204836b99a4b20c1e9fb64310eaffabbcee51ca25be2f4d3276ac8f",
+  "bytes": 2896785,
+  "downloaded": true,
+  "pages": 439,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

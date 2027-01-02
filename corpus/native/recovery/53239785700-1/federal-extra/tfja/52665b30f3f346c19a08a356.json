@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/09/Rev_TFJA_Sep_2025.pdf",
+  "title": "Septiembre de 2025 No. 44",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "52665b30f3f346c19a08a356",
+  "text_state": "unverified_snapshot",
+  "checksum": "9fb8f55d2be77ca4b3efd92cd166902ee51bd274c08720b7d0af62abc60113c7",
+  "bytes": 3341100,
+  "downloaded": true,
+  "pages": 289,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

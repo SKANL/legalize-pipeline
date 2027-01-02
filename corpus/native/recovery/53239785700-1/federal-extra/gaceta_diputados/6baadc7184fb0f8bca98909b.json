@@ -1,0 +1,24 @@
+{
+  "url": "https://gaceta.diputados.gob.mx/PDF/66/2024/sep/20240906-B.pdf",
+  "title": "Anexo B",
+  "kind": "pdf",
+  "catalogue_url": "https://gaceta.diputados.gob.mx/Gaceta/66/2024/sep/DoctosConstLXVI.html",
+  "preserve_original": true,
+  "id": "6baadc7184fb0f8bca98909b",
+  "text_state": "unverified_snapshot",
+  "checksum": "7deae3600daecc96dc806c61263c6b576af3cdd1e787c59a1b489d285fba27a3",
+  "bytes": 2638831,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 30,
+  "ocr_unreadable_pages": [
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

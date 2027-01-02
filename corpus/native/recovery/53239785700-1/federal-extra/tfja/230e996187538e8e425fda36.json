@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/03/Rev_TFJA_Mar_2025.pdf",
+  "title": "Marzo de 2025 No. 39",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "230e996187538e8e425fda36",
+  "text_state": "unverified_snapshot",
+  "checksum": "bb9ca433b96d15aaf1d2103833050fc13ff3d80635b8d27b67ee1a43cc690da9",
+  "bytes": 2916675,
+  "downloaded": true,
+  "pages": 266,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

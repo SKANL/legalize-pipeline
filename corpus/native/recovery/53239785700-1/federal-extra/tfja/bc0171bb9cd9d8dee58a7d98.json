@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2025/02/Rev_TFJA_Feb_2025.pdf",
+  "title": "Febrero de 2025 No. 38",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "bc0171bb9cd9d8dee58a7d98",
+  "text_state": "unverified_snapshot",
+  "checksum": "f1a2878d2ba3fee657564d1c7b86b17142fae3108bfce896d6ab7035f264fd0e",
+  "bytes": 2730345,
+  "downloaded": true,
+  "pages": 223,
+  "empty_pages": 3,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

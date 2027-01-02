@@ -1,0 +1,20 @@
+{
+  "url": "https://storage.googleapis.com/cesmdfa-staging-media/2024/12/Rev_TFJA_Dic_2024.pdf",
+  "title": "Diciembre de 2024 No. 36",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "369b02af128afd09e22734f2",
+  "text_state": "unverified_snapshot",
+  "checksum": "1c0c0ca3be17b2a1bc7527c4b88fdf8eecf4c5bf71da903107d002b312676297",
+  "bytes": 2084232,
+  "downloaded": true,
+  "pages": 439,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    4,
+    6
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
