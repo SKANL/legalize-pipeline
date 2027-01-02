@@ -1,0 +1,16 @@
+{
+  "source": "tfja",
+  "discovered": 58,
+  "attempted": 58,
+  "downloaded": 58,
+  "extracted": 58,
+  "statuses": {
+    "extracted": 58
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

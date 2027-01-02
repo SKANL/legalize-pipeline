@@ -1,0 +1,17 @@
+{
+  "source": "sat",
+  "discovered": 493,
+  "attempted": 493,
+  "downloaded": 492,
+  "extracted": 492,
+  "statuses": {
+    "extracted": 492,
+    "failed": 1
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

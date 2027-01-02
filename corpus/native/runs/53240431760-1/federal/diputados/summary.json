@@ -1,0 +1,16 @@
+{
+  "source": "diputados",
+  "discovered": 321,
+  "attempted": 321,
+  "downloaded": 321,
+  "extracted": 321,
+  "statuses": {
+    "extracted": 321
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

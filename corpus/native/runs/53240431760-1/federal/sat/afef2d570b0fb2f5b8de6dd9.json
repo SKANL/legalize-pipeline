@@ -1,0 +1,9 @@
+{
+  "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/compiladas/Compilado2daRMRGCEpara2026.pdf",
+  "title": "Compilado 2daRMRGCE para 2026",
+  "kind": "pdf",
+  "id": "afef2d570b0fb2f5b8de6dd9",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPConnectionPool(host='10.85.0.9', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='10.85.0.9', port=80) at 0x7f0d9f42d250>, 'Connection to 10.85.0.9 timed out. (connect timeout=12)'))"
+}

@@ -1,0 +1,16 @@
+{
+  "source": "sjf_gaceta",
+  "discovered": 16,
+  "attempted": 16,
+  "downloaded": 16,
+  "extracted": 16,
+  "statuses": {
+    "extracted": 16
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

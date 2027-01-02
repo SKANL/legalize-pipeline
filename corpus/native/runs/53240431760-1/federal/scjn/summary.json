@@ -1,0 +1,68 @@
+{
+  "source": "scjn",
+  "discovered": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "errors": [
+    {
+      "scope": "count",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+    },
+    {
+      "scope": "ids",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+    },
+    {
+      "scope": "count",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+    },
+    {
+      "scope": "ids",
+      "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+    }
+  ],
+  "coverage": "unverified",
+  "collections": [
+    {
+      "collection": "tesis",
+      "reported_total": null,
+      "discovered": 0,
+      "extracted": 0,
+      "errors": [
+        {
+          "scope": "count",
+          "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/count"
+        },
+        {
+          "scope": "ids",
+          "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/tesis/ids?page=1"
+        }
+      ]
+    },
+    {
+      "collection": "engroses",
+      "reported_total": null,
+      "discovered": 0,
+      "extracted": 0,
+      "errors": [
+        {
+          "scope": "count",
+          "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/count"
+        },
+        {
+          "scope": "ids",
+          "error": "403 Client Error: Forbidden for url: https://bicentenario.scjn.gob.mx/repositorio-scjn/api/v1/engroses/ids?page=1"
+        }
+      ]
+    }
+  ],
+  "alternatives": {
+    "channel": "official_alternative",
+    "discovered": 0,
+    "attempted": 0,
+    "extracted": 0,
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+}

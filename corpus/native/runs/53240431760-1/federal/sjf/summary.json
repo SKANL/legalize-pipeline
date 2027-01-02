@@ -1,0 +1,28 @@
+{
+  "source": "sjf",
+  "discovered": 0,
+  "attempted": 0,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {},
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "Access challenge returned instead of source content"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0,
+  "alternatives": {
+    "channel": "official_alternative",
+    "discovered": 16,
+    "attempted": 16,
+    "extracted": 16,
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+}
