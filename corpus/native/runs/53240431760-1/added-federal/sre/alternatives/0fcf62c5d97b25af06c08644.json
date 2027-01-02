@@ -1,0 +1,21 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC2.pdf",
+  "title": "Convenio Modificatorio del Acuerdo de Cooperaci�n en Materia de Asistencia Jur�dica entre el Gobierno de los Estados Unidos Mexicanos y el Gobierno de la Rep�blica de Colombia, suscrito en la Ciudad de M�xico el 7 de diciembre de 1998",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "0fcf62c5d97b25af06c08644",
+  "text_state": "unverified_snapshot",
+  "checksum": "29c7a3eeeb5e6270fd99270e45e3492151b327d471fa18cb948e516b4dcf8503",
+  "bytes": 406188,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 7,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://dof.gob.mx/2026/TSA/16Modifica12-25Comp.Ord.-TransitoriaTSA-4-08-2026.pdf",
+  "title": "Acuerdo general del Tribunal Superior Agrario",
+  "kind": "pdf",
+  "channel": "official_alternative",
+  "primary_source": "agrarios",
+  "alternative_channel": "dof",
+  "unit": "published general agreement, not a judicial bulletin",
+  "id": "181aa4d26cd5e2fabf9d634a",
+  "text_state": "unverified_snapshot",
+  "checksum": "59fd7013a017b1bb75964464a1ef8cbdf50867c82ab9e232060927f22ace14be",
+  "bytes": 1152317,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

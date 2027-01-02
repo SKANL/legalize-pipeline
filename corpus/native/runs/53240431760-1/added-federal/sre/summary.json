@@ -1,0 +1,34 @@
+{
+  "source": "sre",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {
+    "failed": 1
+  },
+  "errors": [
+    {
+      "scope": "https://cja.sre.gob.mx/tratadosmexico/buscador",
+      "error": "Access challenge returned instead of source content"
+    },
+    {
+      "scope": "https://cja.sre.gob.mx/tratadosmexico/index.php",
+      "error": "Access challenge returned instead of source content"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0,
+  "alternatives": {
+    "channel": "official_alternative",
+    "discovered": 17,
+    "attempted": 17,
+    "extracted": 17,
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+}

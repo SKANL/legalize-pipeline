@@ -1,0 +1,30 @@
+{
+  "source": "agrarios",
+  "discovered": 1,
+  "attempted": 1,
+  "downloaded": 0,
+  "extracted": 0,
+  "statuses": {
+    "failed": 1
+  },
+  "errors": [
+    {
+      "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+      "error": "HTTPSConnectionPool(host='www.tribunalesagrarios.gob.mx', port=443): Max retries exceeded with url: /ta/?page_id=1027 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    }
+  ],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0,
+  "alternatives": {
+    "channel": "official_alternative",
+    "discovered": 1,
+    "attempted": 1,
+    "extracted": 1,
+    "pending": 0,
+    "errors": [],
+    "coverage": "unverified"
+  }
+}

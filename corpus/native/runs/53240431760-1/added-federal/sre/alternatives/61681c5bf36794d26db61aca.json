@@ -1,0 +1,26 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC14.pdf",
+  "title": "Convenio entre los Estados Unidos Mexicanos y la Rep�blica de Colombia para Evitar la Doble Imposici�n y para Prevenir la Evasi�n Fiscal en relaci�n con los Impuestos sobre la Renta y sobre el Patrimonio.",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "61681c5bf36794d26db61aca",
+  "text_state": "unverified_snapshot",
+  "checksum": "6cbfdcda35283e0a004e54c579cf9ffcb9f8ff8e7ad9611e59cabe1f37fb27df",
+  "bytes": 2018581,
+  "downloaded": true,
+  "pages": 29,
+  "empty_pages": 29,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

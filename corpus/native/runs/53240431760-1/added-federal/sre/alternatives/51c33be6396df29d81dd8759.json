@@ -1,0 +1,21 @@
+{
+  "url": "https://ordenjuridico.gob.mx/TratInt/TratadosC/TIC3.pdf",
+  "title": "Tratado de Extradici�n entre los Estados Unidos Mexicanos y la Rep�blica de Colombia",
+  "kind": "pdf",
+  "catalogue_url": "https://ordenjuridico.gob.mx/tratadosinter.php",
+  "channel": "official_alternative",
+  "primary_source": "sre",
+  "alternative_channel": "ojn",
+  "unit": "published treaty instrument",
+  "id": "51c33be6396df29d81dd8759",
+  "text_state": "unverified_snapshot",
+  "checksum": "6d3d41badfd518f2d2ab1c2dee259d518a3ba03735c0bd882c994d9c4932b371",
+  "bytes": 686275,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
