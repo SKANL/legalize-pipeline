@@ -25,7 +25,8 @@
       {
         "file": "af05e3c06ae1f22503fe9834.pdf",
         "bytes": 3910886,
-        "sha256": "3bca7083ecd462adf100b12193f015a188bcf1d0e221f3156d24bfe19cd2a92c"
+        "sha256": "3bca7083ecd462adf100b12193f015a188bcf1d0e221f3156d24bfe19cd2a92c",
+        "stored_parts": "originals/yuc_iepac/af05e3c06ae1f22503fe9834.pdf.parts/manifest.json"
       }
     ]
   },
@@ -55,7 +56,8 @@
       {
         "file": "50aa719a537891c62f07a714.pdf",
         "bytes": 16660579,
-        "sha256": "44b26accc9f66e65a79c14cc6a1c8ccc5778ded6f1abe4a8f0ff95ab91794b43"
+        "sha256": "44b26accc9f66e65a79c14cc6a1c8ccc5778ded6f1abe4a8f0ff95ab91794b43",
+        "stored_parts": "originals/platiica/50aa719a537891c62f07a714.pdf.parts/manifest.json"
       }
     ]
   }
