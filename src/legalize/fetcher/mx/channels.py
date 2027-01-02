@@ -11,6 +11,7 @@ from urllib.parse import urldefrag, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 from lxml import html
+from requests import HTTPError
 
 from legalize.fetcher.mx import browser, expanded, formats, snapshots
 
@@ -175,9 +176,15 @@ def discover(source, emit, max_pages=12, profile=None):
                 for sitemap in policy.site_maps() or []:
                     if safe_url(sitemap, roots):
                         queues.append((sitemap, "sitemap"))
+            except HTTPError as exc:
+                if exc.response is not None and exc.response.status_code in (404, 410):
+                    # An absent robots.txt is distinct from a denial or service failure.
+                    policy.parse(["User-agent: *", "Disallow:"])
+                else:
+                    emit(robots, exc)
+                    policy = None
             except Exception as exc:
                 emit(robots, exc)
-                # Do not infer permission if robots is blocked; native connectors are separate.
                 policy = None
             policies[origin.netloc] = policy
         queues.append((seed, "crawl"))

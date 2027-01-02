@@ -117,6 +117,7 @@ def run(
     browser=False,
     extra_channels=False,
     profiles=None,
+    quality_pages=0,
 ):
     catalogues, complete, failures = pending_rows(root, sources)
     deadline = time.monotonic() + budget if budget else float("inf")
@@ -222,6 +223,30 @@ def run(
                 if status == "extracted" and result.get("page_coverage") == "partial":
                     status = "partial"
                 counts[status] += 1
+                if (
+                    quality_pages
+                    and result.get("id")
+                    and (target / (result["id"] + ".pdf")).exists()
+                ):
+                    from legalize.fetcher.mx.quality import pdf_tables
+
+                    try:
+                        pdf = (target / (result["id"] + ".pdf")).read_bytes()
+                        tables, truncated = pdf_tables(pdf, quality_pages)
+                        if tables:
+                            (target / (result["id"] + ".tables.md")).write_text(tables)
+                        snapshots.write_json(
+                            target / (result["id"] + ".quality.json"),
+                            {
+                                "table_page_budget_reached": truncated,
+                                "table_text": bool(tables),
+                                "validated": False,
+                            },
+                        )
+                    except Exception as exc:
+                        errors.append(
+                            {"scope": url, "error": "Supplemental table extraction: " + str(exc)}
+                        )
             except Exception as exc:
                 errors.append({"scope": url, "error": str(exc)})
                 counts["failed"] += 1
@@ -244,6 +269,7 @@ def main():
     p.add_argument("--browser", action="store_true")
     p.add_argument("--extra-channels", action="store_true")
     p.add_argument("--channel-profile", type=Path)
+    p.add_argument("--quality-pages", type=int, default=0)
     a = p.parse_args()
     print(
         json.dumps(
@@ -258,6 +284,7 @@ def main():
                 a.browser,
                 a.extra_channels,
                 json.loads(a.channel_profile.read_text()) if a.channel_profile else None,
+                a.quality_pages,
             ),
             ensure_ascii=False,
         )
