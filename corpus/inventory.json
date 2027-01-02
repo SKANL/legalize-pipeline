@@ -303,14 +303,14 @@
     },
     {
       "source": "agrarios",
-      "recorded_urls": 1,
+      "recorded_urls": 377,
       "downloaded": 0,
       "extracted": 0,
       "historical_archive_extracted": 0,
       "alternative_extracted": 1,
       "alternative_recorded_urls": 1,
-      "catalogue_urls": 1,
-      "catalogue_not_extracted": 1,
+      "catalogue_urls": 377,
+      "catalogue_not_extracted": 377,
       "coverage": "unverified"
     },
     {
