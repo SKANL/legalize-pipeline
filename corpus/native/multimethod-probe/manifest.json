@@ -1,0 +1,62 @@
+[
+  {
+    "file": "mx-multi-live-yuc_diario.zip",
+    "bytes": 849385,
+    "source": "yuc_diario",
+    "text_snapshots": 2,
+    "sha256": "98282509d7c42f9cd97d6e7bcfdfaf24f1bd94a5134618d7b30890e8ef16a00d",
+    "excluded_large_originals": []
+  },
+  {
+    "file": "mx-multi-live-dof.zip",
+    "bytes": 675848,
+    "source": "dof",
+    "text_snapshots": 19,
+    "sha256": "75f50ec8506d14f5a9aea7575820f3d07454a508efe47cb5cc6effe4d3bd9ce2",
+    "excluded_large_originals": []
+  },
+  {
+    "file": "mx-channels-live-yuc_iepac.zip",
+    "bytes": 2687512,
+    "source": "yuc_iepac",
+    "text_snapshots": 1,
+    "sha256": "80e1215a223b737f231756944c00fdcd8356779bc13e86c9334674265178c2a1",
+    "excluded_large_originals": [
+      {
+        "file": "af05e3c06ae1f22503fe9834.pdf",
+        "bytes": 3910886,
+        "sha256": "3bca7083ecd462adf100b12193f015a188bcf1d0e221f3156d24bfe19cd2a92c"
+      }
+    ]
+  },
+  {
+    "file": "mx-channels-live-yuc_aafy.zip",
+    "bytes": 526,
+    "source": "yuc_aafy",
+    "text_snapshots": 0,
+    "sha256": "75a3b9404f46a8d21362edde4bcfcc935776b508539fde69ee515565658ac8ad",
+    "excluded_large_originals": []
+  },
+  {
+    "file": "mx-channels-live-platiica.zip",
+    "bytes": 703056,
+    "source": "platiica",
+    "text_snapshots": 1,
+    "sha256": "f0c87609ec61aa2bca91ca0238fb64fc46072987ee2b32fac76d7fb74bf583ea",
+    "excluded_large_originals": []
+  },
+  {
+    "file": "mx-channels-retry-platiica.zip",
+    "bytes": 576776,
+    "source": "platiica",
+    "text_snapshots": 2,
+    "sha256": "8dd53361df3021a1eb98cf29fc188339ff008816dc99ff566a3e5eedb3648e3f",
+    "excluded_large_originals": [
+      {
+        "file": "50aa719a537891c62f07a714.pdf",
+        "bytes": 16660579,
+        "sha256": "44b26accc9f66e65a79c14cc6a1c8ccc5778ded6f1abe4a8f0ff95ab91794b43"
+      }
+    ]
+  }
+]
