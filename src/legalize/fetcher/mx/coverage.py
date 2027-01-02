@@ -20,6 +20,26 @@ def original_evidence(root):
     partial = defaultdict(set)
     checksums = defaultdict(set)
 
+    verified_parts = set()
+    for manifest_path in root.rglob("*.parts/manifest.json"):
+        try:
+            meta = json.loads(manifest_path.read_text())
+            combined = hashlib.sha256()
+            total = 0
+            for part in meta["parts"]:
+                component = manifest_path.parent / part["name"]
+                if component.parent != manifest_path.parent:
+                    raise ValueError("Unsafe part path")
+                data = component.read_bytes()
+                if len(data) != part["bytes"] or hashlib.sha256(data).hexdigest() != part["sha256"]:
+                    raise ValueError("Part checksum mismatch")
+                combined.update(data)
+                total += len(data)
+            if total == meta["bytes"] and combined.hexdigest() == meta["sha256"]:
+                verified_parts.add(meta["sha256"])
+        except (OSError, ValueError, KeyError):
+            continue
+
     def register(path, meta, get_raw):
         source = source_for(path)
         url = meta.get("url")
@@ -32,6 +52,8 @@ def original_evidence(root):
         ):
             return
         checksums[source, url].add(expected)
+        if expected in verified_parts:
+            originals[source].add(url)
         if meta.get("page_coverage") == "partial":
             partial[source].add(url)
         for suffix in (
