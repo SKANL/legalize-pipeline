@@ -1,0 +1,17 @@
+{
+  "source": "ojn_federal",
+  "discovered": 437,
+  "attempted": 437,
+  "downloaded": 436,
+  "extracted": 436,
+  "statuses": {
+    "extracted": 436,
+    "failed": 1
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

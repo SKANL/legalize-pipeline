@@ -1,0 +1,15 @@
+{
+  "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/pdf/wo3.pdf",
+  "title": "Ley Aduanera",
+  "kind": "pdf",
+  "catalogue_url": "https://www.ordenjuridico.gob.mx/leyes.php",
+  "source_path": ".././Documentos/Federal/wo3.doc",
+  "id": "37522fbbe30a53214713e084",
+  "text_state": "unverified_snapshot",
+  "checksum": "32ef22f7d38b9917a2659a736bbda94543da3db8929ec1d5b4cb9454feb0e5d8",
+  "bytes": 1484943,
+  "downloaded": true,
+  "pages": 205,
+  "empty_pages": 0,
+  "status": "extracted"
+}
