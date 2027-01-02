@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley para Regular las Agrupaciones Financieras.pdf",
+  "title": "Ley para Regular las Agrupaciones Financieras Ley 10/01/2014 Grupos Financieros Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "53320a21b47dab98b8981c7b",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20para%20Regular%20las%20Agrupaciones%20Financieras.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

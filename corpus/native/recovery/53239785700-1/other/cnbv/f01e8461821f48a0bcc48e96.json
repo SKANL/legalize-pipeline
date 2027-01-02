@@ -1,0 +1,11 @@
+{
+  "url": "https://www.cnbv.gob.mx/Normatividad/Ley del Mercado de Valores.pdf",
+  "title": "Ley del Mercado de Valores Ley 30/12/2005 Sector Bancario Sector Bursátil Casas de Bolsa Emisoras Otros Intermediarios Otros Participantes Descargar",
+  "kind": "pdf",
+  "catalogue_url": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+  "preserve_original": true,
+  "id": "f01e8461821f48a0bcc48e96",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /Normatividad/Ley%20del%20Mercado%20de%20Valores.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

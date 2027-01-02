@@ -1,0 +1,26 @@
+{
+  "source": "prodecon",
+  "catalogue_urls": 2,
+  "previously_extracted": 1,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "failed": 1
+  },
+  "pending": 1,
+  "errors": [
+    {
+      "scope": "https://www.prodecon.gob.mx/robots.txt",
+      "error": "403 Client Error: Forbidden for url: https://www.prodecon.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://www.prodecon.gob.mx/buscadorcriterios/informacion-comite",
+      "error": "Public page unavailable: 403"
+    }
+  ],
+  "coverage": "unverified"
+}

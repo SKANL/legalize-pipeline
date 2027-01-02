@@ -1,0 +1,22 @@
+{
+  "source": "agrarios",
+  "catalogue_urls": 377,
+  "previously_extracted": 0,
+  "queued": 377,
+  "attempted": 377,
+  "statuses": {
+    "failed": 377
+  },
+  "pending": 377,
+  "errors": [
+    {
+      "scope": "https://www.tribunalesagrarios.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='www.tribunalesagrarios.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    },
+    {
+      "scope": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

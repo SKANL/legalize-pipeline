@@ -1,0 +1,11 @@
+{
+  "url": "https://www.tribunalesagrarios.gob.mx/ta/docs/pub/bol/230.pdf",
+  "title": "230",
+  "kind": "pdf",
+  "catalogue_url": "https://www.tribunalesagrarios.gob.mx/ta/?page_id=1027",
+  "preserve_original": true,
+  "id": "20a5bb6f32a08bb61df8d3e5",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "HTTPSConnectionPool(host='www.tribunalesagrarios.gob.mx', port=443): Max retries exceeded with url: /ta/docs/pub/bol/230.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+}

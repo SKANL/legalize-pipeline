@@ -1,0 +1,30 @@
+{
+  "source": "cnbv",
+  "catalogue_urls": 12,
+  "previously_extracted": 0,
+  "queued": 12,
+  "attempted": 12,
+  "statuses": {
+    "failed": 12
+  },
+  "pending": 12,
+  "errors": [
+    {
+      "scope": "https://www.cnbv.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='www.cnbv.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    },
+    {
+      "scope": "https://cnbv.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='cnbv.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    },
+    {
+      "scope": "https://www.cnbv.gob.mx/Paginas/Normatividad.aspx?op=2",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://cnbv.gob.mx/Paginas/NORMATIVIDAD.aspx",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

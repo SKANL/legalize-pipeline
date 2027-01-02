@@ -1,0 +1,32 @@
+{
+  "source": "senado",
+  "catalogue_urls": 1,
+  "previously_extracted": 1,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://www.senado.gob.mx/robots.txt",
+      "error": "403 Client Error: Forbidden for url: https://www.senado.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://transparenciaparlamentaria.senado.gob.mx/robots.txt",
+      "error": "404 Client Error: Not Found for url: https://transparenciaparlamentaria.senado.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://transparenciaparlamentaria.senado.gob.mx/transparencia_parlamentaria/?a=data&c=gaceta",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://www.senado.gob.mx/66/gaceta_del_senado",
+      "error": "Public page unavailable: 403"
+    }
+  ],
+  "coverage": "unverified"
+}

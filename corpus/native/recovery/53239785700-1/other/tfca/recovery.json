@@ -1,0 +1,38 @@
+{
+  "source": "tfca",
+  "catalogue_urls": 1,
+  "previously_extracted": 0,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "failed": 1
+  },
+  "pending": 1,
+  "errors": [
+    {
+      "scope": "https://tfca.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='tfca.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'tfca.gob.mx'. (_ssl.c:1011)\")))"
+    },
+    {
+      "scope": "https://www.tfca.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='www.tfca.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tfca.gob.mx'. (_ssl.c:1011)\")))"
+    },
+    {
+      "scope": "https://tfca.gob.mx/",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://www.tfca.gob.mx/",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://tfca.gob.mx/",
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://tfca.gob.mx/\nCall log:\n  - navigating to \"https://tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "scope": "https://www.tfca.gob.mx/",
+      "error": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.tfca.gob.mx/\nCall log:\n  - navigating to \"https://www.tfca.gob.mx/\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
+  "coverage": "unverified"
+}
