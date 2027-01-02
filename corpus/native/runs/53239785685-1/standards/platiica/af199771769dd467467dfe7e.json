@@ -1,0 +1,22 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-014-SSA2-1994_2022_ultima_revision.pdf?_t=1699497199",
+  "title": "NOM-014-SSA2-1994 — Fecha de última revisión sistemática: 29 de junio de 2022 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35571",
+  "unit": "linked standard PDF",
+  "id": "af199771769dd467467dfe7e",
+  "text_state": "unverified_snapshot",
+  "checksum": "6be4d299c3adf9c51dfbc82787deddbd1892cedafc51760127ff433657b13622",
+  "bytes": 516784,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    14
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

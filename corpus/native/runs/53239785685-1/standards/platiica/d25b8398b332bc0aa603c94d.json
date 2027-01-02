@@ -1,0 +1,14 @@
+{
+  "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5808349",
+  "title": "NOM-025-ASEA-2026 — Publicación en el DOF",
+  "kind": "dof",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/250726",
+  "publication_url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
+  "unit": "linked official publication",
+  "id": "d25b8398b332bc0aa603c94d",
+  "text_state": "unverified_snapshot",
+  "checksum": "697af46238850b425a625df878efcb8bc33c6754707356f7064d59fb78fdc089",
+  "bytes": 45,
+  "status": "failed",
+  "error": "'list' object has no attribute 'get'"
+}

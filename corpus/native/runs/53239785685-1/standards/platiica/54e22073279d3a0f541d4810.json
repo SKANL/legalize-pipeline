@@ -1,0 +1,28 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-146-SEMARNAT-2005_2023_ultima_revision_ VOL. 439.pdf",
+  "title": "NOM-146-SEMARNAT-2017 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45754",
+  "unit": "linked standard PDF",
+  "id": "54e22073279d3a0f541d4810",
+  "text_state": "unverified_snapshot",
+  "checksum": "321917e64b4a46b1ac37a3a0215334122393a8b38ea0f7bf9e33004df59520fc",
+  "bytes": 1305818,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 34,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

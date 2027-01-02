@@ -1,0 +1,32 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-151-SCFI-2016_2022_DGN_ultima_revision.pdf?_t=1699497961",
+  "title": "NOM-151-SCFI-2016 — Fecha de última revisión sistemática: 24 de junio de 2022 Resultado del informe: Modificación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45115",
+  "unit": "linked standard PDF",
+  "id": "85df1e40fd2cfda32a139c7b",
+  "text_state": "unverified_snapshot",
+  "checksum": "bd6cb1d5290a89e4774094c65f9d0f69c520c907a02041e29753d6f15bdb7334",
+  "bytes": 1754373,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 38,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

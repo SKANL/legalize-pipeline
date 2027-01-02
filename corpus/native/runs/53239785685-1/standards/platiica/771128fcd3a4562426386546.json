@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-037-SSA2-2012_2017.pdf",
+  "title": "NOM-037-SSA2-2012 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35220",
+  "unit": "linked standard PDF",
+  "id": "771128fcd3a4562426386546",
+  "text_state": "unverified_snapshot",
+  "checksum": "c0f611645498002c9c699555370afaf560a1579a362dc579cd1e6d0fc6eb1f74",
+  "bytes": 53709,
+  "downloaded": true,
+  "pages": 1,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

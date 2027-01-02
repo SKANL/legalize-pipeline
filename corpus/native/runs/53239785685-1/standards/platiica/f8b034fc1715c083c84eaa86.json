@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-015-CONAGUA-2007_2024_ultima_revision.pdf?_t=1762456407",
+  "title": "NOM-015-CONAGUA-2007 — Fecha de última revisión sistemática: 09 de diciembre Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35442",
+  "unit": "linked standard PDF",
+  "id": "f8b034fc1715c083c84eaa86",
+  "text_state": "unverified_snapshot",
+  "checksum": "722f78523f58511e1894fee6280937e09dea9801948107e78774ba928bb34548",
+  "bytes": 1926026,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-009-TUR-2002_2023_ultima_revision.PDF",
+  "title": "NOM-09-TUR-2002 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35680",
+  "unit": "linked standard PDF",
+  "id": "7909266bbdcfb875f5e8252d",
+  "text_state": "unverified_snapshot",
+  "checksum": "f6e8135e04c80bd17735605672fa7071e51fb805453a668128f5ed83ddc89081",
+  "bytes": 1046245,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

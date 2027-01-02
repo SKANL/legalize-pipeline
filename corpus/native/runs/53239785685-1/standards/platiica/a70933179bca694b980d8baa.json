@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-006-SEMAR-2015_2026_ultima revision.pdf",
+  "title": "NOM-006-SEMAR-2015 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/191951",
+  "unit": "linked standard PDF",
+  "id": "a70933179bca694b980d8baa",
+  "text_state": "unverified_snapshot",
+  "checksum": "3ba25e81dfa173ef280af8cbaf2f98bbc08aff92dee0216573c54f3f611c30f6",
+  "bytes": 1454702,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 22,
+  "ocr_unreadable_pages": [
+    12,
+    22
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

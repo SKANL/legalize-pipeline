@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM_220_SCFI_2017_ultima_revision.pdf?_t=1699497040",
+  "title": "NOM-220-SCFI-2017 — Fecha de última revisión sistemática: 17 de octubre 2023 Resultado del informe: Modificación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47535",
+  "unit": "linked standard PDF",
+  "id": "885f19b7ffffe97ab63a10f1",
+  "text_state": "unverified_snapshot",
+  "checksum": "ac2e22f72278b9a0679eefefd2f34a3f58b3a8bc4add993b6940f1c32a432a11",
+  "bytes": 2601593,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

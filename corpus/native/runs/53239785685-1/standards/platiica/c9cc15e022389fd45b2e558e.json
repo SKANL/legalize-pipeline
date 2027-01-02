@@ -1,0 +1,30 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-171-SEMARNAT-2018_2025_ultima_revisi%C3%B3n.pdf?_t=1750803610 ",
+  "title": "NOM-171-SEMARNAT-2018 — Fecha última revisión sistemática: 6 de enero de 2025Resultado del informe: Confirmación > Descarga el informe de revisión > Enlace al último Informe de revisión Organismos de Evaluación de la Conformidad Verificaciones PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47135",
+  "unit": "linked standard PDF",
+  "id": "c9cc15e022389fd45b2e558e",
+  "text_state": "unverified_snapshot",
+  "checksum": "916afa97327148b9ba4411888454db4f38aa522f3fda2859e35a77b3c7600c22",
+  "bytes": 15148720,
+  "downloaded": true,
+  "pages": 93,
+  "empty_pages": 35,
+  "ocr_unreadable_pages": [
+    10,
+    27,
+    28,
+    29,
+    84,
+    85,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

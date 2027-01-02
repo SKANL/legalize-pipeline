@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-011-SECRE-2000_2022_ultima_revision.PDF",
+  "title": "NOM-011-SECRE-2000 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35276",
+  "unit": "linked standard PDF",
+  "id": "b6ed99542da29b4c15c0e6e9",
+  "text_state": "unverified_snapshot",
+  "checksum": "ba2bcd7eb5d802756db2a4eef25585780898ad5280c8d4e43219cf4e0b053ef9",
+  "bytes": 414264,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 9,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

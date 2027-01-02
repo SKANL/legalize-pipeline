@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-027-ENER-SCFI-2018_2023_ultima_revision.PDF?_t=1699497352",
+  "title": "NOM-027-ENER-SCFI-2018 — Fecha de última revisión sistemática: 11 de octubre de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/244097",
+  "unit": "linked standard PDF",
+  "id": "88a48ff05b54de521a51c370",
+  "text_state": "unverified_snapshot",
+  "checksum": "2cf9d572dc93eccc5912b597e19309a6d01a431b72a55107e65b6d05bd66cd94",
+  "bytes": 874415,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 9,
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

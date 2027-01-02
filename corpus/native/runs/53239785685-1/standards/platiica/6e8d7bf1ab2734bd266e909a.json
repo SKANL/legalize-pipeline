@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-100-STPS-1994_2026_última revisión.pdf",
+  "title": "NOM-100-STPS-1994 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35562",
+  "unit": "linked standard PDF",
+  "id": "6e8d7bf1ab2734bd266e909a",
+  "text_state": "unverified_snapshot",
+  "checksum": "f735f63f0318fbfd54a0b00afaa9a37f24ed66fe93ac9931bd31809d8be6a210",
+  "bytes": 812588,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 18,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

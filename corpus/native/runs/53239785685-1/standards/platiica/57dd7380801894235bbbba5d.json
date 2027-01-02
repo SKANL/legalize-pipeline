@@ -1,0 +1,30 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-031-SSA3-2012_2021.pdf?_t=1772665996",
+  "title": "NOM-031-SSA3-2012 — Fecha de última revisión sistemática: 05 de agosto de 2021 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35215",
+  "unit": "linked standard PDF",
+  "id": "57dd7380801894235bbbba5d",
+  "text_state": "unverified_snapshot",
+  "checksum": "396489033997ba558a735ba64507edeb465610b459b3f260ea1c5c36574424de",
+  "bytes": 1096503,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 32,
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    6,
+    20,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

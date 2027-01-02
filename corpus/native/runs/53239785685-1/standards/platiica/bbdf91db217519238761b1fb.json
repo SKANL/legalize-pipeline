@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-197-SCFI-2017_2023_ultima_revision.PDF?_t=1699498005",
+  "title": "NOM-197-SCFI-2017 — Fecha de última revisión sistemática: 20 de junio de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/47050",
+  "unit": "linked standard PDF",
+  "id": "bbdf91db217519238761b1fb",
+  "text_state": "unverified_snapshot",
+  "checksum": "3e5479e3d4eaa7a6525bb2c667851fd41201b4fca4aad4cbe61a2932ade8129e",
+  "bytes": 2181655,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "ocr_unreadable_pages": [
+    2,
+    8
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

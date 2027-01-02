@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-029-STPS-2011_2026_%C3%BAltima%20revisi%C3%B3n.pdf?_t=1790703079",
+  "title": "NOM-029-STPS-2011 — Fecha de última revisión sistemática: 28 de septiembre del 2026 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35231",
+  "unit": "linked standard PDF",
+  "id": "f78c016ad986f0360a22180f",
+  "text_state": "unverified_snapshot",
+  "checksum": "dffcc811b2abd48f402c91086494a8f43c701934a6de741088cb1cba3a1efb35",
+  "bytes": 6194734,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "ocr_unreadable_pages": [
+    24,
+    26
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

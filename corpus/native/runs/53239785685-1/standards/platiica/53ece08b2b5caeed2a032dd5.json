@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-003-SEDG-2004%20_2025_ultima_revision.pdf?_t=1750719347",
+  "title": "NOM-003-SEDG-2004 — Fecha de última revisión sistemática: 06 de marzo de 2025 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35315",
+  "unit": "linked standard PDF",
+  "id": "53ece08b2b5caeed2a032dd5",
+  "text_state": "unverified_snapshot",
+  "checksum": "7b63df71ae5a0b3f8962e0cf3bf3c8a39bca0a16c92c7b8ab20664ab83490eca",
+  "bytes": 818004,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 8,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
