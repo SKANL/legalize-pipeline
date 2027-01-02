@@ -1,0 +1,13 @@
+{
+  "source": "yuc_diario",
+  "catalogue_urls": 82,
+  "previously_extracted": 45,
+  "queued": 37,
+  "attempted": 37,
+  "statuses": {
+    "extracted": 37
+  },
+  "pending": 0,
+  "errors": [],
+  "coverage": "unverified"
+}

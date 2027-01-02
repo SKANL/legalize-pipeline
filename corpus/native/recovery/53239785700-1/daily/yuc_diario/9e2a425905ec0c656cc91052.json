@@ -1,0 +1,15 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2024/2024-12-20_1.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "9e2a425905ec0c656cc91052",
+  "text_state": "unverified_snapshot",
+  "checksum": "f15ed0d36008f0bc83f7e18b1c39bba295a75b244aeb5dd1b776e2ff23e2d772",
+  "bytes": 728520,
+  "downloaded": true,
+  "pages": 50,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

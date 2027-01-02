@@ -1,0 +1,15 @@
+{
+  "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2024/2024-12-31_4.pdf",
+  "title": "Abrir PDF",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "7688e95b9f660dc61ff12beb",
+  "text_state": "unverified_snapshot",
+  "checksum": "0c60b3a2207c340bde142294299f2b3d35d507e11227cb3bd1ec34cba51f4fb2",
+  "bytes": 25196517,
+  "downloaded": true,
+  "pages": 282,
+  "empty_pages": 0,
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}
