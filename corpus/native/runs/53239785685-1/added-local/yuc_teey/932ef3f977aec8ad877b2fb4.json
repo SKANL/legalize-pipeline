@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0242018-unhb2zqlu9.pdf",
+  "title": "JDC JDC-024-2018 ANTONIO PECH. H. AYUNTAMIENTO DE OXKUTZCAB, YUCATÁN. 13-12-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018",
+  "id": "932ef3f977aec8ad877b2fb4",
+  "text_state": "unverified_snapshot",
+  "checksum": "f60415db3410ece56ae97d6549ce4526ddcc6a769732e4185d7e7189ad91884b",
+  "bytes": 1393163,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

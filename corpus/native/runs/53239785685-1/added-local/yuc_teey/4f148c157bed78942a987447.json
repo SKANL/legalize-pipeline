@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0302018-v66v7qdvhq.pdf",
+  "title": "RIN RIN-030-2018 PARTIDO REVOLUCIONARIO INSTITUCIONAL. CONSEJO MUNICIPAL ELECTORAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, DEL MUNICIPIO DE ABALÁ, YUCATÁN. 26-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=7",
+  "id": "4f148c157bed78942a987447",
+  "text_state": "unverified_snapshot",
+  "checksum": "33161b3f052c00408c27d15f101bc370948af5c391f0ae5efa72d1ab285e7e71",
+  "bytes": 1445184,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 32,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    32
+  ],
+  "status": "extracted"
+}

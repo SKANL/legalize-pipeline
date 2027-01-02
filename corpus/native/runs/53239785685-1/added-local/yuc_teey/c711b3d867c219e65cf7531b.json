@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC082017-rqx3oblx1.pdf",
+  "title": "JDC JDC-08-2017(1) LIGIA LINDA MARTÍN VÁRGUEZ CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 27-10-2017 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2017&results=10&search=&page=2",
+  "id": "c711b3d867c219e65cf7531b",
+  "text_state": "unverified_snapshot",
+  "checksum": "ed2a04d4e332d04ba3f9953cd067cd6d0317e04467e7149f7bb317ea6f0fb166",
+  "bytes": 2591602,
+  "downloaded": true,
+  "pages": 44,
+  "empty_pages": 44,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    44
+  ],
+  "status": "extracted"
+}

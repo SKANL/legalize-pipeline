@@ -1,0 +1,23 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC112014-ygqqmvzvfz.pdf",
+  "title": "JDC JDC-11-2014 RICARDO A. BUENFIL CABREARA CONSEJO GENERAL IEPAC 05-12-2014 ACUERDO&nbsp;097/2014 CON FECHA&nbsp;29/10/2014&nbsp; Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2014",
+  "id": "44591df9cff4369ba5087858",
+  "text_state": "unverified_snapshot",
+  "checksum": "ca32d89f10a4924cb7acbbcce12155011e56265199d37f9cde43aaa17b051273",
+  "bytes": 430078,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "status": "extracted"
+}

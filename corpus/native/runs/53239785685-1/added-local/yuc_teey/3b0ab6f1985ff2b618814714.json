@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0472018-7t7b1sea0b.pdf",
+  "title": "PES PES-047-2018 NINFA ALEJANDRA ANDRADE SOBERANIS, REPRESENTANTE PROPIETARIA DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL. PARTIDO ACCIÓN NACIONAL, PARTIDO MOVIMIENTO CIUDADANO, MAURICIO VILA DOSAL CANDIDATO A GOBERNADOR, FILIBERTO GARCÍA CANDIDATO A DIPUTADO LOCAL POR EL VIII DISTRITO, ARTURO SOSA, CANDIDATO A PRESIDENTE MUNICIPAL DE ABALA, YUCATÁN, TODOS POR EL PARTIDO D 20-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=7",
+  "id": "3b0ab6f1985ff2b618814714",
+  "text_state": "unverified_snapshot",
+  "checksum": "60f581dd82b4a1bad705f2ff87de6c002df8e746033bedee855a0011c2ad6b5f",
+  "bytes": 1017239,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "status": "extracted"
+}

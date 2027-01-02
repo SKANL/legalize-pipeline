@@ -1,0 +1,108 @@
+[
+  {
+    "source": "yuc_tja",
+    "discovered": 8,
+    "attempted": 8,
+    "downloaded": 8,
+    "extracted": 8,
+    "statuses": {
+      "extracted": 8
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_teey",
+    "discovered": 619,
+    "attempted": 619,
+    "downloaded": 619,
+    "extracted": 619,
+    "statuses": {
+      "extracted": 619
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_iepac",
+    "discovered": 29,
+    "attempted": 29,
+    "downloaded": 27,
+    "extracted": 27,
+    "statuses": {
+      "extracted": 27,
+      "failed": 2
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "yuc_aafy",
+    "discovered": 306,
+    "attempted": 306,
+    "downloaded": 306,
+    "extracted": 306,
+    "statuses": {
+      "extracted": 306
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "merida_tcamm",
+    "discovered": 1,
+    "attempted": 1,
+    "downloaded": 1,
+    "extracted": 1,
+    "statuses": {
+      "extracted": 1
+    },
+    "errors": [],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  },
+  {
+    "source": "merida_cabildo",
+    "discovered": 2,
+    "attempted": 2,
+    "downloaded": 2,
+    "extracted": 2,
+    "statuses": {
+      "extracted": 2
+    },
+    "errors": [
+      {
+        "scope": "https://merida.gob.mx/gobierno/cabildo/historial/sesiones-2025.php",
+        "error": "Access challenge returned instead of source content"
+      },
+      {
+        "scope": "https://www.merida.gob.mx/municipio/portal/gobierno/cabildo/historial/sesiones-2025.php",
+        "error": "Access challenge returned instead of source content"
+      }
+    ],
+    "coverage": "unverified",
+    "limit": 0,
+    "catalogue_reused": 0,
+    "interrupted": false,
+    "pending": 0
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0320161opt-ntah8fcmll.pdf",
+  "title": "JDC JDC-03-2016 MANUEL JESÚS MENA CANUL PRESIDENTE MUNICIPAL Y EL H. CABILDO DEL AYUNTAMIENTO DE MAXCANÚ YUCATÁN 16-02-2016 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2016&results=10&search=&page=2",
+  "id": "ff5d6952b4d75e0131089cd9",
+  "text_state": "unverified_snapshot",
+  "checksum": "fe3f718052143b072aaa11d4a42385f57287d76ee226a06159cb2adab12e03e1",
+  "bytes": 895721,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

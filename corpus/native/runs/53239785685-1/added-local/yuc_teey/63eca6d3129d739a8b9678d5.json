@@ -1,0 +1,20 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES012015-v6uzmddk0z.pdf",
+  "title": "PES PES-01-2015 JOSE ANTONIO ARJONA CANUL JORGE VALES TRACONIS Y WARNEL MAY ESCOBAR 14-01-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=10",
+  "id": "63eca6d3129d739a8b9678d5",
+  "text_state": "unverified_snapshot",
+  "checksum": "18ddcdee6371698e96990d5b81ffe2f57c91232bb5c531e3ff997ea66107b323",
+  "bytes": 701546,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 22,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    2,
+    8,
+    16
+  ],
+  "status": "extracted"
+}

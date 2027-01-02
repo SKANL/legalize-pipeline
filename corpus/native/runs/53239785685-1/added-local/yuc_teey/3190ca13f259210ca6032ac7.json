@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN02820181-7fuexq0o.pdf",
+  "title": "RIN RIN-028-2018(1) PARTIDO REVOLUCIONARIO INSTITUCIONAL CONSEJO MUNICIPAL ELECTORAL DE UCÚ, YUCATÁN 06-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "3190ca13f259210ca6032ac7",
+  "text_state": "unverified_snapshot",
+  "checksum": "988312871035f41cb665dbc9d38063a98693b760bc8b8fadfa255ea587e3d2e7",
+  "bytes": 2013013,
+  "downloaded": true,
+  "pages": 40,
+  "empty_pages": 40,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    40
+  ],
+  "status": "extracted"
+}

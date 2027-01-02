@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RA00720181-7hu4jadk2a.pdf",
+  "title": "RA RA-007-2018(1) C. LUIS JESÚS MANZANERO VILLANUEVA, REPRESENTANTE PROPIETARIO DEL PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA. CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 25-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=2",
+  "id": "f94a6e09d33c9bd8878da0c6",
+  "text_state": "unverified_snapshot",
+  "checksum": "f08c5bc3de6bb21c9cef348d4283766694feebe56c125b2bc95d77a1babdc14a",
+  "bytes": 3907489,
+  "downloaded": true,
+  "pages": 56,
+  "empty_pages": 56,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    31
+  ],
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0492018-wbt7wdn6yh.pdf",
+  "title": "PES PES-049-2018 C. CONRADO SÁNCHEZ BARRAGÁN PROPIETARIO EN SU CARÁCTER DE REPRESENTANTE DEL PARTIDO MOVIMIENTO CIUDADANO ACREDITADO ANTE EL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. REVISTA DEBATE POR YUCATÁN. 04-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=3",
+  "id": "061a5b4836f472781b23f440",
+  "text_state": "unverified_snapshot",
+  "checksum": "fc82023f63116370beb179b1b040c81fdbf8827625c000ce198671f130fdd43f",
+  "bytes": 1411518,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

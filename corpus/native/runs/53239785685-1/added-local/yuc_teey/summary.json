@@ -1,0 +1,16 @@
+{
+  "source": "yuc_teey",
+  "discovered": 619,
+  "attempted": 619,
+  "downloaded": 619,
+  "extracted": 619,
+  "statuses": {
+    "extracted": 619
+  },
+  "errors": [],
+  "coverage": "unverified",
+  "limit": 0,
+  "catalogue_reused": 0,
+  "interrupted": false,
+  "pending": 0
+}

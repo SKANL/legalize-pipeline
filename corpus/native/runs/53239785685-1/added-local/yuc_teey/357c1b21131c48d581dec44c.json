@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0292019-17i1log9dg.pdf",
+  "title": "JDC JDC-029-2019 C. GABRIELA PÉREZ RODRÍGUEZ PRESIDENTE MUNICIPAL DEL H. AYUNTAMIENTO DE MÉRIDA, YUCATÁN 12-12-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019",
+  "id": "357c1b21131c48d581dec44c",
+  "text_state": "unverified_snapshot",
+  "checksum": "3341ed3a3cb354edd0ea211fa5b1f116c40a12bdd955f335648e254e9e6b9fce",
+  "bytes": 474731,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

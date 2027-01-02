@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN03720182-8aimfrl8tt.pdf",
+  "title": "RIN RIN-037-2018(2) PARTIDO REVOLUCIONARIO INSTITUCIONAL CONSEJO MUNICIPAL ELECTORAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, DEL MUNICIPIO DE YOBAIN, YUCATÁN. 17-08-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=2",
+  "id": "46b60730fbb25e89757153ba",
+  "text_state": "unverified_snapshot",
+  "checksum": "97778022cdbc5711c204fb41d59defe0be6f61290db63bec79eb99974577e1a5",
+  "bytes": 1322967,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 26,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    26
+  ],
+  "status": "extracted"
+}
