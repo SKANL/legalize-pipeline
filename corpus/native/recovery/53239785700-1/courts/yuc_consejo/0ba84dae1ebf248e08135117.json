@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54837/0",
+  "title": "Versión pública de sentencia 54837",
+  "kind": "pdf",
+  "source_id": "54837",
+  "publication_date": "11/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "0ba84dae1ebf248e08135117",
+  "text_state": "unverified_snapshot",
+  "checksum": "9c5ccbbb0c6bbb61661e9cc9bd346a1f7443539aa6272d124649166fc8bf351c",
+  "bytes": 880880,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    14
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

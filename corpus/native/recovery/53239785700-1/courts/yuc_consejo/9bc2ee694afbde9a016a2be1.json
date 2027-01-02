@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/54834/0",
+  "title": "Versión pública de sentencia 54834",
+  "kind": "pdf",
+  "source_id": "54834",
+  "publication_date": "09/03/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "9bc2ee694afbde9a016a2be1",
+  "text_state": "unverified_snapshot",
+  "checksum": "60c9d0f7a39a81b1e4644b7752e26be6452946024d6455c38085752507bb6e7a",
+  "bytes": 647073,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

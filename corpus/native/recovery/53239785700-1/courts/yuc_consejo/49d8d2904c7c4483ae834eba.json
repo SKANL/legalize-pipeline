@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/56676/0",
+  "title": "Versión pública de sentencia 56676",
+  "kind": "pdf",
+  "source_id": "56676",
+  "publication_date": "22/06/2026",
+  "court": "JUZG. 2º MIXTO CIV.,  FAM Y MERC. 2º DJE -TICUL.",
+  "preserve_original": true,
+  "id": "49d8d2904c7c4483ae834eba",
+  "text_state": "unverified_snapshot",
+  "checksum": "3bfbd6507315cccacd8139ac82beb9139b93d65fbee4eae600f06778f9a76b8b",
+  "bytes": 277762,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

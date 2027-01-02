@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/52759/0",
+  "title": "Versión pública de sentencia 52759",
+  "kind": "pdf",
+  "source_id": "52759",
+  "publication_date": "16/01/2026",
+  "court": "JUZGADO SEGUNDO CIVIL",
+  "preserve_original": true,
+  "id": "3e3ce757ef2459dda857189e",
+  "text_state": "unverified_snapshot",
+  "checksum": "c9919b39ea0321e1d3831a982fc45d1107f53f18b8918aab4e606d194d785492",
+  "bytes": 463783,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

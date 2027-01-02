@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58794/0",
+  "title": "Versión pública de sentencia 58794",
+  "kind": "pdf",
+  "source_id": "58794",
+  "publication_date": "14/07/2026",
+  "court": "JUZGADO SEXTO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "4a3ab4bc1316200acea7cc19",
+  "text_state": "unverified_snapshot",
+  "checksum": "8d24f9951bc42b9ae6e24c4aa523ef7707be34766753da80e0592afbc89d0107",
+  "bytes": 387080,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

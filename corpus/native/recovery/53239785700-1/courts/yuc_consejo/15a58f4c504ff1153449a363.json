@@ -1,0 +1,27 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59760/0",
+  "title": "Versión pública de sentencia 59760",
+  "kind": "pdf",
+  "source_id": "59760",
+  "publication_date": "31/08/2026",
+  "court": "JUZGADO TERCERO CIVIL",
+  "preserve_original": true,
+  "id": "15a58f4c504ff1153449a363",
+  "text_state": "unverified_snapshot",
+  "checksum": "cd4243245e38f9d7acd6b6ab6c209ab1872cd7474db2353053eaabdc5530374f",
+  "bytes": 621565,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 7,
+  "ocr_unreadable_pages": [
+    8,
+    10,
+    12,
+    14,
+    16,
+    20,
+    22
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

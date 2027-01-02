@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58809/0",
+  "title": "Versión pública de sentencia 58809",
+  "kind": "pdf",
+  "source_id": "58809",
+  "publication_date": "14/05/2026",
+  "court": "JUZG. 1° MIXTO  CIV., FAM. Y MERC.3°DJE-VALLADOLID",
+  "preserve_original": true,
+  "id": "079946c3518b9c5e2b4e64e0",
+  "text_state": "unverified_snapshot",
+  "checksum": "ae280a923b1cc5c042fc2ee715f750c1f8f84627f8a58a1acab9634888a42d8e",
+  "bytes": 775302,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

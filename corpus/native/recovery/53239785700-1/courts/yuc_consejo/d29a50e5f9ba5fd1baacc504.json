@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61617/0",
+  "title": "Versión pública de sentencia 61617",
+  "kind": "pdf",
+  "source_id": "61617",
+  "publication_date": "17/06/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "d29a50e5f9ba5fd1baacc504",
+  "text_state": "unverified_snapshot",
+  "checksum": "28f486185ada746c2ea2093f71e89c6ccd91837eab431b4a4b88650cc705f3b6",
+  "bytes": 443620,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

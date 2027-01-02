@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57388/0",
+  "title": "Versión pública de sentencia 57388",
+  "kind": "pdf",
+  "source_id": "57388",
+  "publication_date": "31/03/2026",
+  "court": "JUZGADO PRIMERO DE ORALIDAD FAMILIAR",
+  "preserve_original": true,
+  "id": "1fa82ed48d486094cd149d45",
+  "text_state": "unverified_snapshot",
+  "checksum": "f29d9f91704487ab55e3d61b78fa40c493e0ea67bf35632dd9e2503854c67cfd",
+  "bytes": 787805,
+  "downloaded": true,
+  "pages": 63,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    28
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

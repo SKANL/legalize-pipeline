@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/59769/0",
+  "title": "Versión pública de sentencia 59769",
+  "kind": "pdf",
+  "source_id": "59769",
+  "publication_date": "25/08/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "906926f264f11e5742c3c65b",
+  "text_state": "unverified_snapshot",
+  "checksum": "c6f61e9dc6d0dce2df320b318e9337630a259d94ddc1e2729af5abd3b50f1fa5",
+  "bytes": 719928,
+  "downloaded": true,
+  "pages": 26,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

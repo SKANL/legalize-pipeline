@@ -1,0 +1,15 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62831/0",
+  "title": "Versión pública de sentencia 62831",
+  "kind": "pdf",
+  "source_id": "62831",
+  "publication_date": "15/10/2026",
+  "court": "JUZGADO PRIMERO MERCANTIL",
+  "preserve_original": true,
+  "id": "ece6dff913b766ca16cfa20f",
+  "text_state": "unverified_snapshot",
+  "checksum": "d6f04f1b160c3b8766b918ac3cd47ec80b946e3d82f14caaf03485833be8b56f",
+  "bytes": 45,
+  "status": "failed",
+  "error": "Unsupported document format or non-PDF response"
+}

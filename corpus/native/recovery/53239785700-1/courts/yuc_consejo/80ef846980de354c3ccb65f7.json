@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60006/0",
+  "title": "Versión pública de sentencia 60006",
+  "kind": "pdf",
+  "source_id": "60006",
+  "publication_date": "09/06/2026",
+  "court": "JUZG. 5º MIXTO CIVIL, FAM.Y MERC. 1ºDJE-IZAMAL,YUC",
+  "preserve_original": true,
+  "id": "80ef846980de354c3ccb65f7",
+  "text_state": "unverified_snapshot",
+  "checksum": "fb5e9d68d4dff3c42609046fa02f1cb5c126fe4a28568666a166be921a2e4150",
+  "bytes": 406459,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    4
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

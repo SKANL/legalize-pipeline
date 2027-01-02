@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57900/0",
+  "title": "Versión pública de sentencia 57900",
+  "kind": "pdf",
+  "source_id": "57900",
+  "publication_date": "16/06/2026",
+  "court": "JUZGADO SEGUNDO MERCANTIL",
+  "preserve_original": true,
+  "id": "857dab4208117c2aa741d38d",
+  "text_state": "unverified_snapshot",
+  "checksum": "0cc330a0c5052bbac9a31bccc440e1ad9ffb5eef980d2e5e629011b9b626c327",
+  "bytes": 856333,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

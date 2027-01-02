@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/62144/0",
+  "title": "Versión pública de sentencia 62144",
+  "kind": "pdf",
+  "source_id": "62144",
+  "publication_date": "26/05/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "512c61605ce94a1e7e64e1b5",
+  "text_state": "unverified_snapshot",
+  "checksum": "2135c0dec355a0f8ffdafb2ca6b413fc4f99eac0a9b76e782a5fc864d50b63eb",
+  "bytes": 717822,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

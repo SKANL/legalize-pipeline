@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/60499/0",
+  "title": "Versión pública de sentencia 60499",
+  "kind": "pdf",
+  "source_id": "60499",
+  "publication_date": "27/08/2026",
+  "court": "JUZGADO DECIMOTERCERO DE ORALIDAD FAMILIAR 1° DJE",
+  "preserve_original": true,
+  "id": "0ddf1cb920f3c7047b5ab915",
+  "text_state": "unverified_snapshot",
+  "checksum": "7d3cebed2847284ed8cdacef0cbcb54b6af544120007cf4de164473bf1a0bc89",
+  "bytes": 532243,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    4
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

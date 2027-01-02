@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58219/0",
+  "title": "Versión pública de sentencia 58219",
+  "kind": "pdf",
+  "source_id": "58219",
+  "publication_date": "21/04/2026",
+  "court": "JUZG. 1° MIXTO  CIV., FAM. Y MERC.3°DJE-VALLADOLID",
+  "preserve_original": true,
+  "id": "ff322fe91ac0a3db158412fe",
+  "text_state": "unverified_snapshot",
+  "checksum": "6c6d9fd08edc444fda85a34a6c6d26f0685339d3a5e83363b8f05b25c9fa9045",
+  "bytes": 599192,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

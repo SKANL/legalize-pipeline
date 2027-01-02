@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/58196/0",
+  "title": "Versión pública de sentencia 58196",
+  "kind": "pdf",
+  "source_id": "58196",
+  "publication_date": "05/03/2026",
+  "court": "JUZG. 1° MIXTO  CIV., FAM. Y MERC.3°DJE-VALLADOLID",
+  "preserve_original": true,
+  "id": "2b56322247003252a697e53c",
+  "text_state": "unverified_snapshot",
+  "checksum": "9a9bad8a9e24aa886e45b9c81da6ddabef5ce333a5a9b6e94c77a504fd33d96c",
+  "bytes": 918067,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

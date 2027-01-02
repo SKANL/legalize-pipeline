@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/57757/0",
+  "title": "Versión pública de sentencia 57757",
+  "kind": "pdf",
+  "source_id": "57757",
+  "publication_date": "17/06/2026",
+  "court": "JUZGADO 1º MIXTO  CIV.,  FAM Y MERC  2ºDJE-TEKAX, ",
+  "preserve_original": true,
+  "id": "a206ca1de1f9b60f7a53c30c",
+  "text_state": "unverified_snapshot",
+  "checksum": "a646f09082dc9e624dfd9960c01dce730cacb47e2d3b86f1bd53b8000bd9ffaf",
+  "bytes": 491936,
+  "downloaded": true,
+  "pages": 8,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    8
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

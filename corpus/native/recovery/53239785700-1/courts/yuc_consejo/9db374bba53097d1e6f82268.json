@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/61700/0",
+  "title": "Versión pública de sentencia 61700",
+  "kind": "pdf",
+  "source_id": "61700",
+  "publication_date": "10/09/2026",
+  "court": "JUZG. 1° MIXTO  CIVIL, FAM Y MERC. 1° DJE-PROGRESO",
+  "preserve_original": true,
+  "id": "9db374bba53097d1e6f82268",
+  "text_state": "unverified_snapshot",
+  "checksum": "baaf9e47dfc590954947df6593d315b96cff77c0a63e852df232c0ec86050a8b",
+  "bytes": 668843,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    20
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

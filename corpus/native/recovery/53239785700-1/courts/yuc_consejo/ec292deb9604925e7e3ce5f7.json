@@ -1,0 +1,21 @@
+{
+  "url": "https://www.pjyucatan.gob.mx/sentencias_publicas/abrir_archivo/55324/0",
+  "title": "Versión pública de sentencia 55324",
+  "kind": "pdf",
+  "source_id": "55324",
+  "publication_date": "18/03/2026",
+  "court": "JUZGADO QUINTO CIVIL",
+  "preserve_original": true,
+  "id": "ec292deb9604925e7e3ce5f7",
+  "text_state": "unverified_snapshot",
+  "checksum": "dba9cde121e0355d54de2ec99affd6b5a812f5a998844300a39c7ff7fbab02b6",
+  "bytes": 611274,
+  "downloaded": true,
+  "pages": 27,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}
