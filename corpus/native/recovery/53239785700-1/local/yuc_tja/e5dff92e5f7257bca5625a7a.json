@@ -1,0 +1,19 @@
+{
+  "url": "https://tjay.org.mx/download/LISTA-DE-ACUERDOS-DE-AMPARO-DIRECTO-PUBLICADA-EL-DIA-22-DE-SEPTIEMBRE-DEL-2026.pdf",
+  "title": "LISTA-DE-ACUERDOS-DE-AMPARO-DIRECTO-PUBLICADA-EL-DIA-22-DE-SEPTIEMBRE-DEL-2026.pdf",
+  "kind": "pdf",
+  "acquisition_method": "sitemap",
+  "catalogue_url": "https://tjay.org.mx/page-sitemap.xml",
+  "preserve_original": true,
+  "id": "e5dff92e5f7257bca5625a7a",
+  "text_state": "unverified_snapshot",
+  "checksum": "672a261fa357483cad42fe300a57648d9af00a9f8453eab78dfc31f4dc797132",
+  "bytes": 366284,
+  "downloaded": true,
+  "pages": 2,
+  "empty_pages": 2,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/3c7253_TEMOZÃN.docx",
+  "title": "3c7253_TEMOZÃN.docx",
+  "kind": "docx",
+  "acquisition_method": "crawl",
+  "catalogue_url": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "preserve_original": true,
+  "id": "34d16858e9ded32b21a4e8fd",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/3c7253_TEMOZ%C3%83%C2%93N.docx"
+}

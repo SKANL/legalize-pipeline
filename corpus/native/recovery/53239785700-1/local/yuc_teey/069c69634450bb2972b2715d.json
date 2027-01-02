@@ -1,0 +1,28 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0112018-uac2upb1yp.pdf",
+  "title": "JDC JDC-011-2018 EDGAR RENE LORÍA NOVELO. CONSEJO MUNICIPAL ELECTORAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN DEL MUNICIPIO DE SUCILÁ, YUCATÁN. 26-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=7",
+  "preserve_original": true,
+  "id": "069c69634450bb2972b2715d",
+  "text_state": "unverified_snapshot",
+  "checksum": "1bd0e28368f03aac875365b2c6d49853b1bd2b5c9b80057154aea8c8c5bf544d",
+  "bytes": 1794082,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 34,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,14 @@
+{
+  "source": "yuc_reglamentos",
+  "catalogue_urls": 10,
+  "previously_extracted": 4,
+  "queued": 6,
+  "attempted": 6,
+  "statuses": {
+    "extracted": 1,
+    "failed": 5
+  },
+  "pending": 5,
+  "errors": [],
+  "coverage": "unverified"
+}

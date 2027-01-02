@@ -1,0 +1,12 @@
+{
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/4e4ff3_CHOCHOLÃ.pdf",
+  "title": "4e4ff3_CHOCHOLÃ.pdf",
+  "kind": "pdf",
+  "acquisition_method": "crawl",
+  "catalogue_url": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "preserve_original": true,
+  "id": "a336f5c6d7b2e37eafb40cb5",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/4e4ff3_CHOCHOL%C3%83%C2%81.pdf"
+}

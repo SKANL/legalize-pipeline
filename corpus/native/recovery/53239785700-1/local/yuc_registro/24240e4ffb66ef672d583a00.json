@@ -1,0 +1,18 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=40564eff",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "preserve_original": true,
+  "id": "24240e4ffb66ef672d583a00",
+  "text_state": "unverified_snapshot",
+  "document_url": "https://www.yucatan.gob.mx/docs/regulaciones/40564eff.pdf",
+  "checksum": "255516546c0dfb9feb4dc2e74d8f19eab8ace29f0a362bfe0b4c3bdd980096e7",
+  "bytes": 1900507,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

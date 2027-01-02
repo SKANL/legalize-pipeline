@@ -1,0 +1,10 @@
+{
+  "url": "https://merida.gob.mx/municipio/portal/gobierno/gaceta/doc/2201-2300/gaceta_2300Bis.pdf",
+  "title": "Gaceta Municipal 2300Bis",
+  "kind": "pdf",
+  "preserve_original": true,
+  "id": "cd86a5c19e2594d48864d510",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://merida.gob.mx/municipio/portal/gobierno/gaceta/doc/2201-2300/gaceta_2300Bis.pdf"
+}

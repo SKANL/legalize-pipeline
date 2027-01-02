@@ -1,0 +1,32 @@
+{
+  "url": "https://www.iepac.mx/public/marco-normativo/leyes/legislacion-estatal/LEY-DE-PARTICIPACION-CIUDADANA-QUE-REGULA-EL-PLEBISCITO-REFERENDUM-Y-LA-INICIATIVA-POPULAR-EN-EL-ESTADO-DE-YUCATAN-28-12-2016.pdf",
+  "title": "Ley de Participación Ciudadana que Regula el Plebiscito, Referéndum y la Iniciativa Popular en el Estado de Yucatán 22/01/2007 28/12/2016 Pdf",
+  "kind": "pdf",
+  "catalogue_url": "https://www.iepac.mx/index.php/marco-normativo/leyes",
+  "preserve_original": true,
+  "id": "0b52900a47b0b73ad26a15d2",
+  "text_state": "unverified_snapshot",
+  "checksum": "490f66aa01eb4f5e6b49d0c45909652bc36c46fb62f7a54b0d652262c03850f5",
+  "bytes": 5986930,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 38,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

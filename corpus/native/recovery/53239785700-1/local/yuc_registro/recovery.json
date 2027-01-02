@@ -1,0 +1,15 @@
+{
+  "source": "yuc_registro",
+  "catalogue_urls": 1067,
+  "previously_extracted": 1000,
+  "queued": 67,
+  "attempted": 24,
+  "statuses": {
+    "partial": 13,
+    "extracted": 10,
+    "failed": 1
+  },
+  "pending": 57,
+  "errors": [],
+  "coverage": "unverified"
+}

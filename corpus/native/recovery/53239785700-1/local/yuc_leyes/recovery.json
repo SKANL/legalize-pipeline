@@ -1,0 +1,14 @@
+{
+  "source": "yuc_leyes",
+  "catalogue_urls": 2284,
+  "previously_extracted": 1209,
+  "queued": 1075,
+  "attempted": 349,
+  "statuses": {
+    "extracted": 253,
+    "failed": 96
+  },
+  "pending": 822,
+  "errors": [],
+  "coverage": "unverified"
+}

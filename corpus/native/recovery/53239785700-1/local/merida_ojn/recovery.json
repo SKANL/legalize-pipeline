@@ -1,0 +1,20 @@
+{
+  "source": "merida_ojn",
+  "catalogue_urls": 5,
+  "previously_extracted": 5,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://compilacion.ordenjuridico.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='compilacion.ordenjuridico.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='compilacion.ordenjuridico.gob.mx', port=443) at 0x7fbac7e532f0>, 'Connection to compilacion.ordenjuridico.gob.mx timed out. (connect timeout=12)'))"
+    },
+    {
+      "scope": "https://compilacion.ordenjuridico.gob.mx/combomun.php?idEdo=31",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

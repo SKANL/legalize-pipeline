@@ -1,0 +1,24 @@
+{
+  "source": "merida_cabildo",
+  "catalogue_urls": 2,
+  "previously_extracted": 2,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://merida.gob.mx/gobierno/cabildo/actas-sesiones/actas-sesiones.php",
+      "error": "Access challenge returned instead of source content"
+    },
+    {
+      "scope": "https://merida.gob.mx/gobierno/cabildo/historial/sesiones-2025.php",
+      "error": "Access challenge returned instead of source content"
+    },
+    {
+      "scope": "https://www.merida.gob.mx/municipio/portal/gobierno/cabildo/historial/sesiones-2025.php",
+      "error": "Access challenge returned instead of source content"
+    }
+  ],
+  "coverage": "unverified"
+}

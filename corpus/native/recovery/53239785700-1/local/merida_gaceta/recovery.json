@@ -1,0 +1,14 @@
+{
+  "source": "merida_gaceta",
+  "catalogue_urls": 1721,
+  "previously_extracted": 879,
+  "queued": 842,
+  "attempted": 142,
+  "statuses": {
+    "failed": 137,
+    "partial": 5
+  },
+  "pending": 842,
+  "errors": [],
+  "coverage": "unverified"
+}

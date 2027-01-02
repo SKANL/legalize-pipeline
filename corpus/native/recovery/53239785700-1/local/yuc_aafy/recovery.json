@@ -1,0 +1,20 @@
+{
+  "source": "yuc_aafy",
+  "catalogue_urls": 306,
+  "previously_extracted": 306,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://aafy.yucatan.gob.mx/robots.txt",
+      "error": "404 Client Error: Not Found for url: https://aafy.yucatan.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://aafy.yucatan.gob.mx/legislacion.php",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

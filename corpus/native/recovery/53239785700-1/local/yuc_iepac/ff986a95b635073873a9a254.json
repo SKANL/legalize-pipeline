@@ -1,0 +1,21 @@
+{
+  "url": "https://www.iepac.mx/public/documentos-del-consejo-general/acuerdos/iepac/2021/ACUERDO-C.G.033-2021.pdf",
+  "title": "C.G.033/2021",
+  "kind": "pdf",
+  "catalogue_url": "https://www.iepac.mx/index.php/marco-normativo/otra-normatividad",
+  "preserve_original": true,
+  "id": "ff986a95b635073873a9a254",
+  "text_state": "unverified_snapshot",
+  "checksum": "f5ff2eb9099cd3dac917db64565313e8b8df8024369f4e6b7a2572e27df2be42",
+  "bytes": 2409636,
+  "downloaded": true,
+  "pages": 66,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    42,
+    66
+  ],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

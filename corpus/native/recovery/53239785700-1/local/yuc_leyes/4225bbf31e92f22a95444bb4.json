@@ -1,0 +1,12 @@
+{
+  "url": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/2466a4_KOPOMÃ.docx",
+  "title": "2466a4_KOPOMÃ.docx",
+  "kind": "docx",
+  "acquisition_method": "crawl",
+  "catalogue_url": "https://www.congresoyucatan.gob.mx/legislacion/leyes",
+  "preserve_original": true,
+  "id": "4225bbf31e92f22a95444bb4",
+  "text_state": "unverified_snapshot",
+  "status": "failed",
+  "error": "404 Client Error: Not Found for url: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/2466a4_KOPOM%C3%83%C2%81.docx"
+}

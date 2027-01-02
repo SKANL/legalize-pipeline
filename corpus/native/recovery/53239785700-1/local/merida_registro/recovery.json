@@ -1,0 +1,20 @@
+{
+  "source": "merida_registro",
+  "catalogue_urls": 5,
+  "previously_extracted": 5,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://portalciudadano.merida.gob.mx/robots.txt",
+      "error": "HTTPSConnectionPool(host='portalciudadano.merida.gob.mx', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='portalciudadano.merida.gob.mx', port=443) at 0x7fbac90c8680>, 'Connection to portalciudadano.merida.gob.mx timed out. (connect timeout=12)'))"
+    },
+    {
+      "scope": "https://portalciudadano.merida.gob.mx/regulaciones",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

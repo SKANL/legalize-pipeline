@@ -1,0 +1,20 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0162019-71awihh8x2.pdf",
+  "title": "JDC JDC-016-2019 FRANCISCO MIGUEL PECH PECH PRESIDENTA Y TESORERA MUNICIPAL DE KANTUNIL, YUCATÁN 04-09-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019&results=10&search=&page=2",
+  "preserve_original": true,
+  "id": "ed139198c53c7507a444adbb",
+  "text_state": "unverified_snapshot",
+  "checksum": "5b294c15d52609c12142962c012eacc4e68d8c39fc669b37ab5d218001740eb9",
+  "bytes": 942868,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,19 @@
+{
+  "source": "yuc_teey",
+  "catalogue_urls": 619,
+  "previously_extracted": 172,
+  "queued": 447,
+  "attempted": 27,
+  "statuses": {
+    "partial": 20,
+    "extracted": 7
+  },
+  "pending": 440,
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "Channel page budget reached; catalogue is not exhaustive"
+    }
+  ],
+  "coverage": "unverified"
+}

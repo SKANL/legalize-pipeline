@@ -1,0 +1,14 @@
+{
+  "source": "yuc_iepac",
+  "catalogue_urls": 29,
+  "previously_extracted": 23,
+  "queued": 6,
+  "attempted": 6,
+  "statuses": {
+    "partial": 4,
+    "failed": 2
+  },
+  "pending": 6,
+  "errors": [],
+  "coverage": "unverified"
+}

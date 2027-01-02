@@ -1,0 +1,24 @@
+{
+  "source": "merida_tcamm",
+  "catalogue_urls": 1,
+  "previously_extracted": 1,
+  "queued": 0,
+  "attempted": 0,
+  "statuses": {},
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "https://tcamm.gob.mx/robots.txt",
+      "error": "404 Client Error: Not Found for url: https://tcamm.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://tcamm.gob.mx/es/acuerdo-gaceta-no-2006-8-12-2022/",
+      "error": "Robots policy unavailable or disallows this automated path"
+    },
+    {
+      "scope": "https://tcamm.gob.mx/es/",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

@@ -1,0 +1,18 @@
+{
+  "source": "yuc_tja",
+  "catalogue_urls": 9,
+  "previously_extracted": 8,
+  "queued": 1,
+  "attempted": 1,
+  "statuses": {
+    "extracted": 1
+  },
+  "pending": 0,
+  "errors": [
+    {
+      "scope": "discovery",
+      "error": "Channel page budget reached; catalogue is not exhaustive"
+    }
+  ],
+  "coverage": "unverified"
+}
