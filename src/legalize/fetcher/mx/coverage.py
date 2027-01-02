@@ -24,12 +24,29 @@ def original_evidence(root):
         source = source_for(path)
         url = meta.get("url")
         expected = meta.get("checksum")
-        if not source or not url or not expected or meta.get("channel") == "official_alternative":
+        if (
+            not source
+            or not url
+            or not expected
+            or meta.get("channel") in ("official_alternative", "archived_copy")
+        ):
             return
         checksums[source, url].add(expected)
         if meta.get("page_coverage") == "partial":
             partial[source].add(url)
-        for suffix in (".pdf", ".doc", ".docx", ".raw.json", ".html"):
+        for suffix in (
+            ".pdf",
+            ".doc",
+            ".docx",
+            ".raw.json",
+            ".html",
+            ".csv",
+            ".tsv",
+            ".xml",
+            ".xlsx",
+            ".xls",
+            ".zip",
+        ):
             raw = get_raw(path.with_suffix(suffix))
             if raw is not None and hashlib.sha256(raw).hexdigest() == expected:
                 originals[source].add(url)

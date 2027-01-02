@@ -7,7 +7,7 @@ on:
     inputs:
       history_end:
         description: Historical window end (YYYY-MM-DD)
-        default: '2025-12-31'
+        default: '2024-12-31'
       history_days:
         description: Historical window size
         default: '31'
@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [courts, federal, other, daily, local, federal-extra]
+        group: [courts, federal, other, daily, local, federal-extra, standards]
     concurrency:
       group: mx-durable-${{ matrix.group }}
       cancel-in-progress: false
@@ -33,24 +33,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -e . playwright
-      - run: sudo apt-get update && sudo apt-get install -y antiword tesseract-ocr tesseract-ocr-spa
+      - run: pip install -e . playwright paramiko
+      - run: sudo apt-get update && sudo apt-get install -y antiword tesseract-ocr tesseract-ocr-spa libreoffice-calc
       - if: matrix.group == 'other'
         run: python -m playwright install --with-deps chromium
       - name: Reconcile persistent catalogue and recover pending documents
         env:
           GROUP: ${{ matrix.group }}
-          END: ${{ inputs.history_end || '2025-12-31' }}
+          END: ${{ inputs.history_end || '2024-12-31' }}
           DAYS: ${{ inputs.history_days || '31' }}
         run: |
           TARGET="corpus/native/recovery/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/$GROUP"
           if [ "${GITHUB_EVENT_NAME}" = schedule ]; then END="$(date -u +%F)"; DAYS=7; fi
           case "$GROUP" in
             courts) SOURCES="--source yuc_consejo --source yuc_tsj"; EXTRA="" ;;
-            federal) SOURCES="--source ojn_federal --source sat --source dof --source diputados"; EXTRA="" ;;
-            other) SOURCES="--source scjn --source sjf --source scjn_buscador --source sre --source agrarios --source tfca --source cnbv --source prodecon --source senado --source cjf --source tepjf --source platiica"; EXTRA="--browser" ;;
-            local) SOURCES="--source yuc_constitucion --source yuc_leyes --source yuc_codigos --source yuc_reglamentos --source yuc_registro --source merida_registro --source merida_gaceta --source merida_ojn --source yuc_tja --source yuc_teey --source yuc_iepac --source yuc_aafy --source merida_tcamm --source merida_cabildo"; EXTRA="" ;;
-            federal-extra) SOURCES="--source tfja --source scjn_sentencias --source sjf_gaceta --source banxico --source gaceta_diputados"; EXTRA="" ;;
+            federal) SOURCES="--source ojn_federal --source sat --source dof --source diputados"; EXTRA="--extra-channels" ;;
+            other) SOURCES="--source scjn --source sjf --source scjn_buscador --source sre --source agrarios --source tfca --source cnbv --source prodecon --source senado --source cjf --source tepjf"; EXTRA="--browser --extra-channels" ;;
+            standards) SOURCES="--source platiica"; EXTRA="" ;;
+            local) SOURCES="--source yuc_constitucion --source yuc_leyes --source yuc_codigos --source yuc_reglamentos --source yuc_registro --source merida_registro --source merida_gaceta --source merida_ojn --source yuc_tja --source yuc_teey --source yuc_iepac --source yuc_aafy --source merida_tcamm --source merida_cabildo"; EXTRA="--extra-channels" ;;
+            federal-extra) SOURCES="--source tfja --source scjn_sentencias --source sjf_gaceta --source banxico --source gaceta_diputados"; EXTRA="--extra-channels" ;;
             daily) SOURCES="--source yuc_diario --source dof"; EXTRA="--history-end $END --history-days $DAYS" ;;
           esac
           python -m legalize.fetcher.mx.recovery --root corpus --out "$TARGET" --budget 4200 $SOURCES $EXTRA

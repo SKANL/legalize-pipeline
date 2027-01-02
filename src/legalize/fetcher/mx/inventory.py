@@ -23,6 +23,7 @@ def source_for(path):
 def inventory(root):
     records = defaultdict(dict)
     alternatives = defaultdict(dict)
+    historical = defaultdict(dict)
     catalogues = defaultdict(set)
     errors = []
 
@@ -33,7 +34,7 @@ def inventory(root):
                 if (
                     isinstance(row, dict)
                     and row.get("url")
-                    and row.get("channel") != "official_alternative"
+                    and row.get("channel") not in ("official_alternative", "archived_copy")
                 ):
                     catalogues[source].add(row["url"].split("#", 1)[0])
             return
@@ -67,7 +68,13 @@ def inventory(root):
             if value.get("downloaded") or (legacy and value.get("pdf_bytes"))
             else 0
         )
-        table = alternatives if value.get("channel") == "official_alternative" else records
+        table = (
+            historical
+            if value.get("channel") == "archived_copy"
+            else alternatives
+            if value.get("channel") == "official_alternative"
+            else records
+        )
         table[source][key] = max(rank, table[source].get(key, 0))
 
     for path in root.rglob("*.json"):
@@ -107,6 +114,9 @@ def inventory(root):
                 "recorded_urls": len(records[source]),
                 "downloaded": sum(rank >= 1 for rank in records[source].values()),
                 "extracted": sum(rank == 2 for rank in records[source].values()),
+                "historical_archive_extracted": sum(
+                    rank == 2 for rank in historical[source].values()
+                ),
                 "alternative_extracted": sum(rank == 2 for rank in alternatives[source].values()),
                 "alternative_recorded_urls": len(alternatives[source]),
                 "catalogue_urls": len(catalogues[source]),

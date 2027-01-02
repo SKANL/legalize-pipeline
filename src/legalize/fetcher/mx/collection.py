@@ -20,6 +20,7 @@ from legalize.fetcher.mx import (
     courts,
     expanded,
     hybrid,
+    formats,
     imports,
     platiica,
     publications,
@@ -70,6 +71,9 @@ def collect_one(row, target):
     # Recognize supported office file formats even when older catalogues named
     # them "html"; keep all incompatible formats explicitly failed.
     suffix = row["url"].lower().split("?", 1)[0]
+    structured = formats.kind_for(row["url"])
+    if structured or row.get("kind") in formats.KINDS.values():
+        return formats.store({**row, "kind": structured or row["kind"]}, target)
     if suffix.endswith(".docx"):
         row = {**row, "kind": "docx"}
     elif suffix.endswith(".doc"):

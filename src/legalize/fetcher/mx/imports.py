@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 
 from lxml import html
 
-from legalize.fetcher.mx import publications, snapshots
+from legalize.fetcher.mx import formats, publications, snapshots
 
 
 def digest(data):
@@ -54,9 +54,18 @@ def ingest(manifest, out, source_ids):
             "checksum": digest(data),
             "bytes": len(data),
         }
+        if kind in formats.KINDS.values():
+            results.append(formats.store({**meta, "kind": kind}, target, data))
+            continue
         if kind == "pdf" and data.startswith(b"%PDF-"):
             text, pages, missing = snapshots.pdf_text(data)
             meta.update(pages=pages, empty_pages=missing)
+            if missing:
+                text, unreadable, _ = snapshots.fill_missing_pages(data, text, pages)
+                meta.update(
+                    ocr_unreadable_pages=unreadable,
+                    page_coverage="partial" if unreadable else "all_pages_have_text",
+                )
             ext = ".pdf"
         elif kind == "docx":
             text = publications.docx_text(data)

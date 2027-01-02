@@ -31,14 +31,14 @@ def read_records(root):
                 if (
                     isinstance(row, dict)
                     and row.get("url")
-                    and row.get("channel") != "official_alternative"
+                    and row.get("channel") not in ("official_alternative", "archived_copy")
                 ):
                     yield source, row, False
         elif (
             isinstance(data, dict)
             and data.get("url")
             and data.get("status")
-            and data.get("channel") != "official_alternative"
+            and data.get("channel") not in ("official_alternative", "archived_copy")
         ):
             yield source, data, has_text and data["status"] == "extracted"
 
@@ -106,7 +106,18 @@ def pending_rows(root, sources):
     return catalogues, complete, failures
 
 
-def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, browser=False):
+def run(
+    root,
+    out,
+    sources,
+    budget,
+    limit=0,
+    history_end=None,
+    history_days=0,
+    browser=False,
+    extra_channels=False,
+    profiles=None,
+):
     catalogues, complete, failures = pending_rows(root, sources)
     deadline = time.monotonic() + budget if budget else float("inf")
     summaries = []
@@ -148,6 +159,21 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
                         break
             except Exception as exc:
                 errors.append({"scope": "history", "error": str(exc)})
+        channel_deadline = time.monotonic() + max(0, source_deadline - time.monotonic()) * 0.35
+        if extra_channels and time.monotonic() < channel_deadline:
+            from legalize.fetcher.mx.channels import discover as discover_channels
+
+            try:
+                for row in discover_channels(
+                    source,
+                    lambda u, e, errors=errors: errors.append({"scope": str(u), "error": str(e)}),
+                    profile=(profiles or {}).get(source),
+                ):
+                    catalogues[source].setdefault(row["url"], row)
+                    if time.monotonic() >= channel_deadline:
+                        break
+            except Exception as exc:
+                errors.append({"scope": "channels", "error": str(exc)})
         if browser and time.monotonic() < source_deadline:
             from legalize.fetcher.mx.browser import discover
 
@@ -155,6 +181,7 @@ def run(root, out, sources, budget, limit=0, history_end=None, history_days=0, b
                 for row in discover(
                     source,
                     lambda u, e, errors=errors: errors.append({"scope": str(u), "error": str(e)}),
+                    profile=(profiles or {}).get(source),
                 ):
                     catalogues[source][row["url"]] = row
                     if time.monotonic() >= source_deadline:
@@ -215,6 +242,8 @@ def main():
     p.add_argument("--history-end", type=date.fromisoformat, default=date.today())
     p.add_argument("--history-days", type=int, default=0)
     p.add_argument("--browser", action="store_true")
+    p.add_argument("--extra-channels", action="store_true")
+    p.add_argument("--channel-profile", type=Path)
     a = p.parse_args()
     print(
         json.dumps(
@@ -227,6 +256,8 @@ def main():
                 a.history_end,
                 a.history_days,
                 a.browser,
+                a.extra_channels,
+                json.loads(a.channel_profile.read_text()) if a.channel_profile else None,
             ),
             ensure_ascii=False,
         )
