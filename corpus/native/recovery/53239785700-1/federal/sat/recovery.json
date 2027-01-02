@@ -1,0 +1,23 @@
+{
+  "source": "sat",
+  "catalogue_urls": 508,
+  "previously_extracted": 497,
+  "queued": 11,
+  "attempted": 11,
+  "statuses": {
+    "partial": 10,
+    "failed": 1
+  },
+  "pending": 11,
+  "errors": [
+    {
+      "scope": "https://www.sat.gob.mx/robots.txt",
+      "error": "403 Client Error: Forbidden for url: https://www.sat.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}

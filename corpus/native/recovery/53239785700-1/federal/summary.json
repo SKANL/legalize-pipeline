@@ -1,0 +1,81 @@
+[
+  {
+    "source": "ojn_federal",
+    "catalogue_urls": 480,
+    "previously_extracted": 436,
+    "queued": 44,
+    "attempted": 44,
+    "statuses": {
+      "failed": 44
+    },
+    "pending": 44,
+    "errors": [
+      {
+        "scope": "https://www.ordenjuridico.gob.mx/robots.txt",
+        "error": "404 Client Error: Not Found for url: https://www.ordenjuridico.gob.mx/robots.txt"
+      },
+      {
+        "scope": "https://www.ordenjuridico.gob.mx/leyes.php",
+        "error": "Robots policy unavailable or disallows this automated path"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "sat",
+    "catalogue_urls": 508,
+    "previously_extracted": 497,
+    "queued": 11,
+    "attempted": 11,
+    "statuses": {
+      "partial": 10,
+      "failed": 1
+    },
+    "pending": 11,
+    "errors": [
+      {
+        "scope": "https://www.sat.gob.mx/robots.txt",
+        "error": "403 Client Error: Forbidden for url: https://www.sat.gob.mx/robots.txt"
+      },
+      {
+        "scope": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/",
+        "error": "Robots policy unavailable or disallows this automated path"
+      }
+    ],
+    "coverage": "unverified"
+  },
+  {
+    "source": "dof",
+    "catalogue_urls": 2593,
+    "previously_extracted": 2588,
+    "queued": 5,
+    "attempted": 5,
+    "statuses": {
+      "failed": 4,
+      "downloaded_only": 1
+    },
+    "pending": 5,
+    "errors": [],
+    "coverage": "unverified"
+  },
+  {
+    "source": "diputados",
+    "catalogue_urls": 321,
+    "previously_extracted": 321,
+    "queued": 0,
+    "attempted": 0,
+    "statuses": {},
+    "pending": 0,
+    "errors": [
+      {
+        "scope": "https://www.diputados.gob.mx/robots.txt",
+        "error": "404 Client Error: Not Found for url: https://www.diputados.gob.mx/robots.txt"
+      },
+      {
+        "scope": "https://www.diputados.gob.mx/LeyesBiblio/index.htm",
+        "error": "Robots policy unavailable or disallows this automated path"
+      }
+    ],
+    "coverage": "unverified"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "source": "ojn_federal",
+  "catalogue_urls": 480,
+  "previously_extracted": 436,
+  "queued": 44,
+  "attempted": 44,
+  "statuses": {
+    "failed": 44
+  },
+  "pending": 44,
+  "errors": [
+    {
+      "scope": "https://www.ordenjuridico.gob.mx/robots.txt",
+      "error": "404 Client Error: Not Found for url: https://www.ordenjuridico.gob.mx/robots.txt"
+    },
+    {
+      "scope": "https://www.ordenjuridico.gob.mx/leyes.php",
+      "error": "Robots policy unavailable or disallows this automated path"
+    }
+  ],
+  "coverage": "unverified"
+}
