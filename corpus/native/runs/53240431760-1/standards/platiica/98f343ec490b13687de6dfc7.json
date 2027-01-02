@@ -1,0 +1,22 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-179-SSA1-2020_2025_ultima_revisión.pdf",
+  "title": "NOM-179-SSA1-2020 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/162051",
+  "unit": "linked standard PDF",
+  "id": "98f343ec490b13687de6dfc7",
+  "text_state": "unverified_snapshot",
+  "checksum": "a80dedf7f3cde4ede2f51542eb3d8ebde42b0be3f41d167be75ac31310032f12",
+  "bytes": 2329502,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 28,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

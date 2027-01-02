@@ -1,0 +1,32 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-125-SSA1-2016%20_2022_ultima_revision.pdf?_t=1755890971",
+  "title": "NOM-125-SSA1-2016 — Fecha de última revisión sistemática: 20 de febrero de 2022 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45038",
+  "unit": "linked standard PDF",
+  "id": "9dca550c1bea6de08b33440a",
+  "text_state": "unverified_snapshot",
+  "checksum": "b541c0ec53f1e6f9d4581bd38e61e70a18479ad45b73e8fe64ef6b75329e4bc4",
+  "bytes": 2210905,
+  "downloaded": true,
+  "pages": 38,
+  "empty_pages": 38,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

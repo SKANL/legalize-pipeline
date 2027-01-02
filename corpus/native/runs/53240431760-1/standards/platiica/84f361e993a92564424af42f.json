@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-198-SCFI-2018_2025_%C3%BAltima%20revisi%C3%B3n.pdf?_t=1791239436",
+  "title": "NOM-198-SCFI-2018 — Fecha de última revisión sistemática: 13 de mayo del 2025 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/162074",
+  "unit": "linked standard PDF",
+  "id": "84f361e993a92564424af42f",
+  "text_state": "unverified_snapshot",
+  "checksum": "ff699c51dab5ecc37b6fed79906956776d9b4c911538a5889ca946d4b7aba38f",
+  "bytes": 1210613,
+  "downloaded": true,
+  "pages": 16,
+  "empty_pages": 16,
+  "ocr_unreadable_pages": [
+    16
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-022-SSA2-2012_2022_ultima_revision.PDF",
+  "title": "NOM-022-SSA2-2012 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35205",
+  "unit": "linked standard PDF",
+  "id": "7b027721904e7ea734e3e98e",
+  "text_state": "unverified_snapshot",
+  "checksum": "dca444c2bc0cea36c813a87ba3d4e888f4ce4c40d0be4d01656f5fcfd04db310",
+  "bytes": 401326,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 11,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

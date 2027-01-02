@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-022-3-NUCL-1996_2023_ultima_revision.pdf?_t=1762384372",
+  "title": "NOM-022-3-NUCL-1996 — Fecha de última revisión sistemática: 14 de diciembre de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/248756",
+  "unit": "linked standard PDF",
+  "id": "1ab645725f4369a35b13449a",
+  "text_state": "unverified_snapshot",
+  "checksum": "c0ac7ec9574eb296c2c0378605ecd3a16e1de6a54c23c695fdd38deaffad5d22",
+  "bytes": 160193,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [
+    3
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-014-CRE-2016_2022_ultima_revision.PDF?_t=1699497198",
+  "title": "NOM-014-CRE-2016 — Fecha de última revisión sistemática: 25 de octubre de 2022 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/45405",
+  "unit": "linked standard PDF",
+  "id": "f50b2abc0e3661f5879929a7",
+  "text_state": "unverified_snapshot",
+  "checksum": "d4627d01e0ec5a99981913cc77e7abd2bb680f0ec69ff0d148cfe4076b0881c1",
+  "bytes": 200991,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 6,
+  "ocr_unreadable_pages": [
+    2,
+    6
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

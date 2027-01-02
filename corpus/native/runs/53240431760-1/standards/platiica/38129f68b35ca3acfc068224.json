@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-068-SAG-FITO-2015_2020_ultima_revision.pdf",
+  "title": "NOM-068-SAG-FITO-2015 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/246288",
+  "unit": "linked standard PDF",
+  "id": "38129f68b35ca3acfc068224",
+  "text_state": "unverified_snapshot",
+  "checksum": "853d2562e1e66357c3193eb1ccd4e1b5372975d9b8b484e467204702fbdf6a68",
+  "bytes": 983589,
+  "downloaded": true,
+  "pages": 4,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

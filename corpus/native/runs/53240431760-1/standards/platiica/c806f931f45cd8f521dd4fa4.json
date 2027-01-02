@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/047ssa22015.pdf",
+  "title": "NOM-047-SSA2-2015 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/34225",
+  "unit": "linked standard PDF",
+  "id": "c806f931f45cd8f521dd4fa4",
+  "text_state": "unverified_snapshot",
+  "checksum": "db438722b1b44257b50f7e14985ad5c2f94663f16995dc5838a3f93b5d75df5f",
+  "bytes": 357417,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

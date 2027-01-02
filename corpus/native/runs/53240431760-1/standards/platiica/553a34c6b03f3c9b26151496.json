@@ -1,0 +1,31 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-022-SAG-FITO-2016_2023_ultima_revision.PDF?_t=1699497248",
+  "title": "NOM-022-SAG-FITO-2016 — Fecha de última revisión sistemática: 21 de marzo de 2023 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/246227",
+  "unit": "linked standard PDF",
+  "id": "553a34c6b03f3c9b26151496",
+  "text_state": "unverified_snapshot",
+  "checksum": "62e02bc489b030663c3f1b50638968d6e28006a0ffbf51771bef1d12c083d49c",
+  "bytes": 1463628,
+  "downloaded": true,
+  "pages": 37,
+  "empty_pages": 37,
+  "ocr_unreadable_pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

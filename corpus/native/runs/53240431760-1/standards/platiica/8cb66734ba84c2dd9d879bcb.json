@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-004-ASEA-2017_2022_ultima_revision.PDF?_t=1699496868",
+  "title": "NOM-004-ASEA-2017 — Fecha de última revisión sistemática: 14 de octubre de 2022 Resultado del informe: CONFIRMACIÓN > Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/46263",
+  "unit": "linked standard PDF",
+  "id": "8cb66734ba84c2dd9d879bcb",
+  "text_state": "unverified_snapshot",
+  "checksum": "87a5187cc73dee54dcde8d90efe6f4532b4107797af8fbbd5ebbfae4b6825b89",
+  "bytes": 226054,
+  "downloaded": true,
+  "pages": 6,
+  "empty_pages": 6,
+  "ocr_unreadable_pages": [
+    6
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

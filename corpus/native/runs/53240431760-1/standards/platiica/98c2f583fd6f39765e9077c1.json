@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/040-sct-2-2012.pdf",
+  "title": "NOM-040-SCT-2-2012 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35308",
+  "unit": "linked standard PDF",
+  "id": "98c2f583fd6f39765e9077c1",
+  "text_state": "unverified_snapshot",
+  "checksum": "21ca2c232c696d92eca2027f4727859de3da6ce1602cc587c5febd878b79a445",
+  "bytes": 1064654,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 4,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-001-ZOO-1994_2025_ultima_revision.pdf",
+  "title": "NOM-001-ZOO-1994 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/248955",
+  "unit": "linked standard PDF",
+  "id": "4fac01b3476a7084663abbfb",
+  "text_state": "unverified_snapshot",
+  "checksum": "9233e7d75458c32792c095cb72f7d9af20e804f202826f5ab538b52581f83e47",
+  "bytes": 493391,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 9,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

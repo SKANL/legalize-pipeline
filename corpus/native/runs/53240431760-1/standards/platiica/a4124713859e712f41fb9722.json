@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-026-NUCL-2011_2026_ultima_revision.pdf?_t=1796427426",
+  "title": "NOM-026-NUCL-2011 — Fecha de última revisión sistemática: 03 de diciembre de 2026 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35206",
+  "unit": "linked standard PDF",
+  "id": "a4124713859e712f41fb9722",
+  "text_state": "unverified_snapshot",
+  "checksum": "8dc685f6652edb75030b18205d608327d9275d6e0cfd6b890307341aa72e256c",
+  "bytes": 2746306,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "ocr_unreadable_pages": [
+    12
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

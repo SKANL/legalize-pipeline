@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-209-SCFI-2017_2024_ultima_revision.pdf?_t=1752184613",
+  "title": "NOM-209-SCFI-2017 — Fecha de última revisión sistemática: 08 de enero de 2024 Resultado del informe: Confirmación Descarga el informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/46026",
+  "unit": "linked standard PDF",
+  "id": "f6c20d8d34b10548780b0825",
+  "text_state": "unverified_snapshot",
+  "checksum": "f8510c9888c3e89655c89e2e60dcdbc26dc04b5cbc29217a9f76bda24660feaa",
+  "bytes": 3027835,
+  "downloaded": true,
+  "pages": 9,
+  "empty_pages": 9,
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

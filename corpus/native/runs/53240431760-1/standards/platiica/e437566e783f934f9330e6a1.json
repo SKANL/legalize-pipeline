@@ -1,0 +1,14 @@
+{
+  "url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5805534",
+  "title": "NOM-040-SCT-2-2012 — AVISO a todos los usuarios y permisionarios del servicio de autotransporte federal y transporte privado de carga especializada de objetos indivisibles de gran peso y/o volumen y grúas industriales que transiten por caminos y puentes de jurisdicción federal, por el que se hace de su conocimiento los horarios de operación que se aplicarán en el periodo vacacional comprendido de las 00:00 horas del 11 de diciembre de 2026 a las 23:59 horas del 6 de enero de 2027, de conformidad con el numeral 5.6 de la NOM-040-SCT-2-2012 vigente. Enlace",
+  "kind": "dof",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35308",
+  "publication_url": "https://dof.gob.mx/nota_detalle.php?codigo=5805534&fecha=27/11/2026",
+  "unit": "linked official publication",
+  "id": "e437566e783f934f9330e6a1",
+  "text_state": "unverified_snapshot",
+  "checksum": "697af46238850b425a625df878efcb8bc33c6754707356f7064d59fb78fdc089",
+  "bytes": 45,
+  "status": "failed",
+  "error": "'list' object has no attribute 'get'"
+}

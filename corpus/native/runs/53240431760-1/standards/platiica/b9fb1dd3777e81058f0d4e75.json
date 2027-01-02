@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/068-sct-2-2014.pdf",
+  "title": "NOM-068-SCT2-2014 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/248813",
+  "unit": "linked standard PDF",
+  "id": "b9fb1dd3777e81058f0d4e75",
+  "text_state": "unverified_snapshot",
+  "checksum": "307beacd09c9997778d744686b237b008df01565a6c3af2695fe2e0f4898eecb",
+  "bytes": 3667338,
+  "downloaded": true,
+  "pages": 92,
+  "empty_pages": 5,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

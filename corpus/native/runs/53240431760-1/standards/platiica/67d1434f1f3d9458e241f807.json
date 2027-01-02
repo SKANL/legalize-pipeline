@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-018-ENER-2011_2022_utlima_revision.pdf",
+  "title": "NOM-018-ENER-2011 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/161617",
+  "unit": "linked standard PDF",
+  "id": "67d1434f1f3d9458e241f807",
+  "text_state": "unverified_snapshot",
+  "checksum": "5eae33167eb2560ebc68d167e18280acde3c108ececabcc6e9bf5ad7b9fae005",
+  "bytes": 467075,
+  "downloaded": true,
+  "pages": 12,
+  "empty_pages": 12,
+  "ocr_unreadable_pages": [
+    2
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}

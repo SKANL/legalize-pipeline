@@ -1,0 +1,18 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/008nucl2011.pdf",
+  "title": "NOM-008-NUCL-2011 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/35441",
+  "unit": "linked standard PDF",
+  "id": "56f3f2a6b3e817ed10c57686",
+  "text_state": "unverified_snapshot",
+  "checksum": "e2b2971dcba52021a5f5bb4aca46c7ddd9bfc98ab031e180d332ac86a90f5185",
+  "bytes": 197501,
+  "downloaded": true,
+  "pages": 11,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [],
+  "extraction_method": "mixed_ocr_spa",
+  "page_coverage": "all_pages_have_text",
+  "status": "extracted"
+}

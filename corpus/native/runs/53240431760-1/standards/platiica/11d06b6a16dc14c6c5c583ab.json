@@ -1,0 +1,19 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/004sagpesc2015.pdf",
+  "title": "NOM-004-SAG-PESC-2015 — PDF de la Norma",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/246204",
+  "unit": "linked standard PDF",
+  "id": "11d06b6a16dc14c6c5c583ab",
+  "text_state": "unverified_snapshot",
+  "checksum": "85c59fdecd0507038d248f7c3839fb98a395694330ed276d0c620a65077f3728",
+  "bytes": 153925,
+  "downloaded": true,
+  "pages": 7,
+  "empty_pages": 1,
+  "ocr_unreadable_pages": [
+    7
+  ],
+  "page_coverage": "partial",
+  "status": "extracted"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://platiica.economia.gob.mx/wp-content/uploads/sites/2/InformedeRevision/NOM-013-SEMARNAT-2020_2025_última revisión.pdf",
+  "title": "NOM-013-SEMARNAT-2020 — > Enlace al último Informe de revisión",
+  "kind": "pdf",
+  "catalogue_url": "https://platiica.economia.gob.mx/normalizacion/wp-json/wp/v2/posts/161572",
+  "unit": "linked standard PDF",
+  "id": "f8b0473191e78fe80a7afdf0",
+  "text_state": "unverified_snapshot",
+  "checksum": "4fc024ed4a815ebde5425495e167b3c386c506532eaa5abb7bcc68d9a6e2aaf8",
+  "bytes": 4427237,
+  "downloaded": true,
+  "pages": 14,
+  "empty_pages": 14,
+  "ocr_unreadable_pages": [
+    14
+  ],
+  "extraction_method": "ocr_spa",
+  "page_coverage": "partial",
+  "status": "extracted"
+}
