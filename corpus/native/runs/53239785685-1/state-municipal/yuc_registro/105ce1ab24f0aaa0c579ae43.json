@@ -1,0 +1,18 @@
+{
+  "url": "https://www.yucatan.gob.mx/mejora-regulatoria/regulacion.php?v=u6ipmohd",
+  "title": "Conocer más",
+  "kind": "regulation",
+  "id": "105ce1ab24f0aaa0c579ae43",
+  "text_state": "unverified_snapshot",
+  "document_url": "https://www.yucatan.gob.mx/docs/regulaciones/u6ipmohd.pdf",
+  "checksum": "f17bd2f6744f513ffb8c5e5c46c8738684afa9d60b718110352bbf5340f193b2",
+  "bytes": 574919,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 18,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    18
+  ],
+  "status": "extracted"
+}
