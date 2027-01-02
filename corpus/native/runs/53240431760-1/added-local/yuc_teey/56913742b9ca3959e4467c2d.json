@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RA072017-4ecw8c9z7o.pdf",
+  "title": "RA RA-07-2017 PARTIDO POLÍTICO MORENA CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. 23-10-2017 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2017&results=10&search=&page=2",
+  "id": "56913742b9ca3959e4467c2d",
+  "text_state": "unverified_snapshot",
+  "checksum": "2732cb8e6585d0bea4e128a772de0544f6d38831034fbf73a387332405c0f7e4",
+  "bytes": 487074,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

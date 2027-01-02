@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0052018-pydf851qa.pdf",
+  "title": "JDC JDC-005-2018 LAURA CARLOTA OJEDA SOSA Y RUBÍ ANGELINA PERAZA ÁVILA H. CABILDO DEL AYUNTAMIENTO DE TEKAX, YUCATÁN Y OTROS 11-05-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=11",
+  "id": "fdee57cc10db643264763a46",
+  "text_state": "unverified_snapshot",
+  "checksum": "cfdfd14408ff8bdcff4e62af9567dfb857d5a8da20103bab2c19616cf15a0965",
+  "bytes": 318168,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}

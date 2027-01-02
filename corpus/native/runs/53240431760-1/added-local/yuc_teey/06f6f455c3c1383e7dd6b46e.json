@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN102015TELCHACPUERTO-ig2jl7ssgi.pdf",
+  "title": "RIN RIN-10-2015 PARTIDO REVOLUCIONARIO INSTITUCIONAL CONSEJO MUNICIPAL ELECTORAL DE TELCHAC PUERTO, DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE YUCTÁN 30-06-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=6",
+  "id": "06f6f455c3c1383e7dd6b46e",
+  "text_state": "unverified_snapshot",
+  "checksum": "e8cb1206858e0b0a7288fc1698d1ca035de9b660543f87eedf025571b06a2bf1",
+  "bytes": 1420603,
+  "downloaded": true,
+  "pages": 28,
+  "empty_pages": 28,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    28
+  ],
+  "status": "extracted"
+}

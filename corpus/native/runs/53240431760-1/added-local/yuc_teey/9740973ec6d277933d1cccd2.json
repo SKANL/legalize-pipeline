@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0152018JDC0122018-o1c2ovdav1.pdf",
+  "title": "RIN RIN-015-2018 PARTIDO REVOLUCIONARIO INSTITUCIONAL Y DIANA ISABEL DZUL LEO CONSEJO MUNICIPAL ELECTORAL DE SEYÉ, YUCATÁN, DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN. 02-08-2018 ACUMULADO JDC-012-2018 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=4",
+  "id": "9740973ec6d277933d1cccd2",
+  "text_state": "unverified_snapshot",
+  "checksum": "d039b6299f06b9d4b8f0be41f438340651c676759b6b21e0edd17e5a872dda53",
+  "bytes": 1889410,
+  "downloaded": true,
+  "pages": 48,
+  "empty_pages": 48,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    48
+  ],
+  "status": "extracted"
+}

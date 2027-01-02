@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RA012015-7rs6njzyv.pdf",
+  "title": "RA RA-01-2015 PARTIDO POLÍTICO HUMANISTA Y OTROS CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN 16-03-2015 ACUMULADOS RA-01-2015, RA-02-2015, RA-03-2015, RA-04-2015 Y JDC-01-2015 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=10",
+  "id": "9200b28abeb9b7019a9fc8fe",
+  "text_state": "unverified_snapshot",
+  "checksum": "a4bd3a93f430bea2f25f7341ef32c5fd57c5326cf3f1e1a0b3480c671d3abb0d",
+  "bytes": 2057149,
+  "downloaded": true,
+  "pages": 34,
+  "empty_pages": 34,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    34
+  ],
+  "status": "extracted"
+}

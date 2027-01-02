@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0422018-xmzx3wwg6u.pdf",
+  "title": "PES PES-042-2018 C. RODOLFO MARTÍNEZ SEPTIÉN C. MAURICIO SAHUÍ RIVERO Y EL PARTIDO REVOLUCIONARIO INSTITUCIONAL. 06-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=8",
+  "id": "dfcd19a5539f01132ce3f0a8",
+  "text_state": "unverified_snapshot",
+  "checksum": "6547932633b1c7d0d8a5a3722d947247eca2fb6fcdc4db2a564165f06632b7df",
+  "bytes": 813952,
+  "downloaded": true,
+  "pages": 22,
+  "empty_pages": 22,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    22
+  ],
+  "status": "extracted"
+}

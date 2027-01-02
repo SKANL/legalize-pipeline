@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES062015-xffnvmwx2l.pdf",
+  "title": "PES PES-06-2015 C. HUGO ALFREDO SÁNCHEZ CAMARGO C. NERIO TORRES ARCILA 07-05-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=9",
+  "id": "dd946291fa482abc102987b3",
+  "text_state": "unverified_snapshot",
+  "checksum": "ce1aa05047317acca189e0b078040357428957bc54aaf5439287cc0dbc773665",
+  "bytes": 877295,
+  "downloaded": true,
+  "pages": 18,
+  "empty_pages": 18,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    18
+  ],
+  "status": "extracted"
+}

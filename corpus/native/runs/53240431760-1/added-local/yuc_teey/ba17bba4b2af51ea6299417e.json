@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN0192018-3j9bh21aos.pdf",
+  "title": "RIN RIN-019-2018 C. MAURO JAVIER MENA ESPINOSA, REPRESENTANTE PROPIETARIO DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL, CONSEJO ELECTORAL DE SINANCHÉ YUCATÁN C. ROBERT GUTIERREZ CRESPO, REPRESENTANTE PROPIETARIO DEL PARTIDO ACCIÓN NACIONAL, ANTE EL CONSEJO MUNICIPAL ELECTORAL DE SINANCHÉ, YUCATÁN. 26-07-2018 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2018&results=10&search=&page=6",
+  "id": "ba17bba4b2af51ea6299417e",
+  "text_state": "unverified_snapshot",
+  "checksum": "2b9edfec9448c49fc77dfec46f3ab9548b4a751e38ee4a009c50ac8dd5756871",
+  "bytes": 1263272,
+  "downloaded": true,
+  "pages": 30,
+  "empty_pages": 30,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    30
+  ],
+  "status": "extracted"
+}

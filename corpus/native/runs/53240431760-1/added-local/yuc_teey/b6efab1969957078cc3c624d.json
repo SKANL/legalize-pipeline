@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/PES0520151-uczvw0gdk.pdf",
+  "title": "PES PES-05-2015(1) GASPAR DANIEL ELEMAÑY ORTIZ, REPRESENTANTE PROPIETARIO ANTE EL ÓRGANO ELECTORAL DEL PARTIDO REVOLUCIONARIO INSTITUCIONAL PARTIDO ACCIÓN NACIONAL, EL C. MAURICIO VILA DOSAL Y QUIEN O QUIENES RESULTEN RESPONSABLES 15-05-2015 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=8",
+  "id": "b6efab1969957078cc3c624d",
+  "text_state": "unverified_snapshot",
+  "checksum": "ef7c2fbc64e107442f7295c7003ec954083da2d5f08958c8033c7a0fc051c4d5",
+  "bytes": 1056428,
+  "downloaded": true,
+  "pages": 24,
+  "empty_pages": 24,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    24
+  ],
+  "status": "extracted"
+}

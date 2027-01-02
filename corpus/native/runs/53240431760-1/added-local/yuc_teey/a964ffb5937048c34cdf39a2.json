@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/RIN462015YJDC072015-psky265xc6.pdf",
+  "title": "RIN RIN-46-2015 PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA Y TONATIUH VILLANUEVA CALTEMPA 01-08-2015 Y SU ACUMULADO JDC-07-2017 Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2015&results=10&search=&page=2",
+  "id": "a964ffb5937048c34cdf39a2",
+  "text_state": "unverified_snapshot",
+  "checksum": "2686dcb5884de083662701162da779e4d78ae587eed8899e3b7c0450379a70e9",
+  "bytes": 1587008,
+  "downloaded": true,
+  "pages": 32,
+  "empty_pages": 32,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    32
+  ],
+  "status": "extracted"
+}

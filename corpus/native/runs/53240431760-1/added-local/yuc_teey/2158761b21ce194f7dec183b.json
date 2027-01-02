@@ -1,0 +1,18 @@
+{
+  "url": "https://www.teey.org.mx/img/pdf/sentencias/JDC0222019-uji76stlbt.pdf",
+  "title": "JDC JDC-022-2019 C. TEODORA UC CANCHÉ PRESIDENTE MUNICIPAL DEL H. AYUNTAMIENTO DE ACANCEH, YUCATÁN Y EL H. CONGRESO DEL ESTADO DE YUCATÁN 18-10-2019 No disponible Ver PDF",
+  "kind": "pdf",
+  "catalogue_url": "https://www.teey.org.mx/sentencias?year=2019&results=10&search=&page=2",
+  "id": "2158761b21ce194f7dec183b",
+  "text_state": "unverified_snapshot",
+  "checksum": "c95085bff06bea61064918c95b47c98a112093aec6de29c4f86dd936b80017ab",
+  "bytes": 331480,
+  "downloaded": true,
+  "pages": 10,
+  "empty_pages": 10,
+  "extraction_method": "ocr_spa",
+  "ocr_unreadable_pages": [
+    10
+  ],
+  "status": "extracted"
+}
